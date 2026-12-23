@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 
 const NAV_ITEMS = [
   { href: "/", label: "Command Center", icon: "⌘" },
+  { href: "/dashboard", label: "My Dashboard", icon: "⊕" },
   { href: "/basketball", label: "Basketball", icon: "◈" },
   { href: "/football", label: "Football Results", icon: "◈" },
   { href: "/picks", label: "Football Picks", icon: "◈" },

@@ -352,3 +352,22 @@ footer { color: var(--muted); }
   .community-header,.admin-status-banner { align-items:flex-start; flex-direction:column; }
   .admin-metric-grid { grid-template-columns:1fr; }
 }
+
+/* Day/night appearance and player command center */
+.bb-header-inner {flex-wrap:wrap;} .bb-header-nav {min-width:180px!important;} .bb-theme-control {display:flex;align-items:center;gap:5px;flex-shrink:0;color:var(--text);} .bb-theme-control select {width:auto;min-height:40px;padding:6px 9px;}
+@media(max-width:640px){.bb-header-inner{gap:8px!important}.bb-header-nav{order:3;flex-basis:100%!important}.bb-site-header{padding:10px 12px!important}}
+html[data-bb-theme="light"] {color-scheme:light;--bg:#eef5fa;--surface:#fff;--surface-raised:rgba(255,255,255,.92);--surface-solid:#f5f8ff;--text:#162437;--muted:#43546c;--border:rgba(0,109,140,.32);--cyan:#00738a;--violet:#7900b9;--lime:#267514;--crimson:#bb0042;--shadow:0 10px 30px rgba(34,65,100,.12);--glow-cyan:0 0 12px #00f0ff55;--glow-violet:0 0 12px #bd00ff44;--bb-header:rgba(249,252,255,.96);}
+html[data-bb-theme="dark"] {color-scheme:dark;}
+[data-bb-theme="light"] .card,[data-bb-theme="light"] .electric-card,[data-bb-theme="light"] .dashboard-panel,[data-bb-theme="light"] .tactical-sidebar,[data-bb-theme="light"] .community-post {background:linear-gradient(145deg,#fff,#eaf3fb);border-color:var(--border);box-shadow:var(--shadow);animation:none;}
+[data-bb-theme="light"] .grad-text {background-image:linear-gradient(90deg,#00738a,#233d7d,#7900b9);}
+[data-bb-theme="light"] .neon-number,[data-bb-theme="light"] .community-content {color:var(--text);text-shadow:0 0 8px #00f0ff55;}
+[data-bb-theme="light"] input,[data-bb-theme="light"] select,[data-bb-theme="light"] textarea {background:#fff;color:var(--text);border-color:var(--border);}
+[data-bb-theme="light"] .button.secondary,[data-bb-theme="light"] .community-action {background:#e8e4ff;color:#253151;border-color:#9271bc;}
+[data-bb-theme="light"] .button:not(.secondary):not(.ghost),[data-bb-theme="light"] .electric-action {background:linear-gradient(135deg,#00e1f3,#77c6ff);color:#031018;}
+[data-bb-theme="light"] .tactical-nav-item.is-active {background:#baf7ff;color:#093243;animation:none;}
+[data-bb-theme="light"] .admin-status-banner,[data-bb-theme="light"] .admin-metric,[data-bb-theme="light"] .admin-command-panel {background:#edf4fa;color:var(--text);}
+[data-bb-theme="light"] .admin-metric strong,[data-bb-theme="light"] .admin-command-panel .button {color:var(--text);background:#fff;}
+[data-bb-theme="light"] a:hover {color:#004e66;}
+.player-command {display:grid;gap:18px;}.player-hero {padding:24px;}.player-actions {display:flex;flex-wrap:wrap;gap:10px;align-items:center;}.player-actions button[aria-pressed=true]{border-color:var(--cyan);outline:2px solid var(--cyan);}.player-stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}.player-stat{padding:18px;min-height:110px;}.player-stat .neon-number{display:block;font-size:clamp(1.8rem,5vw,3rem);}.player-note{font-size:.85rem;color:var(--muted);margin:0;}.player-pick-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--border);}.player-pick-row p{margin:5px 0;color:var(--muted);font-size:.85rem;}
+
+[data-bb-theme="light"] .community-action:hover,[data-bb-theme="light"] .community-action.is-active {color:#52124a;background:#f8d9ef;}

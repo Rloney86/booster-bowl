@@ -66,6 +66,7 @@ export default function Home() {
               <h2>Track Your Rank</h2>
               <p>See accuracy, momentum, and leaderboard movement.</p>
               <Link href="/leaderboard" className="button secondary">View Leaderboard</Link>
+              <Link href="/dashboard" className="button secondary" style={{marginTop:8}}>My Player Dashboard</Link>
             </article>
           </section>
 

@@ -1,6 +1,7 @@
 import "../styles.css";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { daylight, selectTheme } from "../lib/daylight.mjs";
 import { supabase } from "../lib/supabase";
 
 const PLAYER_KEY = "bb_player_profile";
@@ -8,6 +9,17 @@ const RESUME_SUBMISSION_KEY = "bb_resume_submission";
 const ADMIN_EMAIL = "mr.rayloney@gmail.com";
 
 export default function MyApp({ Component, pageProps }) {
+  const [themePreference, setThemePreference] = useState("auto");
+  const [themeNow, setThemeNow] = useState(null);
+  useEffect(() => {
+    try { const saved=localStorage.getItem("bb_theme"); if (["auto","light","dark"].includes(saved)) setThemePreference(saved); } catch {}
+    const tick=()=>setThemeNow(new Date()); tick();
+    const id=setInterval(tick,1000*30);
+    window.addEventListener("focus",tick); document.addEventListener("visibilitychange",tick);
+    return ()=>{clearInterval(id);window.removeEventListener("focus",tick);document.removeEventListener("visibilitychange",tick);};
+  }, []);
+  useEffect(()=>{ if(themeNow) document.documentElement.dataset.bbTheme=selectTheme(themePreference,themeNow); },[themePreference,themeNow]);
+  function chooseTheme(value){setThemePreference(value);try{localStorage.setItem("bb_theme",value);}catch{}}
   const [accountOpen, setAccountOpen] = useState(false);
   const [authStep, setAuthStep] = useState("email");
   const [busy, setBusy] = useState(false);
@@ -154,9 +166,9 @@ export default function MyApp({ Component, pageProps }) {
 
   return (
     <>
-      <header
+      <header className="bb-site-header"
         style={{
-          background: "rgba(5, 5, 8, .88)",
+          background: "var(--bb-header, rgba(5, 5, 8, .88))",
           padding: "14px 20px",
           borderBottom: "1px solid rgba(0, 240, 255, .6)",
           position: "relative",
@@ -164,6 +176,7 @@ export default function MyApp({ Component, pageProps }) {
         }}
       >
         <div
+          className="bb-header-inner"
           style={{
             maxWidth: 1100,
             margin: "0 auto",
@@ -192,8 +205,8 @@ export default function MyApp({ Component, pageProps }) {
                 padding: "0 12px",
                 borderRadius: 999,
                 border: user ? "2px solid #39ff14" : "1px solid rgba(0, 240, 255, .5)",
-                background: user ? "rgba(57, 255, 20, .16)" : "rgba(16, 20, 34, .9)",
-                color: "#fff",
+                background: user ? "rgba(57, 255, 20, .16)" : "var(--surface-solid)",
+                color: "var(--text)",
                 cursor: "pointer",
                 fontSize: 15,
                 fontWeight: 800,
@@ -234,7 +247,7 @@ export default function MyApp({ Component, pageProps }) {
                   width: "min(380px, calc(100vw - 32px))",
                   maxHeight: "calc(100vh - 32px)",
                   overflowY: "auto",
-                  color: "#f5fbff",
+                  color: "var(--text)",
                   zIndex: 100,
                 }}
               >
@@ -292,6 +305,7 @@ export default function MyApp({ Component, pageProps }) {
                   {user ? (
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                       <button className="button" onClick={updateName} disabled={busy}>Save Name</button>
+                      <Link href="/dashboard" className="button secondary" onClick={() => setAccountOpen(false)}>Player Dashboard</Link>
                       <Link href="/my-picks" className="button secondary" onClick={() => setAccountOpen(false)}>My Picks</Link>
                       {user.email?.toLowerCase() === ADMIN_EMAIL ? <><Link href="/admin" className="button secondary" onClick={() => setAccountOpen(false)}>Football Score Admin</Link><Link href="/basketball-admin" className="button secondary" onClick={() => setAccountOpen(false)}>Basketball Score Admin</Link></> : null}
                       <button className="button secondary" onClick={signOut} disabled={busy}>
@@ -307,14 +321,16 @@ export default function MyApp({ Component, pageProps }) {
             ) : null}
           </div>
 
-          <nav style={{ display: "flex", gap: 18, flex: "1 1 auto", minWidth: 0, overflowX: "auto", whiteSpace: "nowrap", paddingBottom: 2 }}>
+          <nav className="bb-header-nav" style={{ display: "flex", gap: 18, flex: "1 1 auto", minWidth: 0, overflowX: "auto", whiteSpace: "nowrap", paddingBottom: 2 }}>
             <Link href="/" style={navLink}>Home</Link>
             <Link href="/basketball" style={navLink}>Make Picks</Link>
+            <Link href="/dashboard" style={navLink}>My Dashboard</Link>
             <Link href="/leaderboard" style={navLink}>Leaderboard</Link>
             <Link href="/football" style={navLink}>Football</Link>
             <Link href="/community" style={navLink}>Community</Link>
             <Link href="/about" style={navLink}>About</Link>
           </nav>
+          <label className="bb-theme-control"><span aria-hidden="true">{themeNow && selectTheme(themePreference,themeNow)==="light"?"☀":"☾"}</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
         </div>
       </header>
 
@@ -324,7 +340,7 @@ export default function MyApp({ Component, pageProps }) {
 }
 
 const navLink = {
-  color: "#ffffff",
+  color: "var(--text)",
   textDecoration: "none",
   fontWeight: 600,
   letterSpacing: "0.5px",
