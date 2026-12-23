@@ -57,7 +57,7 @@ export default function BasketballAdmin(){
     if(error){setMessage("No results saved: "+error.message);return;}
     setBulk("");setMessage(data+" verified finals saved.");setVersion(n=>n+1);
   }
-  return <main className="container"><section className="electric-card"><p className="kicker">ADMIN // BASKETBALL</p><h1>Score Admin</h1><Link href="/basketball">Basketball pick arena</Link>
+  return <main className="container"><section className="electric-card"><p className="kicker">ADMIN // BASKETBALL</p><h1>Score Admin</h1><Link className="button secondary" href="/score-admin">All Sports Score Admin</Link><p><Link href="/basketball">Basketball pick arena</Link></p>
     {allowed===null?<p>Checking access…</p>:!allowed?<p>Authorized admin login required. <button className="button" onClick={()=>window.dispatchEvent(new CustomEvent("booster-bowl-open-login"))}>Login</button></p>:<>
       <p>Enter verified final scores only. Saving a final locks that result and grades all saved predictions.</p>
       <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>setSport(s)}>{s}</button>)}<button className="button secondary" onClick={()=>setVersion(n=>n+1)}>Refresh</button></div>

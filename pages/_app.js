@@ -321,7 +321,7 @@ export default function MyApp({ Component, pageProps }) {
                       <button className="button" onClick={updateName} disabled={busy}>Save Name</button>
                       <Link href="/dashboard" className="button secondary" onClick={() => setAccountOpen(false)}>Player Dashboard</Link>
                       <Link href="/my-picks" className="button secondary" onClick={() => setAccountOpen(false)}>My Picks</Link>
-                      {user.email?.toLowerCase() === ADMIN_EMAIL ? <><Link href="/admin" className="button secondary" onClick={() => setAccountOpen(false)}>Football Score Admin</Link><Link href="/basketball-admin" className="button secondary" onClick={() => setAccountOpen(false)}>Basketball Score Admin</Link></> : null}
+                      {user.email?.toLowerCase() === ADMIN_EMAIL ? <><Link href="/score-admin" className="button secondary" onClick={() => setAccountOpen(false)}>Score Admin · All Sports</Link></> : null}
                       <button className="button secondary" onClick={signOut} disabled={busy}>
                         {busy ? "Signing out..." : "Sign Out"}
                       </button>

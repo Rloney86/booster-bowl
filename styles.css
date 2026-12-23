@@ -411,3 +411,5 @@ html[data-bb-theme="dark"] {color-scheme:dark;}
 .winter-table td:first-child{font-weight:800;}
 
 .winter-pick-options{display:flex;flex-wrap:wrap;gap:8px;width:100%;}.winter-pick-options .button{flex:1 1 125px;font-size:.85rem;padding:9px;}.winter-pick-options button[aria-pressed=true]{border:2px solid var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan);color:var(--cyan);}
+
+.score-admin-filters{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px}.score-admin-filters label{flex:1 1 190px}.score-admin-result{min-width:0}.score-admin-result h3{margin:0}.score-admin-editor{width:100%;border-top:1px solid var(--border);padding-top:12px}.score-admin-editor summary{cursor:pointer;font-weight:800;color:var(--cyan);padding:8px 0}.score-admin-editor form{display:grid;gap:12px;margin-top:12px}.score-admin-editor label{display:grid;gap:5px;width:100%;font-size:.9rem}.score-admin-editor input,.score-admin-editor textarea,.score-admin-editor select{min-width:0;max-width:100%}.score-admin-editor .button{width:100%}

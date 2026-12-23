@@ -197,7 +197,7 @@ export default function AdminScores() {
       <article className="admin-metric"><span>PICK BOARD</span><strong>W{activeWeek}</strong><small>LIVE SYNC</small></article>
     </section>
     <section className="card admin-command-panel">
-      <h2>🏈 Score Controls</h2>
+      <Link href="/score-admin" className="button secondary">All Sports Score Admin</Link><h2>🏈 Score Controls</h2>
       <p>Season {SEASON} — Week {selectedWeek}</p>
       <p style={{ opacity: .8 }}>Pick boards are currently on Week {activeWeek}. Choose the week you need to score below.</p>
       <label style={{ display: "block", marginBottom: 12 }}><b>Scoring week: </b><select value={selectedWeek} onChange={async (e) => { const week = Number(e.target.value); setSelectedWeek(week); await loadGames(week); }} style={{ marginLeft: 8, padding: 8 }}>{Array.from({ length: activeWeek }, (_, i) => activeWeek - i).map((week) => <option key={week} value={week}>Week {week}</option>)}</select></label>
