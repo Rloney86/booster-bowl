@@ -1,0 +1,1426 @@
+[
+  {
+    "cls": 6,
+    "round": "Championship",
+    "winner": "South County",
+    "winnerScore": 38,
+    "opponent": "James Madison",
+    "opponentScore": 21
+  },
+  {
+    "cls": 6,
+    "round": "State semifinals",
+    "winner": "South County",
+    "winnerScore": 14,
+    "opponent": "Thomas Dale",
+    "opponentScore": 13
+  },
+  {
+    "cls": 6,
+    "round": "State semifinals",
+    "winner": "James Madison",
+    "winnerScore": 38,
+    "opponent": "Brooke Point",
+    "opponentScore": 35
+  },
+  {
+    "cls": 6,
+    "round": "Region finals",
+    "winner": "Thomas Dale",
+    "winnerScore": 19,
+    "opponent": "Oscar Smith",
+    "opponentScore": 7
+  },
+  {
+    "cls": 6,
+    "round": "Region finals",
+    "winner": "Brooke Point",
+    "winnerScore": 48,
+    "opponent": "Colonial Forge",
+    "opponentScore": 8
+  },
+  {
+    "cls": 6,
+    "round": "Region finals",
+    "winner": "South County",
+    "winnerScore": 50,
+    "opponent": "Mount Vernon",
+    "opponentScore": 36
+  },
+  {
+    "cls": 6,
+    "round": "Region finals",
+    "winner": "James Madison",
+    "winnerScore": 31,
+    "opponent": "South Lakes",
+    "opponentScore": 28
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "Oscar Smith",
+    "winnerScore": 26,
+    "opponent": "Manchester",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "Thomas Dale",
+    "winnerScore": 14,
+    "opponent": "L.C. Bird",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "Brooke Point",
+    "winnerScore": 27,
+    "opponent": "Battlefield",
+    "opponentScore": 14
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "Colonial Forge",
+    "winnerScore": 22,
+    "opponent": "Gar-Field",
+    "opponentScore": 7
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "Mount Vernon",
+    "winnerScore": 30,
+    "opponent": "Robinson",
+    "opponentScore": 22
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "South County",
+    "winnerScore": 20,
+    "opponent": "West Potomac",
+    "opponentScore": 13
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "James Madison",
+    "winnerScore": 28,
+    "opponent": "Oakton",
+    "opponentScore": 7
+  },
+  {
+    "cls": 6,
+    "round": "Region semifinals",
+    "winner": "South Lakes",
+    "winnerScore": 31,
+    "opponent": "Westfield",
+    "opponentScore": 7
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "L.C. Bird",
+    "winnerScore": 45,
+    "opponent": "Landstown",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Manchester",
+    "winnerScore": 6,
+    "opponent": "Cosby",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Colonial Forge",
+    "winnerScore": 41,
+    "opponent": "Independence",
+    "opponentScore": 14
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Gar-Field",
+    "winnerScore": 17,
+    "opponent": "Woodbridge",
+    "opponentScore": 14
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Brooke Point",
+    "winnerScore": 28,
+    "opponent": "Gainesville",
+    "opponentScore": 21
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Battlefield",
+    "winnerScore": 35,
+    "opponent": "Stafford",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "South County",
+    "winnerScore": 28,
+    "opponent": "Falls Church",
+    "opponentScore": 13
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "West Potomac",
+    "winnerScore": 16,
+    "opponent": "Alexandria City",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Robinson",
+    "winnerScore": 35,
+    "opponent": "West Springfield",
+    "opponentScore": 25
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Mount Vernon",
+    "winnerScore": 31,
+    "opponent": "Hayfield",
+    "opponentScore": 28
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Oakton",
+    "winnerScore": 41,
+    "opponent": "Marshall",
+    "opponentScore": 21
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "James Madison",
+    "winnerScore": 24,
+    "opponent": "Yorktown",
+    "opponentScore": 21
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "Westfield",
+    "winnerScore": 20,
+    "opponent": "Langley",
+    "opponentScore": 0
+  },
+  {
+    "cls": 6,
+    "round": "First round",
+    "winner": "South Lakes",
+    "winnerScore": 49,
+    "opponent": "Washington-Liberty",
+    "opponentScore": 19
+  },
+  {
+    "cls": 5,
+    "round": "Championship",
+    "winner": "Maury",
+    "winnerScore": 28,
+    "opponent": "Green Run",
+    "opponentScore": 13
+  },
+  {
+    "cls": 5,
+    "round": "State semifinals",
+    "winner": "Green Run",
+    "winnerScore": 14,
+    "opponent": "Stone Bridge",
+    "opponentScore": 10
+  },
+  {
+    "cls": 5,
+    "round": "State semifinals",
+    "winner": "Maury",
+    "winnerScore": 28,
+    "opponent": "Highland Springs",
+    "opponentScore": 21
+  },
+  {
+    "cls": 5,
+    "round": "Region finals",
+    "winner": "Green Run",
+    "winnerScore": 24,
+    "opponent": "Indian River",
+    "opponentScore": 21
+  },
+  {
+    "cls": 5,
+    "round": "Region finals",
+    "winner": "Maury",
+    "winnerScore": 28,
+    "opponent": "Bethel",
+    "opponentScore": 7
+  },
+  {
+    "cls": 5,
+    "round": "Region finals",
+    "winner": "Highland Springs",
+    "winnerScore": 40,
+    "opponent": "Midlothian",
+    "opponentScore": 23
+  },
+  {
+    "cls": 5,
+    "round": "Region finals",
+    "winner": "Stone Bridge",
+    "winnerScore": 43,
+    "opponent": "Potomac Falls",
+    "opponentScore": 13
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Green Run",
+    "winnerScore": 41,
+    "opponent": "Salem (Virginia Beach)",
+    "opponentScore": 32
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Indian River",
+    "winnerScore": 40,
+    "opponent": "Cox",
+    "opponentScore": 30
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Maury",
+    "winnerScore": 40,
+    "opponent": "King’s Fork",
+    "opponentScore": 12
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Bethel",
+    "winnerScore": 27,
+    "opponent": "Warwick",
+    "opponentScore": 18
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Highland Springs",
+    "winnerScore": 28,
+    "opponent": "Hermitage",
+    "opponentScore": 6
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Midlothian",
+    "winnerScore": 42,
+    "opponent": "Patrick Henry (Roanoke)",
+    "opponentScore": 38
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Potomac Falls",
+    "winnerScore": 27,
+    "opponent": "Lightridge",
+    "opponentScore": 7
+  },
+  {
+    "cls": 5,
+    "round": "Region semifinals",
+    "winner": "Stone Bridge",
+    "winnerScore": 35,
+    "opponent": "John Champe",
+    "opponentScore": 0
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Green Run",
+    "winnerScore": 41,
+    "opponent": "Great Bridge",
+    "opponentScore": 20
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Salem (Virginia Beach)",
+    "winnerScore": 55,
+    "opponent": "Kellam",
+    "opponentScore": 24
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Indian River",
+    "winnerScore": 56,
+    "opponent": "Bayside",
+    "opponentScore": 6
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Cox",
+    "winnerScore": 34,
+    "opponent": "Hickory",
+    "opponentScore": 6
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Bethel",
+    "winnerScore": 66,
+    "opponent": "Granby",
+    "opponentScore": 0
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Warwick",
+    "winnerScore": 20,
+    "opponent": "Nansemond River",
+    "opponentScore": 12
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "King’s Fork",
+    "winnerScore": 55,
+    "opponent": "Woodside",
+    "opponentScore": 6
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Maury",
+    "winnerScore": 56,
+    "opponent": "Norview",
+    "opponentScore": 9
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Highland Springs",
+    "winnerScore": 56,
+    "opponent": "James River",
+    "opponentScore": 0
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Hermitage",
+    "winnerScore": 34,
+    "opponent": "Glen Allen",
+    "opponentScore": 14
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Patrick Henry (Roanoke)",
+    "winnerScore": 16,
+    "opponent": "Freeman",
+    "opponentScore": 14
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Midlothian",
+    "winnerScore": 47,
+    "opponent": "William Fleming",
+    "opponentScore": 0
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "John Champe",
+    "winnerScore": 45,
+    "opponent": "Massaponax",
+    "opponentScore": 26
+  },
+  {
+    "cls": 5,
+    "round": "First round",
+    "winner": "Potomac Falls",
+    "winnerScore": 14,
+    "opponent": "Riverbend",
+    "opponentScore": 10
+  },
+  {
+    "cls": 4,
+    "round": "Championship",
+    "winner": "Varina",
+    "winnerScore": 56,
+    "opponent": "Jefferson Forest",
+    "opponentScore": 33
+  },
+  {
+    "cls": 4,
+    "round": "State semifinals",
+    "winner": "Varina",
+    "winnerScore": 17,
+    "opponent": "Lafayette",
+    "opponentScore": 14
+  },
+  {
+    "cls": 4,
+    "round": "State semifinals",
+    "winner": "Jefferson Forest",
+    "winnerScore": 41,
+    "opponent": "Woodgrove",
+    "opponentScore": 36
+  },
+  {
+    "cls": 4,
+    "round": "Region finals",
+    "winner": "Lafayette",
+    "winnerScore": 24,
+    "opponent": "Warhill",
+    "opponentScore": 14
+  },
+  {
+    "cls": 4,
+    "round": "Region finals",
+    "winner": "Varina",
+    "winnerScore": 36,
+    "opponent": "Louisa County",
+    "opponentScore": 18
+  },
+  {
+    "cls": 4,
+    "round": "Region finals",
+    "winner": "Woodgrove",
+    "winnerScore": 42,
+    "opponent": "Loudoun County",
+    "opponentScore": 15
+  },
+  {
+    "cls": 4,
+    "round": "Region finals",
+    "winner": "Jefferson Forest",
+    "winnerScore": 30,
+    "opponent": "George Washington (Danville)",
+    "opponentScore": 0
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Lafayette",
+    "winnerScore": 24,
+    "opponent": "Smithfield",
+    "opponentScore": 6
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Warhill",
+    "winnerScore": 22,
+    "opponent": "Phoebus",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Louisa County",
+    "winnerScore": 28,
+    "opponent": "Courtland",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Varina",
+    "winnerScore": 42,
+    "opponent": "Huguenot",
+    "opponentScore": 24
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Loudoun County",
+    "winnerScore": 21,
+    "opponent": "Loudoun Valley",
+    "opponentScore": 20
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Woodgrove",
+    "winnerScore": 48,
+    "opponent": "Heritage (Leesburg)",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "George Washington (Danville)",
+    "winnerScore": 68,
+    "opponent": "Salem",
+    "opponentScore": 39
+  },
+  {
+    "cls": 4,
+    "round": "Region semifinals",
+    "winner": "Jefferson Forest",
+    "winnerScore": 35,
+    "opponent": "Sherando",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Lafayette",
+    "winnerScore": 69,
+    "opponent": "Grafton",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Smithfield",
+    "winnerScore": 44,
+    "opponent": "Denbigh",
+    "opponentScore": 0
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Phoebus",
+    "winnerScore": 21,
+    "opponent": "Hampton",
+    "opponentScore": 14
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Warhill",
+    "winnerScore": 35,
+    "opponent": "Churchland",
+    "opponentScore": 3
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Louisa County",
+    "winnerScore": 42,
+    "opponent": "Hanover",
+    "opponentScore": 35
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Courtland",
+    "winnerScore": 35,
+    "opponent": "Mechanicsville",
+    "opponentScore": 0
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Varina",
+    "winnerScore": 68,
+    "opponent": "King George",
+    "opponentScore": 0
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Huguenot",
+    "winnerScore": 21,
+    "opponent": "Spotsylvania",
+    "opponentScore": 7
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Loudoun County",
+    "winnerScore": 25,
+    "opponent": "Tuscarora",
+    "opponentScore": 22
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Heritage (Leesburg)",
+    "winnerScore": 42,
+    "opponent": "Broad Run",
+    "opponentScore": 18
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "George Washington (Danville)",
+    "winnerScore": 42,
+    "opponent": "E.C. Glass",
+    "opponentScore": 14
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Salem",
+    "winnerScore": 68,
+    "opponent": "James Wood",
+    "opponentScore": 34
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Jefferson Forest",
+    "winnerScore": 56,
+    "opponent": "Handley",
+    "opponentScore": 14
+  },
+  {
+    "cls": 4,
+    "round": "First round",
+    "winner": "Sherando",
+    "winnerScore": 56,
+    "opponent": "Millbrook",
+    "opponentScore": 27
+  },
+  {
+    "cls": 3,
+    "round": "Championship",
+    "winner": "Liberty Christian",
+    "winnerScore": 48,
+    "opponent": "William Byrd",
+    "opponentScore": 6
+  },
+  {
+    "cls": 3,
+    "round": "State semifinals",
+    "winner": "Liberty Christian Academy",
+    "winnerScore": 22,
+    "opponent": "Petersburg",
+    "opponentScore": 18
+  },
+  {
+    "cls": 3,
+    "round": "State semifinals",
+    "winner": "William Byrd",
+    "winnerScore": 26,
+    "opponent": "Kettle Run",
+    "opponentScore": 20
+  },
+  {
+    "cls": 3,
+    "round": "Region finals",
+    "winner": "Petersburg",
+    "winnerScore": 27,
+    "opponent": "Hopewell",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "Region finals",
+    "winner": "Kettle Run",
+    "winnerScore": 38,
+    "opponent": "Skyline",
+    "opponentScore": 27
+  },
+  {
+    "cls": 3,
+    "round": "Region finals",
+    "winner": "Liberty Christian Academy",
+    "winnerScore": 36,
+    "opponent": "Turner Ashby",
+    "opponentScore": 27
+  },
+  {
+    "cls": 3,
+    "round": "Region finals",
+    "winner": "William Byrd",
+    "winnerScore": 21,
+    "opponent": "Magna Vista",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Hopewell",
+    "winnerScore": 49,
+    "opponent": "Booker T. Washington",
+    "opponentScore": 34
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Petersburg",
+    "winnerScore": 37,
+    "opponent": "New Kent",
+    "opponentScore": 0
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Kettle Run",
+    "winnerScore": 49,
+    "opponent": "Warren County",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Skyline",
+    "winnerScore": 42,
+    "opponent": "Culpeper County",
+    "opponentScore": 28
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Liberty Christian Academy",
+    "winnerScore": 54,
+    "opponent": "Broadway",
+    "opponentScore": 20
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Turner Ashby",
+    "winnerScore": 55,
+    "opponent": "Fluvanna County",
+    "opponentScore": 34
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "Magna Vista",
+    "winnerScore": 33,
+    "opponent": "Carroll County",
+    "opponentScore": 30
+  },
+  {
+    "cls": 3,
+    "round": "Region semifinals",
+    "winner": "William Byrd",
+    "winnerScore": 33,
+    "opponent": "Cave Spring",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Petersburg",
+    "winnerScore": 33,
+    "opponent": "I.C. Norcom",
+    "opponentScore": 0
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "New Kent",
+    "winnerScore": 17,
+    "opponent": "Tabb",
+    "opponentScore": 9
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Hopewell",
+    "winnerScore": 63,
+    "opponent": "Lake Taylor",
+    "opponentScore": 12
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Booker T. Washington",
+    "winnerScore": 46,
+    "opponent": "Colonial Heights",
+    "opponentScore": 28
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Culpeper County",
+    "winnerScore": 22,
+    "opponent": "Brentsville District",
+    "opponentScore": 20
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Skyline",
+    "winnerScore": 41,
+    "opponent": "Meridian",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Kettle Run",
+    "winnerScore": 55,
+    "opponent": "James Monroe",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Warren County",
+    "winnerScore": 17,
+    "opponent": "Goochland",
+    "opponentScore": 14
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Broadway",
+    "winnerScore": 33,
+    "opponent": "Wilson Memorial",
+    "opponentScore": 13
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Liberty Christian Academy",
+    "winnerScore": 28,
+    "opponent": "Heritage (Lynchburg)",
+    "opponentScore": 0
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Fluvanna County",
+    "winnerScore": 53,
+    "opponent": "East Rockingham",
+    "opponentScore": 14
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Turner Ashby",
+    "winnerScore": 55,
+    "opponent": "Monticello",
+    "opponentScore": 14
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "William Byrd",
+    "winnerScore": 45,
+    "opponent": "Staunton River",
+    "opponentScore": 7
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Cave Spring",
+    "winnerScore": 33,
+    "opponent": "Lord Botetourt",
+    "opponentScore": 14
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Carroll County",
+    "winnerScore": 58,
+    "opponent": "Tunstall",
+    "opponentScore": 6
+  },
+  {
+    "cls": 3,
+    "round": "First round",
+    "winner": "Magna Vista",
+    "winnerScore": 45,
+    "opponent": "Bassett",
+    "opponentScore": 8
+  },
+  {
+    "cls": 2,
+    "round": "Championship",
+    "winner": "Strasburg",
+    "winnerScore": 42,
+    "opponent": "Graham",
+    "opponentScore": 35
+  },
+  {
+    "cls": 2,
+    "round": "State semifinals",
+    "winner": "Strasburg",
+    "winnerScore": 42,
+    "opponent": "Armstrong",
+    "opponentScore": 38
+  },
+  {
+    "cls": 2,
+    "round": "State semifinals",
+    "winner": "Graham",
+    "winnerScore": 35,
+    "opponent": "Radford",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "Region finals",
+    "winner": "Armstrong",
+    "winnerScore": 10,
+    "opponent": "Poquoson",
+    "opponentScore": 7
+  },
+  {
+    "cls": 2,
+    "round": "Region finals",
+    "winner": "Strasburg",
+    "winnerScore": 35,
+    "opponent": "Stuarts Draft",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "Region finals",
+    "winner": "Radford",
+    "winnerScore": 43,
+    "opponent": "Floyd County",
+    "opponentScore": 0
+  },
+  {
+    "cls": 2,
+    "round": "Region finals",
+    "winner": "Graham",
+    "winnerScore": 35,
+    "opponent": "Ridgeview",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Armstrong",
+    "winnerScore": 22,
+    "opponent": "Central (Lunenburg)",
+    "opponentScore": 8
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Poquoson",
+    "winnerScore": 42,
+    "opponent": "King William",
+    "opponentScore": 35
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Strasburg",
+    "winnerScore": 34,
+    "opponent": "Fort Defiance",
+    "opponentScore": 8
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Stuarts Draft",
+    "winnerScore": 28,
+    "opponent": "Buckingham County",
+    "opponentScore": 0
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Floyd County",
+    "winnerScore": 17,
+    "opponent": "Glenvar",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Radford",
+    "winnerScore": 20,
+    "opponent": "Appomattox County",
+    "opponentScore": 16
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Graham",
+    "winnerScore": 31,
+    "opponent": "Gate City",
+    "opponentScore": 6
+  },
+  {
+    "cls": 2,
+    "round": "Region semifinals",
+    "winner": "Ridgeview",
+    "winnerScore": 19,
+    "opponent": "Union",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Central (Lunenburg)",
+    "winnerScore": 21,
+    "opponent": "Randolph-Henry",
+    "opponentScore": 7
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Armstrong",
+    "winnerScore": 21,
+    "opponent": "Thomas Jefferson",
+    "opponentScore": 0
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Poquoson",
+    "winnerScore": 56,
+    "opponent": "Nottoway",
+    "opponentScore": 6
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "King William",
+    "winnerScore": 29,
+    "opponent": "Southampton",
+    "opponentScore": 28
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Fort Defiance",
+    "winnerScore": 21,
+    "opponent": "Central (Woodstock)",
+    "opponentScore": 3
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Buckingham County",
+    "winnerScore": 38,
+    "opponent": "Madison County",
+    "opponentScore": 24
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Radford",
+    "winnerScore": 35,
+    "opponent": "Patrick County",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Appomattox County",
+    "winnerScore": 35,
+    "opponent": "Martinsville",
+    "opponentScore": 19
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Glenvar",
+    "winnerScore": 24,
+    "opponent": "James River",
+    "opponentScore": 0
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Floyd County",
+    "winnerScore": 51,
+    "opponent": "Gretna",
+    "opponentScore": 18
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Graham",
+    "winnerScore": 43,
+    "opponent": "Lee",
+    "opponentScore": 0
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Gate City",
+    "winnerScore": 49,
+    "opponent": "Southern Gap",
+    "opponentScore": 14
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Ridgeview",
+    "winnerScore": 28,
+    "opponent": "Central (Wise)",
+    "opponentScore": 6
+  },
+  {
+    "cls": 2,
+    "round": "First round",
+    "winner": "Union",
+    "winnerScore": 48,
+    "opponent": "Virginia High",
+    "opponentScore": 7
+  },
+  {
+    "cls": 1,
+    "round": "Championship",
+    "winner": "Chilhowie",
+    "winnerScore": 29,
+    "opponent": "Buffalo Gap",
+    "opponentScore": 28
+  },
+  {
+    "cls": 1,
+    "round": "State semifinals",
+    "winner": "Buffalo Gap",
+    "winnerScore": 28,
+    "opponent": "Essex",
+    "opponentScore": 14
+  },
+  {
+    "cls": 1,
+    "round": "State semifinals",
+    "winner": "Chilhowie",
+    "winnerScore": 42,
+    "opponent": "Grayson County",
+    "opponentScore": 14
+  },
+  {
+    "cls": 1,
+    "round": "Region finals",
+    "winner": "Essex",
+    "winnerScore": 24,
+    "opponent": "Rappahannock",
+    "opponentScore": 8
+  },
+  {
+    "cls": 1,
+    "round": "Region finals",
+    "winner": "Buffalo Gap",
+    "winnerScore": 28,
+    "opponent": "Altavista",
+    "opponentScore": 16
+  },
+  {
+    "cls": 1,
+    "round": "Region finals",
+    "winner": "Grayson County",
+    "winnerScore": 41,
+    "opponent": "Craig County",
+    "opponentScore": 7
+  },
+  {
+    "cls": 1,
+    "round": "Region finals",
+    "winner": "Chilhowie",
+    "winnerScore": 35,
+    "opponent": "Eastside",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Essex",
+    "winnerScore": 58,
+    "opponent": "Middlesex",
+    "opponentScore": 13
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Rappahannock",
+    "winnerScore": 37,
+    "opponent": "Northumberland",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Altavista",
+    "winnerScore": 35,
+    "opponent": "Riverheads",
+    "opponentScore": 29
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Buffalo Gap",
+    "winnerScore": 42,
+    "opponent": "Sussex Central",
+    "opponentScore": 20
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Craig County",
+    "winnerScore": 29,
+    "opponent": "Auburn",
+    "opponentScore": 27
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Grayson County",
+    "winnerScore": 41,
+    "opponent": "Parry McCluer",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Chilhowie",
+    "winnerScore": 68,
+    "opponent": "Patrick Henry (Glade Spring)",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "Region semifinals",
+    "winner": "Eastside",
+    "winnerScore": 52,
+    "opponent": "Rye Cove",
+    "opponentScore": 7
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Essex",
+    "winnerScore": 1,
+    "opponent": "Colonial Beach",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Middlesex",
+    "winnerScore": 7,
+    "opponent": "Lancaster",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Rappahannock",
+    "winnerScore": 2,
+    "opponent": "West Point",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Northumberland",
+    "winnerScore": 30,
+    "opponent": "Northampton",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Buffalo Gap",
+    "winnerScore": 56,
+    "opponent": "Cumberland",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Sussex Central",
+    "winnerScore": 44,
+    "opponent": "Brunswick",
+    "opponentScore": 7
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Riverheads",
+    "winnerScore": 41,
+    "opponent": "Luray",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Altavista",
+    "winnerScore": 47,
+    "opponent": "Surry County",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Craig County",
+    "winnerScore": 48,
+    "opponent": "Eastern Montgomery",
+    "opponentScore": 6
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Auburn",
+    "winnerScore": 35,
+    "opponent": "Narrows",
+    "opponentScore": 32
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Parry McCluer",
+    "winnerScore": 50,
+    "opponent": "George Wythe",
+    "opponentScore": 42
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Grayson County",
+    "winnerScore": 42,
+    "opponent": "Bath County",
+    "opponentScore": 0
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Chilhowie",
+    "winnerScore": 41,
+    "opponent": "Honaker",
+    "opponentScore": 13
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Patrick Henry (Glade Spring)",
+    "winnerScore": 26,
+    "opponent": "Northwood",
+    "opponentScore": 21
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Rye Cove",
+    "winnerScore": 34,
+    "opponent": "J.I. Burton",
+    "opponentScore": 14
+  },
+  {
+    "cls": 1,
+    "round": "First round",
+    "winner": "Eastside",
+    "winnerScore": 34,
+    "opponent": "Holston",
+    "opponentScore": 0
+  }
+]

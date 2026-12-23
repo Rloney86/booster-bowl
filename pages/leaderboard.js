@@ -34,13 +34,14 @@ export default function Leaderboard() {
   const [myWeekAccuracy, setMyWeekAccuracy] = useState(null);
   const [statsLoading, setStatsLoading] = useState(true);
   const [statsError, setStatsError] = useState("");
+  const [signedIn, setSignedIn] = useState(false);
   const [seasonStats, setSeasonStats] = useState([]);
   const [weekStats, setWeekStats] = useState([]);
   const [playerSeasonStats, setPlayerSeasonStats] = useState([]);
   const [playerWeekStats, setPlayerWeekStats] = useState([]);
   const [playerStatsLive, setPlayerStatsLive] = useState(false);
   const [playerStatsMessage, setPlayerStatsMessage] = useState("");
-  const [view, setView] = useState("week");
+  const [view, setView] = useState("season");
   const [teamStatsLive, setTeamStatsLive] = useState(false);
   const [teamStatsMessage, setTeamStatsMessage] = useState("");
   const [sortBy, setSortBy] = useState("rating");
@@ -74,6 +75,11 @@ export default function Leaderboard() {
 
     async function loadPlayerLeaderboards(week) {
       try {
+        const { data } = await supabase.auth.getSession();
+        if (!data?.session) {
+          if (!cancelled) setPlayerStatsMessage("Sign in to see individual player standings.");
+          return;
+        }
         const [seasonResult, weekResult] = await Promise.all([
           supabase.rpc("get_player_leaderboard", { p_season: SEASON, p_week: null }),
           supabase.rpc("get_player_leaderboard", { p_season: SEASON, p_week: week }),
@@ -98,10 +104,13 @@ export default function Leaderboard() {
       setStatsLoading(true);
       setStatsError("");
       try {
+        const { data: sessionData } = await supabase.auth.getSession();
+        if (!sessionData?.session) return;
         const { data: userData, error: userError } = await supabase.auth.getUser();
         if (userError) throw userError;
         const user = userData?.user;
         if (!user) return;
+        if (!cancelled) setSignedIn(true);
 
         const { data: player, error: playerError } = await supabase.from("players").select("id,booster_name,school_name").eq("user_id", user.id).maybeSingle();
         if (playerError) throw playerError;
@@ -173,9 +182,9 @@ export default function Leaderboard() {
     <main style={{ maxWidth: 900, margin: "0 auto", padding: 24 }}>
       <section className="card">
         <h1 style={{ marginTop: 0 }}>Booster Bowl Leaderboard</h1>
-        <p style={{ opacity: 0.9 }}>Season {SEASON} — {view === "week" ? `Week ${activeWeek} Standings` : "Season Standings"}</p>
+        <p style={{ opacity: 0.9 }}>Football {SEASON} — {view === "week" ? `Week ${activeWeek} Standings` : "Season Standings"}</p>
         {teamStatsMessage ? <p style={{ marginTop: 8, opacity: 0.75 }}>{teamStatsMessage}</p> : null}
-        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 12 }}><Link href="/" className="button">← Back Home</Link><Link href="/booster" className="button">Choose Booster</Link><Link href="/picks" className="button">Make Picks</Link></div>
+        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 12 }}><Link href="/" className="button">← Back Home</Link><Link href="/booster" className="button">Choose Booster</Link><Link href="/football" className="button">Football Results</Link></div>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 14 }}><button className="button" onClick={() => setView("week")} style={{ opacity: view === "week" ? 1 : 0.65 }}>🏈 Week {activeWeek}</button><button className="button" onClick={() => setView("season")} style={{ opacity: view === "season" ? 1 : 0.65 }}>🏆 Season</button></div>
         <div style={{ marginTop: 12, display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}><div style={{ opacity: 0.9 }}>Sort by:</div><button className="button" onClick={() => setSortBy("rating")} style={{ opacity: sortBy === "rating" ? 1 : 0.65 }}>🎯 Rating</button><button className="button" onClick={() => setSortBy("activity")} style={{ opacity: sortBy === "activity" ? 1 : 0.65 }}>👥 Activity</button></div>
       </section>
@@ -185,7 +194,7 @@ export default function Leaderboard() {
         <h2 style={{ marginTop: 0 }}>My Stat Book</h2>
         {myBooster ? <p style={{ marginTop: 6, opacity: 0.9 }}>Selected booster: <b>{myBooster.name}</b> ({myBooster.school})</p> : <p style={{ marginTop: 6, opacity: 0.85 }}>No booster selected yet.</p>}
         {myPlayerStanding ? <p style={{ margin: "6px 0" }}>🏅 {statLabel} Player Rank: <b>#{Number(myPlayerStanding.ranking)}</b></p> : null}
-        {statsLoading ? <p style={{ marginTop: 10, opacity: 0.85 }}>Loading your official results...</p> : statsError ? <p style={{ marginTop: 10, opacity: 0.85 }}>Could not load your official results: {statsError}</p> : myAccuracy?.total ? <><p style={{ margin: "6px 0" }}>🎯 {statLabel} Rating (completed games): <b>{myAccuracy.percent}%</b></p><p style={{ margin: "6px 0" }}>📊 Correct Picks: <b>{myAccuracy.correct}</b> / {myAccuracy.total}</p></> : <p style={{ marginTop: 10, opacity: 0.85 }}>No completed {statLabel.toLowerCase()} picks yet — your rating will appear after a game is final.</p>}
+        {statsLoading ? <p style={{ marginTop: 10, opacity: 0.85 }}>Loading your official results...</p> : statsError ? <p style={{ marginTop: 10, opacity: 0.85 }}>Could not load your official results: {statsError}</p> : !signedIn ? <p>Sign in to see your season record.</p> : myAccuracy?.total ? <><p style={{ margin: "6px 0" }}>🎯 {statLabel} Rating (completed games): <b>{myAccuracy.percent}%</b></p><p style={{ margin: "6px 0" }}>📊 Correct Picks: <b>{myAccuracy.correct}</b> / {myAccuracy.total}</p></> : <p style={{ marginTop: 10, opacity: 0.85 }}>No completed {statLabel.toLowerCase()} picks yet — your rating will appear after a game is final.</p>}
       </section>
 
       <div style={{ height: 18 }} />

@@ -33,14 +33,14 @@ export default function Home() {
               <div>
                 <p className="kicker">PERFORMANCE CORE</p>
                 <h2>Dashboard Statistics</h2>
-                <p className="dashboard-subtext">Your Booster Bowl command center is online.</p>
+                <p className="dashboard-subtext">Football season wrap-up • Winter basketball schedule is here.</p>
               </div>
-              <Link href="/picks" className="electric-action">Make Your Picks <span aria-hidden="true">↗</span></Link>
+              <Link href="/basketball" className="electric-action">Explore Basketball <span aria-hidden="true">↗</span></Link>
             </div>
 
             <div className="dashboard-stat-grid">
-              <StatCard label="PICK BOARDS" value="LIVE" />
-              <StatCard label="WEEKLY GAMES" value="OPEN" accent="electric-card-violet" />
+              <StatCard label="FOOTBALL" value="FINAL" />
+              <StatCard label="BASKETBALL" value="NEXT" accent="electric-card-violet" />
               <StatCard label="BOOSTER STATUS" value={selected ? "READY" : "START"} accent="electric-card-lime" ready={Boolean(selected)} />
             </div>
           </section>
@@ -55,9 +55,10 @@ export default function Home() {
 
             <article className="electric-card electric-card-violet home-feature-card">
               <p className="kicker kicker-violet">02 / COMPETE</p>
-              <h2>Make Weekly Picks</h2>
-              <p>Lock in your predictions before kickoff.</p>
-              <Link href="/picks" className="button secondary">Enter Pick Board</Link>
+              <h2>Winter Basketball</h2>
+              <p>Explore upcoming boys’ and girls’ varsity matchups.</p>
+              <Link href="/basketball" className="button secondary">Basketball Schedule</Link>
+              <Link href="/football" className="button secondary" style={{marginTop:8}}>Football Results</Link>
             </article>
 
             <article className="electric-card electric-card-lime home-feature-card">

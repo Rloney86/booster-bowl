@@ -3,6 +3,8 @@ import { useRouter } from "next/router";
 
 const NAV_ITEMS = [
   { href: "/", label: "Command Center", icon: "⌘" },
+  { href: "/basketball", label: "Basketball", icon: "◈" },
+  { href: "/football", label: "Football Results", icon: "◈" },
   { href: "/picks", label: "Make Picks", icon: "◈" },
   { href: "/leaderboard", label: "Leaderboard", icon: "⊕" },
   { href: "/booster", label: "Booster Club", icon: "⌁" },
@@ -53,19 +55,19 @@ export default function TacticalHudPanel({ selectedBooster }) {
         </div>
         <div className="hud-match-status">
           <span className="hud-status-dot hud-status-searching" />
-          <strong>WEEKLY BOARD ONLINE</strong>
+          <strong>WINTER SCHEDULE</strong>
         </div>
         <div className="hud-progress-track">
           <div className="hud-progress-fill" />
         </div>
         <div className="hud-telemetry-row">
-          <span>MODE: LIVE</span>
-          <span>SYNC: STABLE</span>
+          <span>MODE: PREVIEW</span>
+          <span>SCORES: REVIEW</span>
         </div>
       </section>
 
       <footer className="tactical-footer">
-        <span>SEASON 2026</span>
+        <span>WINTER 26–27</span>
         <span>LINK STABLE</span>
       </footer>
     </aside>
