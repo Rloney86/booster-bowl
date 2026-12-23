@@ -1,0 +1,3 @@
+# Winter expansion 02
+
+2026-12-23: 112 new games from Graham, Western Albemarle and Princess Anne varsity schedule pages, including 25 past finals; existing games and picks preserved. Ambiguous opponent names, same-day conflicting fixtures, missing times and duplicate mirrored fixtures withheld. Alignment based on the [VHSL published alignment table](https://www.vhsl.org/alignment/) with explicit aliases for verified school names. Unmatched or ambiguous names are excluded from alignment filters, but remain visible in all games. Filters match the same participating school. Schedule retrieval paginates in stable order; UI displays 36 at a time.

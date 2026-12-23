@@ -1,0 +1,1637 @@
+{
+  "Abingdon": {
+    "class": "3",
+    "region": "3D",
+    "district": "Mountain 7"
+  },
+  "Albemarle": {
+    "class": "5",
+    "region": "5C",
+    "district": "Jefferson"
+  },
+  "Alexandria City": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "Alleghany": {
+    "class": "3",
+    "region": "3C",
+    "district": "Shenandoah"
+  },
+  "Altavista": {
+    "class": "1",
+    "region": "1B",
+    "district": "Dogwood"
+  },
+  "Amelia County": {
+    "class": "2",
+    "region": "2A",
+    "district": "James River"
+  },
+  "Amherst County": {
+    "class": "4",
+    "region": "4D",
+    "district": "Seminole"
+  },
+  "Annandale": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Appomattox County": {
+    "class": "2",
+    "region": "2C",
+    "district": "Dogwood"
+  },
+  "Appomattox Regional": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Arcadia": {
+    "class": "2",
+    "region": "2A",
+    "district": "Eastern Shore"
+  },
+  "Armstrong": {
+    "class": "2",
+    "region": "2A",
+    "district": "Capital"
+  },
+  "Atlee": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Auburn": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Bassett": {
+    "class": "3",
+    "region": "3D",
+    "district": "Piedmont"
+  },
+  "Bath County": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Battlefield": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Bayside": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Bethel": {
+    "class": "5",
+    "region": "5B",
+    "district": "Peninsula"
+  },
+  "Blacksburg": {
+    "class": "4",
+    "region": "4D",
+    "district": "River Ridge"
+  },
+  "Bland County": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Booker T. Washington": {
+    "class": "3",
+    "region": "3A",
+    "district": "Eastern"
+  },
+  "Brentsville District": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "Briar Woods": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Broad Run": {
+    "class": "4",
+    "region": "4C",
+    "district": "Catoctin"
+  },
+  "Broadway": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Brooke Point": {
+    "class": "6",
+    "region": "6B",
+    "district": "Commonwealth"
+  },
+  "Brookville": {
+    "class": "3",
+    "region": "3C",
+    "district": "Seminole"
+  },
+  "Brunswick": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Bruton": {
+    "class": "2",
+    "region": "2A",
+    "district": "Bay Rivers"
+  },
+  "Buckingham County": {
+    "class": "2",
+    "region": "2B",
+    "district": "James River"
+  },
+  "Buffalo Gap": {
+    "class": "1",
+    "region": "1B",
+    "district": "Shenandoah"
+  },
+  "C.D. Hylton": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "C.G. Woodson": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "Caroline": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "Carroll County": {
+    "class": "3",
+    "region": "3D",
+    "district": "Three Rivers"
+  },
+  "Carver College & Career Academy": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tidewater"
+  },
+  "Castlewood": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "Cave Spring": {
+    "class": "3",
+    "region": "3D",
+    "district": "River Ridge"
+  },
+  "Central (Lunenburg)": {
+    "class": "2",
+    "region": "2A",
+    "district": "James River"
+  },
+  "Central (Wise)": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "Central (Woodstock)": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Centreville": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "Chancellor": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "Chantilly": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "Charles City County": {
+    "class": "1",
+    "region": "1A",
+    "district": "Tidewater"
+  },
+  "Charles J. Colgan": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Charlottesville": {
+    "class": "4",
+    "region": "4D",
+    "district": "Jefferson"
+  },
+  "Chatham": {
+    "class": "2",
+    "region": "2C",
+    "district": "Dogwood"
+  },
+  "Chilhowie": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Chincoteague": {
+    "class": "1",
+    "region": "1A",
+    "district": "Eastern Shore"
+  },
+  "Christiansburg": {
+    "class": "3",
+    "region": "3D",
+    "district": "River Ridge"
+  },
+  "Churchland": {
+    "class": "4",
+    "region": "4A",
+    "district": "Eastern"
+  },
+  "Clarke County": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Clover Hill": {
+    "class": "5",
+    "region": "5C",
+    "district": "Dominion"
+  },
+  "Colonial Beach": {
+    "class": "1",
+    "region": "1A",
+    "district": "Northern Neck"
+  },
+  "Colonial Forge": {
+    "class": "6",
+    "region": "6B",
+    "district": "Commonwealth"
+  },
+  "Colonial Heights": {
+    "class": "3",
+    "region": "3A",
+    "district": "Central"
+  },
+  "Cosby": {
+    "class": "6",
+    "region": "6A",
+    "district": "Dominion"
+  },
+  "Council": {
+    "class": "1",
+    "region": "1D",
+    "district": "Black Diamond"
+  },
+  "Courtland": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "Craig County": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Culpeper County": {
+    "class": "3",
+    "region": "3B",
+    "district": "Battlefield"
+  },
+  "Cumberland": {
+    "class": "1",
+    "region": "1B",
+    "district": "James River"
+  },
+  "Dan River": {
+    "class": "2",
+    "region": "2C",
+    "district": "Dogwood"
+  },
+  "Deep Creek": {
+    "class": "5",
+    "region": "5A",
+    "district": "Southeastern"
+  },
+  "Deep Run": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "Denbigh": {
+    "class": "4",
+    "region": "4A",
+    "district": "Peninsula"
+  },
+  "Dinwiddie": {
+    "class": "4",
+    "region": "4B",
+    "district": "Central"
+  },
+  "Dominion": {
+    "class": "4",
+    "region": "4C",
+    "district": "Dulles"
+  },
+  "Douglas S. Freeman": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "E.C. Glass": {
+    "class": "4",
+    "region": "4D",
+    "district": "Seminole"
+  },
+  "East Rockingham": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Eastern Montgomery": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Eastern View": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "Eastside": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "Essex": {
+    "class": "1",
+    "region": "1A",
+    "district": "Northern Neck"
+  },
+  "Fairfax": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "Falls Church": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Fauquier": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "First Colonial": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Floyd County": {
+    "class": "2",
+    "region": "2C",
+    "district": "Three Rivers"
+  },
+  "Floyd E. Kellam": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Fluvanna County": {
+    "class": "3",
+    "region": "3C",
+    "district": "Jefferson"
+  },
+  "Forest Park": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Fort Chiswell": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Fort Defiance": {
+    "class": "2",
+    "region": "2B",
+    "district": "Shenandoah"
+  },
+  "Frank W. Cox": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Franklin": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Franklin County": {
+    "class": "5",
+    "region": "5C",
+    "district": "Blue Ridge"
+  },
+  "Freedom (South Riding)": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Freedom (Woodbridge)": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Gainesville": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Galax": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Galileo Magnet": {
+    "class": "1",
+    "region": "1B",
+    "district": "Dogwood"
+  },
+  "Gar-Field": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Gate City": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "George C. Marshall": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "George Washington": {
+    "class": "4",
+    "region": "4D",
+    "district": "Piedmont"
+  },
+  "George Wythe": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Giles": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Glen Allen": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "Glenvar": {
+    "class": "2",
+    "region": "2C",
+    "district": "Three Rivers"
+  },
+  "Gloucester": {
+    "class": "4",
+    "region": "4A",
+    "district": "Peninsula"
+  },
+  "Goochland": {
+    "class": "3",
+    "region": "3B",
+    "district": "Jefferson"
+  },
+  "Grafton": {
+    "class": "4",
+    "region": "4A",
+    "district": "Bay Rivers"
+  },
+  "Graham": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Granby": {
+    "class": "5",
+    "region": "5B",
+    "district": "Eastern"
+  },
+  "Grassfield": {
+    "class": "6",
+    "region": "6A",
+    "district": "Southeastern"
+  },
+  "Grayson County": {
+    "class": "1",
+    "region": "1C",
+    "district": "Mountain Empire"
+  },
+  "Great Bridge": {
+    "class": "5",
+    "region": "5A",
+    "district": "Southeastern"
+  },
+  "Green Run": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Greensville County": {
+    "class": "2",
+    "region": "2A",
+    "district": "Tri-Rivers"
+  },
+  "Gretna": {
+    "class": "2",
+    "region": "2C",
+    "district": "Dogwood"
+  },
+  "Grundy": {
+    "class": "1",
+    "region": "1D",
+    "district": "Black Diamond"
+  },
+  "Halifax County": {
+    "class": "4",
+    "region": "4D",
+    "district": "Piedmont"
+  },
+  "Hampton": {
+    "class": "4",
+    "region": "4A",
+    "district": "Peninsula"
+  },
+  "Hanover": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Harrisonburg": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Hayfield": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Henrico": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Heritage (Leesburg)": {
+    "class": "4",
+    "region": "4C",
+    "district": "Dulles"
+  },
+  "Heritage (Lynchburg)": {
+    "class": "3",
+    "region": "3C",
+    "district": "Seminole"
+  },
+  "Heritage (Newport News)": {
+    "class": "3",
+    "region": "3A",
+    "district": "Peninsula"
+  },
+  "Hermitage": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "Herndon": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Hickory": {
+    "class": "5",
+    "region": "5A",
+    "district": "Southeastern"
+  },
+  "Hidden Valley": {
+    "class": "3",
+    "region": "3D",
+    "district": "River Ridge"
+  },
+  "Highland": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Highland Springs": {
+    "class": "5",
+    "region": "5C",
+    "district": "Capital"
+  },
+  "Holston": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Honaker": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Hopewell": {
+    "class": "3",
+    "region": "3A",
+    "district": "Central"
+  },
+  "Huguenot": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  },
+  "Hurley": {
+    "class": "1",
+    "region": "1D",
+    "district": "Black Diamond"
+  },
+  "I.C. Norcom": {
+    "class": "3",
+    "region": "3A",
+    "district": "Eastern"
+  },
+  "Independence": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Indian River": {
+    "class": "5",
+    "region": "5A",
+    "district": "Southeastern"
+  },
+  "J.R. Tucker": {
+    "class": "6",
+    "region": "6A",
+    "district": "Colonial"
+  },
+  "James Madison": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "James Monroe": {
+    "class": "3",
+    "region": "3B",
+    "district": "Battlefield"
+  },
+  "James River (Buchanan)": {
+    "class": "2",
+    "region": "2C",
+    "district": "Three Rivers"
+  },
+  "James River (Midlothian)": {
+    "class": "5",
+    "region": "5C",
+    "district": "Dominion"
+  },
+  "James W. Robinson": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "James Wood": {
+    "class": "4",
+    "region": "4D",
+    "district": "Northwestern"
+  },
+  "Jamestown": {
+    "class": "4",
+    "region": "4A",
+    "district": "Bay Rivers"
+  },
+  "Jefferson Forest": {
+    "class": "4",
+    "region": "4D",
+    "district": "Seminole"
+  },
+  "John Champe": {
+    "class": "5",
+    "region": "5D",
+    "district": "Catoctin"
+  },
+  "John Handley": {
+    "class": "4",
+    "region": "4D",
+    "district": "Northwestern"
+  },
+  "John I. Burton": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "John Marshall": {
+    "class": "2",
+    "region": "2A",
+    "district": "Colonial"
+  },
+  "John R. Lewis": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "John S. Battle": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "Justice": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Kecoughtan": {
+    "class": "5",
+    "region": "5B",
+    "district": "Peninsula"
+  },
+  "Kempsville": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Kettle Run": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "King & Queen Central": {
+    "class": "1",
+    "region": "1A",
+    "district": "Tidewater"
+  },
+  "King George": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "King William": {
+    "class": "2",
+    "region": "2A",
+    "district": "Tidewater"
+  },
+  "King’s Fork": {
+    "class": "5",
+    "region": "5B",
+    "district": "Southeastern"
+  },
+  "L.C. Bird": {
+    "class": "6",
+    "region": "6A",
+    "district": "Dominion"
+  },
+  "Lafayette": {
+    "class": "4",
+    "region": "4A",
+    "district": "Bay Rivers"
+  },
+  "Lake Braddock": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "Lake Taylor": {
+    "class": "3",
+    "region": "3A",
+    "district": "Eastern"
+  },
+  "Lakeland": {
+    "class": "3",
+    "region": "3A",
+    "district": "Southeastern"
+  },
+  "Lancaster": {
+    "class": "1",
+    "region": "1A",
+    "district": "Northern Neck"
+  },
+  "Landstown": {
+    "class": "6",
+    "region": "6A",
+    "district": "Beach"
+  },
+  "Langley": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Lebanon": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Lee": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "Liberty (Bealeton)": {
+    "class": "4",
+    "region": "4D",
+    "district": "Northwestern"
+  },
+  "Liberty (Bedford)": {
+    "class": "2",
+    "region": "2C",
+    "district": "Seminole"
+  },
+  "Liberty Christian Academy": {
+    "class": "3",
+    "region": "3C",
+    "district": "Seminole"
+  },
+  "Lightridge": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Lord Botetourt": {
+    "class": "3",
+    "region": "3D",
+    "district": "Blue Ridge"
+  },
+  "Loudoun County": {
+    "class": "4",
+    "region": "4C",
+    "district": "Catoctin"
+  },
+  "Loudoun Valley": {
+    "class": "4",
+    "region": "4C",
+    "district": "Dulles"
+  },
+  "Louisa County": {
+    "class": "4",
+    "region": "4B",
+    "district": "Jefferson"
+  },
+  "Luray": {
+    "class": "1",
+    "region": "1B",
+    "district": "Bull Run"
+  },
+  "Madison County": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Maggie Walker Governor's School": {
+    "class": "3",
+    "region": "3B",
+    "district": "Colonial"
+  },
+  "Magna Vista": {
+    "class": "3",
+    "region": "3D",
+    "district": "Piedmont"
+  },
+  "Manassas Park": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "Manchester": {
+    "class": "6",
+    "region": "6A",
+    "district": "Dominion"
+  },
+  "Manor": {
+    "class": "4",
+    "region": "4A",
+    "district": "Eastern"
+  },
+  "Marion Senior": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Martinsville": {
+    "class": "2",
+    "region": "2C",
+    "district": "Piedmont"
+  },
+  "Massaponax": {
+    "class": "5",
+    "region": "5D",
+    "district": "Commonwealth"
+  },
+  "Mathews": {
+    "class": "1",
+    "region": "1A",
+    "district": "Tidewater"
+  },
+  "Matoaca": {
+    "class": "5",
+    "region": "5C",
+    "district": "Central"
+  },
+  "Maury": {
+    "class": "5",
+    "region": "5B",
+    "district": "Eastern"
+  },
+  "McLean": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Meadowbrook": {
+    "class": "5",
+    "region": "5C",
+    "district": "Central"
+  },
+  "Mechanicsville": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Mecklenburg County": {
+    "class": "4",
+    "region": "4D",
+    "district": "Piedmont"
+  },
+  "Menchville": {
+    "class": "5",
+    "region": "5B",
+    "district": "Peninsula"
+  },
+  "Meridian": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "Middlesex": {
+    "class": "1",
+    "region": "1A",
+    "district": "Tidewater"
+  },
+  "Midlothian": {
+    "class": "5",
+    "region": "5C",
+    "district": "Dominion"
+  },
+  "Millbrook": {
+    "class": "4",
+    "region": "4D",
+    "district": "Northwestern"
+  },
+  "Mills E. Godwin": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "Monacan": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  },
+  "Monticello": {
+    "class": "3",
+    "region": "3C",
+    "district": "Jefferson"
+  },
+  "Mount Vernon": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Mountain View": {
+    "class": "6",
+    "region": "6B",
+    "district": "Commonwealth"
+  },
+  "Nandua": {
+    "class": "2",
+    "region": "2A",
+    "district": "Eastern Shore"
+  },
+  "Nansemond River": {
+    "class": "5",
+    "region": "5B",
+    "district": "Southeastern"
+  },
+  "Narrows": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Nelson County": {
+    "class": "2",
+    "region": "2C",
+    "district": "Dogwood"
+  },
+  "New Kent": {
+    "class": "3",
+    "region": "3A",
+    "district": "Bay Rivers"
+  },
+  "North Stafford": {
+    "class": "6",
+    "region": "6B",
+    "district": "Commonwealth"
+  },
+  "Northampton": {
+    "class": "1",
+    "region": "1A",
+    "district": "Eastern Shore"
+  },
+  "Northside": {
+    "class": "3",
+    "region": "3D",
+    "district": "Blue Ridge"
+  },
+  "Northumberland": {
+    "class": "1",
+    "region": "1A",
+    "district": "Northern Neck"
+  },
+  "Northwood": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Norview": {
+    "class": "5",
+    "region": "5B",
+    "district": "Eastern"
+  },
+  "Nottoway": {
+    "class": "2",
+    "region": "2A",
+    "district": "James River"
+  },
+  "Oakton": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "Ocean Lakes": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Orange County": {
+    "class": "4",
+    "region": "4D",
+    "district": "Jefferson"
+  },
+  "Osbourn": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Osbourn Park": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Oscar Smith": {
+    "class": "6",
+    "region": "6A",
+    "district": "Southeastern"
+  },
+  "Page County": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Park View": {
+    "class": "4",
+    "region": "4C",
+    "district": "Catoctin"
+  },
+  "Parry McCluer": {
+    "class": "1",
+    "region": "1C",
+    "district": "Pioneer"
+  },
+  "Patrick County": {
+    "class": "2",
+    "region": "2C",
+    "district": "Three Rivers"
+  },
+  "Patrick Henry (Ashland)": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Patrick Henry (Glade Spring)": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Patrick Henry (Roanoke)": {
+    "class": "5",
+    "region": "5C",
+    "district": "River Ridge"
+  },
+  "Patriot": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Petersburg": {
+    "class": "3",
+    "region": "3A",
+    "district": "Central"
+  },
+  "Phoebus": {
+    "class": "4",
+    "region": "4A",
+    "district": "Peninsula"
+  },
+  "Poquoson": {
+    "class": "2",
+    "region": "2A",
+    "district": "Bay Rivers"
+  },
+  "Potomac Falls": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Potomac Senior": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Powhatan": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  },
+  "Prince Edward County": {
+    "class": "2",
+    "region": "2A",
+    "district": "James River"
+  },
+  "Prince George": {
+    "class": "5",
+    "region": "5C",
+    "district": "Central"
+  },
+  "Princess Anne": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Pulaski County": {
+    "class": "3",
+    "region": "3D",
+    "district": "River Ridge"
+  },
+  "Radford": {
+    "class": "2",
+    "region": "2C",
+    "district": "Three Rivers"
+  },
+  "Randolph‐Henry": {
+    "class": "2",
+    "region": "2A",
+    "district": "James River"
+  },
+  "Rappahannock": {
+    "class": "1",
+    "region": "1A",
+    "district": "Northern Neck"
+  },
+  "Rappahannock County": {
+    "class": "1",
+    "region": "1B",
+    "district": "Bull Run"
+  },
+  "Richlands": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Richmond HS for the Arts": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  },
+  "Ridgeview": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "Riverbend": {
+    "class": "5",
+    "region": "5D",
+    "district": "Commonwealth"
+  },
+  "Riverheads": {
+    "class": "1",
+    "region": "1B",
+    "district": "Shenandoah"
+  },
+  "Riverside": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Rock Ridge": {
+    "class": "4",
+    "region": "4C",
+    "district": "Dulles"
+  },
+  "Rockbridge County": {
+    "class": "3",
+    "region": "3C",
+    "district": "Shenandoah"
+  },
+  "Rocktown": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Rural Retreat": {
+    "class": "1",
+    "region": "1D",
+    "district": "Hogoheegee"
+  },
+  "Rustburg": {
+    "class": "3",
+    "region": "3C",
+    "district": "Seminole"
+  },
+  "Rye Cove": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "Salem (Salem)": {
+    "class": "4",
+    "region": "4D",
+    "district": "River Ridge"
+  },
+  "Salem (Virginia Beach)": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Sherando": {
+    "class": "4",
+    "region": "4D",
+    "district": "Northwestern"
+  },
+  "Skyline": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "Smith Mountain Lake Christian Academy": {
+    "class": "1",
+    "region": "1B",
+    "district": "Dogwood"
+  },
+  "Smithfield": {
+    "class": "4",
+    "region": "4A",
+    "district": "Bay Rivers"
+  },
+  "South County": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "South Lakes": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "Southampton": {
+    "class": "2",
+    "region": "2A",
+    "district": "Tri-Rivers"
+  },
+  "Spotswood": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Spotsylvania": {
+    "class": "4",
+    "region": "4B",
+    "district": "Battlefield"
+  },
+  "Stafford": {
+    "class": "6",
+    "region": "6B",
+    "district": "Commonwealth"
+  },
+  "Staunton": {
+    "class": "3",
+    "region": "3C",
+    "district": "Shenandoah"
+  },
+  "Staunton River": {
+    "class": "3",
+    "region": "3D",
+    "district": "Blue Ridge"
+  },
+  "Stone Bridge": {
+    "class": "5",
+    "region": "5D",
+    "district": "Potomac"
+  },
+  "Stonewall Jackson": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Strasburg": {
+    "class": "2",
+    "region": "2B",
+    "district": "Bull Run"
+  },
+  "Stuarts Draft": {
+    "class": "2",
+    "region": "2B",
+    "district": "Shenandoah"
+  },
+  "Surry County": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Sussex Central": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Tabb": {
+    "class": "3",
+    "region": "3A",
+    "district": "Bay Rivers"
+  },
+  "Tallwood": {
+    "class": "5",
+    "region": "5A",
+    "district": "Beach"
+  },
+  "Tazewell": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Thomas Dale": {
+    "class": "6",
+    "region": "6A",
+    "district": "Central"
+  },
+  "Thomas Edison": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Thomas Jefferson": {
+    "class": "2",
+    "region": "2A",
+    "district": "Colonial"
+  },
+  "Thomas Jefferson S&T": {
+    "class": "6",
+    "region": "6C",
+    "district": "National"
+  },
+  "Thomas Walker": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "Tunstall": {
+    "class": "3",
+    "region": "3D",
+    "district": "Piedmont"
+  },
+  "Turner Ashby": {
+    "class": "3",
+    "region": "3C",
+    "district": "Valley"
+  },
+  "Tuscarora": {
+    "class": "4",
+    "region": "4C",
+    "district": "Dulles"
+  },
+  "Twin Springs": {
+    "class": "1",
+    "region": "1D",
+    "district": "Cumberland"
+  },
+  "Twin Valley": {
+    "class": "1",
+    "region": "1D",
+    "district": "Black Diamond"
+  },
+  "Union": {
+    "class": "2",
+    "region": "2D",
+    "district": "Mountain 7"
+  },
+  "Unity Reed": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cedar Run"
+  },
+  "Varina": {
+    "class": "4",
+    "region": "4B",
+    "district": "Capital"
+  },
+  "Virginia High": {
+    "class": "2",
+    "region": "2D",
+    "district": "Southwest"
+  },
+  "Wakefield": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Warhill": {
+    "class": "4",
+    "region": "4A",
+    "district": "Bay Rivers"
+  },
+  "Warren County": {
+    "class": "3",
+    "region": "3B",
+    "district": "Northwestern"
+  },
+  "Warwick": {
+    "class": "5",
+    "region": "5B",
+    "district": "Peninsula"
+  },
+  "Washington‐Liberty": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Waynesboro": {
+    "class": "3",
+    "region": "3C",
+    "district": "Shenandoah"
+  },
+  "West Point": {
+    "class": "1",
+    "region": "1A",
+    "district": "Tidewater"
+  },
+  "West Potomac": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "West Springfield": {
+    "class": "6",
+    "region": "6C",
+    "district": "Patriot"
+  },
+  "Western Albemarle": {
+    "class": "3",
+    "region": "3C",
+    "district": "Jefferson"
+  },
+  "Western Branch": {
+    "class": "6",
+    "region": "6A",
+    "district": "Southeastern"
+  },
+  "Westfield": {
+    "class": "6",
+    "region": "6D",
+    "district": "Concorde"
+  },
+  "Westmoreland": {
+    "class": "2",
+    "region": "2A",
+    "district": "Northern Neck"
+  },
+  "William Byrd": {
+    "class": "3",
+    "region": "3D",
+    "district": "Blue Ridge"
+  },
+  "William Campbell": {
+    "class": "1",
+    "region": "1B",
+    "district": "Dogwood"
+  },
+  "William Fleming": {
+    "class": "5",
+    "region": "5C",
+    "district": "Blue Ridge"
+  },
+  "William Monroe": {
+    "class": "3",
+    "region": "3B",
+    "district": "Valley"
+  },
+  "Wilson Memorial": {
+    "class": "3",
+    "region": "3C",
+    "district": "Shenandoah"
+  },
+  "Windsor": {
+    "class": "2",
+    "region": "2A",
+    "district": "Tri-Rivers"
+  },
+  "Woodbridge": {
+    "class": "6",
+    "region": "6B",
+    "district": "Cardinal"
+  },
+  "Woodgrove": {
+    "class": "4",
+    "region": "4C",
+    "district": "Catoctin"
+  },
+  "Woodside": {
+    "class": "5",
+    "region": "5B",
+    "district": "Peninsula"
+  },
+  "York": {
+    "class": "3",
+    "region": "3A",
+    "district": "Bay Rivers"
+  },
+  "Yorktown": {
+    "class": "6",
+    "region": "6D",
+    "district": "Liberty"
+  },
+  "Appomattox Regional Governor's Arts & Tech": {
+    "class": "1",
+    "region": "1B",
+    "district": "Tri-Rivers"
+  },
+  "Freeman": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "Godwin": {
+    "class": "5",
+    "region": "5C",
+    "district": "Colonial"
+  },
+  "James River Midlothian": {
+    "class": "5",
+    "region": "5C",
+    "district": "Dominion"
+  },
+  "Maggie Walker": {
+    "class": "3",
+    "region": "3B",
+    "district": "Colonial"
+  },
+  "Norcom": {
+    "class": "3",
+    "region": "3A",
+    "district": "Eastern"
+  },
+  "RHSA": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  },
+  "Richmond High School for the Arts": {
+    "class": "4",
+    "region": "4B",
+    "district": "Dominion"
+  }
+}

@@ -2,14 +2,18 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase";
 import styles from "../styles/Basketball.module.css";
+import alignment from "../data/vhsl-alignment-2026.json";
 
 const SEASON = 2026;
+const meta=team=>Object.prototype.hasOwnProperty.call(alignment,team)?alignment[team]:null;
+const sortedValues=(teams,key)=>[...new Set(teams.map(t=>meta(t)?.[key]).filter(Boolean))].sort();
 const label = date => new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(date));
 const stored = key => { try { return JSON.parse(localStorage.getItem(key)||"null"); } catch { return null; } };
 const login = () => window.dispatchEvent(new CustomEvent("booster-bowl-open-login"));
 
 export default function Basketball() {
   const [sport,setSport]=useState("boys"), [school,setSchool]=useState(""), [past,setPast]=useState(false);
+  const [classification,setClassification]=useState(""), [region,setRegion]=useState(""), [district,setDistrict]=useState(""), [mine,setMine]=useState(false), [limit,setLimit]=useState(36);
   const [games,setGames]=useState([]), [user,setUser]=useState(null), [picks,setPicks]=useState({});
   const [profile,setProfile]=useState(null), [standings,setStandings]=useState([]), [ready,setReady]=useState(false);
   const [accountReady,setAccountReady]=useState(false), [busy,setBusy]=useState(null), [message,setMessage]=useState("");
@@ -25,11 +29,15 @@ export default function Basketball() {
   useEffect(()=>{
     let alive=true;
     async function load(){
-      const {data,error}=await supabase.from("basketball_games").select("*").eq("season",SEASON).order("tipoff");
-      if(!alive)return;
-      setReady(true);
-      if(error){setError("Schedule unavailable. Please refresh.");return;}
-      setGames(data||[]);setError("");
+      const collected=[];
+      for(let offset=0;alive;offset+=500){
+        const {data,error}=await supabase.from("basketball_games").select("*").eq("season",SEASON).order("tipoff").order("id").range(offset,offset+499);
+        if(!alive)return;
+        if(error){setReady(true);setError("Schedule unavailable. Please refresh.");return;}
+        collected.push(...(data||[]));
+        if((data||[]).length<500)break;
+      }
+      if(alive){setReady(true);setGames(collected);setError("");}
     }
     load(); const timer=setInterval(load,60000);
     return ()=>{alive=false;clearInterval(timer);};
@@ -67,7 +75,10 @@ export default function Basketball() {
     return groups;
   },Object.create(null))).sort((a,b)=>b.correct-a.correct||a.graded-b.graded||a.name.localeCompare(b.name));
   const isOpen=g=>!!clock&&Date.parse(g.tipoff)>clock&&g.away_score==null;
-  const rows=sportGames.filter(g=>(!school||g.home_team===school||g.away_team===school)&&(past||picks[g.id]||Date.parse(g.tipoff)>clock));
+  const teamMatches=t=>(!school||t===school)&&(!classification||meta(t)?.class===classification)&&(!region||meta(t)?.region===region)&&(!district||meta(t)?.district===district);
+  const rows=sportGames.filter(g=>[g.home_team,g.away_team].some(teamMatches)&&(mine?!!picks[g.id]:(past||picks[g.id]||Date.parse(g.tipoff)>clock)));
+  const resetFilters=()=>{setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setLimit(36);};
+  useEffect(()=>setLimit(36),[sport,school,classification,region,district,past,mine]);
   async function save(g,side){
     if(!user){login();return;}
     if(!accountReady||busy||!isOpen(g))return;
@@ -91,27 +102,37 @@ export default function Basketball() {
       <p className="kicker">2026–27 WINTER SEASON // PICK ARENA</p><h1>🏀 Booster Bowl Basketball</h1>
       <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
       <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
-      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{setSport(s);setSchool("");}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
+      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{setSport(s);resetFilters();}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
       {user&&<p>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
+      <div className={styles.controls}>
+        <label className={styles.field}>Class <select value={classification} onChange={e=>{setClassification(e.target.value);setRegion("");}}><option value="">All classes</option>{sortedValues(teams,"class").map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>
+        <label className={styles.field}>Region <select value={region} onChange={e=>setRegion(e.target.value)}><option value="">All regions</option>{sortedValues(teams.filter(t=>!classification||meta(t)?.class===classification),"region").map(r=><option key={r}>{r}</option>)}</select></label>
+        <label className={styles.field}>District <select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">All districts</option>{sortedValues(teams,"district").map(d=><option key={d}>{d}</option>)}</select></label>
+        <button className="button secondary" onClick={resetFilters}>Clear filters</button>
+      </div>
       <label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
       <label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>
+      {user&&<label className={styles.field}><input type="checkbox" checked={mine} onChange={e=>setMine(e.target.checked)}/> My saved picks only</label>}
       <p className="kicker">{sportGames.filter(isOpen).length} open matchups • {sportGames.filter(g=>picks[g.id]).length} saved picks</p>
-      <p className={styles.note}>Expanded coverage: John Marshall, Varina, Highland Springs, Glen Allen, Maury, Thomas Jefferson, Huguenot, Henrico, Manchester and Armstrong (boys). Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
+      <p className={styles.note}>Expanded Virginia coverage, including Richmond, Hampton Roads, Southwest Virginia and the Charlottesville area. Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
+      <p className={styles.note}>{rows.length} matching games. Filters match an individual participating school; unclassified or ambiguous schools remain visible in All. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p>
       <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}
     </section>
     <section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} standings</h2>
       {!user?<p>Sign in to view player standings.</p>:standings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Player</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{standings.map((r,i)=><tr key={i}><td>{r.display_name}{r.is_me?" (You)":""}<small>{r.booster_name}</small></td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Standings appear when picks are saved.</p>}
     </section>
     {user&&<section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} booster club standings</h2>{boosterStandings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Booster club</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{boosterStandings.map(r=><tr key={r.name}><td>{r.name}</td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Club standings appear as players save predictions.</p>}</section>}
-    <section className={styles.grid}>{rows.map(g=>{
+    <section className={styles.grid}>{rows.slice(0,limit).map(g=>{
       const chosen=picks[g.id],winner=g.away_score==null?null:g.away_score>g.home_score?"away":"home",open=isOpen(g);
       return <article key={g.id} className="electric-card"><p className="kicker">{label(g.tipoff)} • {winner?"FINAL":open?"OPEN":"LOCKED"}</p>
         <h3>{g.away_team} <span className={styles.note}>vs.</span> {g.home_team}</h3>
+        <p className={styles.note}>{[g.away_team,g.home_team].map(team=>{const info=meta(team);return info?team+": "+info.region+" · "+info.district:null;}).filter(Boolean).join(" / ")}</p>
         {winner&&<p className={styles.score}>{g.away_score} – {g.home_score}</p>}
         <div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}>{side==="away"?g.away_team:g.home_team}{chosen===side?" ✓":""}</button>)}</div>
         <p className={styles.note}>{chosen?"Your pick: "+(chosen==="away"?g.away_team:g.home_team)+(winner?chosen===winner?" • Correct":" • Incorrect":" • Saved"):winner?"No pick saved":open?"Select your winner":"Awaiting verified result"}</p>
         <a href={g.source_url} target="_blank" rel="noreferrer">{winner?"Verify result":"Verify schedule"}</a></article>;
     })}</section>
+    {rows.length>limit&&<button className="button" onClick={()=>setLimit(n=>n+36)}>Show more games ({Math.min(limit,rows.length)} of {rows.length})</button>}
     {!ready?<p>Loading basketball schedule…</p>:!rows.length&&!error?<p>No listed matchups for this selection.</p>:null}
   </main>;
 }
