@@ -1,6 +1,8 @@
 import "../styles.css";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/router";
+import { SPORTS } from "../lib/sports";
 import { daylight, selectTheme } from "../lib/daylight.mjs";
 import { supabase } from "../lib/supabase";
 
@@ -9,6 +11,18 @@ const RESUME_SUBMISSION_KEY = "bb_resume_submission";
 const ADMIN_EMAIL = "mr.rayloney@gmail.com";
 
 export default function MyApp({ Component, pageProps }) {
+  const router = useRouter();
+  const [sportsOpen,setSportsOpen] = useState(false);
+  const sportsButton = useRef(null), sportsPanel = useRef(null);
+  useEffect(()=>{
+    if(!sportsOpen)return;
+    sportsPanel.current?.querySelector("a")?.focus();
+    function outside(e){if(!sportsButton.current?.contains(e.target)&&!sportsPanel.current?.contains(e.target))setSportsOpen(false);}
+    function escape(e){if(e.key==="Escape"){setSportsOpen(false);sportsButton.current?.focus();}}
+    function close(){setSportsOpen(false);}
+    document.addEventListener("pointerdown",outside);document.addEventListener("keydown",escape);router.events.on("routeChangeStart",close);
+    return ()=>{document.removeEventListener("pointerdown",outside);document.removeEventListener("keydown",escape);router.events.off("routeChangeStart",close);};
+  },[sportsOpen,router.events]);
   const [themePreference, setThemePreference] = useState("auto");
   const [themeNow, setThemeNow] = useState(null);
   useEffect(() => {
@@ -323,6 +337,7 @@ export default function MyApp({ Component, pageProps }) {
 
           <nav className="bb-header-nav" style={{ display: "flex", gap: 18, flex: "1 1 auto", minWidth: 0, overflowX: "auto", whiteSpace: "nowrap", paddingBottom: 2 }}>
             <Link href="/" style={navLink}>Home</Link>
+            <button ref={sportsButton} type="button" className="bb-sports-toggle" aria-expanded={sportsOpen} aria-controls="bb-sports-menu" onClick={()=>setSportsOpen(v=>!v)}>Sports <span aria-hidden="true">{sportsOpen?"▴":"▾"}</span></button>
             <Link href="/basketball" style={navLink}>Make Picks</Link>
             <Link href="/dashboard" style={navLink}>My Dashboard</Link>
             <Link href="/leaderboard" style={navLink}>Leaderboard</Link>
@@ -330,6 +345,7 @@ export default function MyApp({ Component, pageProps }) {
             <Link href="/community" style={navLink}>Community</Link>
             <Link href="/about" style={navLink}>About</Link>
           </nav>
+          {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS / SELECT YOUR ARENA</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>Coming soon</small>}</span></Link>)}</div></div>}
           <label className="bb-theme-control"><span aria-hidden="true">{themeNow && selectTheme(themePreference,themeNow)==="light"?"☀":"☾"}</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
         </div>
       </header>

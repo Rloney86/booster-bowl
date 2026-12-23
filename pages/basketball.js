@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { useRouter } from "next/router";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase";
 import styles from "../styles/Basketball.module.css";
@@ -12,7 +13,9 @@ const stored = key => { try { return JSON.parse(localStorage.getItem(key)||"null
 const login = () => window.dispatchEvent(new CustomEvent("booster-bowl-open-login"));
 
 export default function Basketball() {
-  const [sport,setSport]=useState("boys"), [school,setSchool]=useState(""), [past,setPast]=useState(false);
+  const router=useRouter();
+  const sport=router.query.sport==="girls"?"girls":"boys";
+  const [school,setSchool]=useState(""), [past,setPast]=useState(false);
   const [classification,setClassification]=useState(""), [region,setRegion]=useState(""), [district,setDistrict]=useState(""), [mine,setMine]=useState(false), [limit,setLimit]=useState(36);
   const [games,setGames]=useState([]), [user,setUser]=useState(null), [picks,setPicks]=useState({});
   const [profile,setProfile]=useState(null), [standings,setStandings]=useState([]), [ready,setReady]=useState(false);
@@ -78,6 +81,7 @@ export default function Basketball() {
   const teamMatches=t=>(!school||t===school)&&(!classification||meta(t)?.class===classification)&&(!region||meta(t)?.region===region)&&(!district||meta(t)?.district===district);
   const rows=sportGames.filter(g=>[g.home_team,g.away_team].some(teamMatches)&&(mine?!!picks[g.id]:(past||picks[g.id]||Date.parse(g.tipoff)>clock)));
   const resetFilters=()=>{setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setLimit(36);};
+  useEffect(()=>{resetFilters();},[sport]);
   useEffect(()=>setLimit(36),[sport,school,classification,region,district,past,mine]);
   async function save(g,side){
     if(!user){login();return;}
@@ -102,7 +106,7 @@ export default function Basketball() {
       <p className="kicker">2026–27 WINTER SEASON // PICK ARENA</p><h1>🏀 Booster Bowl Basketball</h1>
       <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
       <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
-      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{setSport(s);resetFilters();}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
+      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{router.push({pathname:"/basketball",query:{sport:s}},undefined,{shallow:true});}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
       {user&&<p>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
       <div className={styles.controls}>
         <label className={styles.field}>Class <select value={classification} onChange={e=>{setClassification(e.target.value);setRegion("");}}><option value="">All classes</option>{sortedValues(teams,"class").map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>

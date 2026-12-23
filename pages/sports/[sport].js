@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { SPORTS } from "../../lib/sports";
+export function getStaticPaths(){return {paths:SPORTS.filter(s=>!s.available).map(s=>({params:{sport:s.slug}})),fallback:false};}
+export function getStaticProps({params}){const sport=SPORTS.find(s=>s.slug===params.sport&&!s.available);return sport?{props:{sport}}:{notFound:true};}
+export default function SportPage({sport}){return <main className="container"><section className="electric-card scan-panel player-hero"><p className="kicker">BOOSTER BOWL / SPORTS ARENA</p><h1 className="h1"><span aria-hidden="true">{sport.icon} </span>{sport.label}</h1><p className="lede">Coverage coming soon.</p><p>Schedules, verified results and fan predictions will be available as coverage is added. No games are listed until verified.</p><div className="player-actions"><Link href="/basketball?sport=boys" className="button">Explore Basketball</Link><Link href="/football" className="button secondary">Football Results</Link><Link href="/" className="button ghost">Home</Link></div></section></main>}
