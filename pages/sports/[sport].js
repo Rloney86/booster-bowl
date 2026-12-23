@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 import ArenaNav, { ARENA_VIEWS, arenaView } from "../../components/ArenaNav";
 import { SPORTS } from "../../lib/sports";
 import WinterCoverage from "../../components/WinterCoverage";
+import WinterPredictions from "../../components/WinterPredictions";
 import winter from "../../data/winter-sports-2026.json";
 
 export function getStaticPaths() {
@@ -27,16 +28,17 @@ export default function SportPage({ sport }) {
   const active = sport.coverage === "schedule-results";
   const schedule = winter.schedule.filter(event => event.sport === sport.slug);
   const results = winter.results.filter(result => result.sport === sport.slug);
-  const shown = view === "overview" ? ARENA_VIEWS.filter(item => item.id !== "overview").map(item => item.id).filter(id => !active || id === "picks" || id === "standings") : active && (view === "scores" || view === "schedule") ? [] : [view];
+  const shown = active ? [] : view === "overview" ? ARENA_VIEWS.filter(item => item.id !== "overview").map(item => item.id) : [view];
   return <main className="container arena-shell">
     <section className="electric-card scan-panel player-hero">
       <p className="kicker">BOOSTER BOWL / SPORTS ARENA</p>
       <h1 className="h1"><span aria-hidden="true">{sport.icon} </span>{sport.label}</h1>
       <p className="lede">{active ? "Winter 2026–27 · Schedule & results" : "Coverage coming soon."}</p>
-      <p>{active ? "Selected Virginia high school events and published results. Sources checked December 23, 2026. Predictions are not yet enabled." : "No events or results have been published for this sport on Booster Bowl yet. Coverage will be added after verification."}</p>
+      <p>{active ? "Selected Virginia high school events and published results. Sources checked December 23, 2026. Selected free team-winner predictions are available." : "No events or results have been published for this sport on Booster Bowl yet. Coverage will be added after verification."}</p>
       <ArenaNav current={view} hrefFor={hrefFor} />
     </section>
     {active && <WinterCoverage view={view} schedule={schedule} results={results} hrefFor={hrefFor} />}
+    {active && ["overview","picks","standings"].includes(view) && <WinterPredictions key={sport.slug} sport={sport.slug} view={view} hrefFor={hrefFor} />}
     {!!shown.length && <section className="arena-grid" aria-label={sport.label + " coverage"}>
       {shown.map(id => <article className="electric-card arena-card" key={id}>
         <p className="kicker"><span aria-hidden="true">{sections[id].icon}</span> AWAITING COVERAGE</p>

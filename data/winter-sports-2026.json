@@ -46,6 +46,17 @@
       "note": ""
     },
     {
+      "sport": "wrestling",
+      "id": "lady-cavs",
+      "title": "Lady Cavs Invitational",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Caroline High School · Milford",
+      "source": "https://www.flowrestling.org/events/16394152-1st-annual-lady-cavs-invitational/information",
+      "category": "Girls",
+      "note": "10:00 AM Eastern"
+    },
+    {
       "sport": "swimming",
       "id": "ben-hair",
       "title": "Ben Hair Memorial Swim Invitational",
@@ -66,6 +77,17 @@
       "source": "https://www.wahsswimanddive.com/meets.html",
       "category": "All divisions",
       "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "rural-retreat",
+      "title": "Rural Retreat Invitational",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "venue": "Rural Retreat High School",
+      "source": "https://www.flowrestling.org/events/16383042-rural-retreat-invitational/information",
+      "category": "Boys",
+      "note": "9:00 AM Eastern"
     },
     {
       "sport": "track-and-field",
