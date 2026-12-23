@@ -61,7 +61,7 @@ export default function BasketballAdmin(){
     {allowed===null?<p>Checking access…</p>:!allowed?<p>Authorized admin login required. <button className="button" onClick={()=>window.dispatchEvent(new CustomEvent("booster-bowl-open-login"))}>Login</button></p>:<>
       <p>Enter verified final scores only. Saving a final locks that result and grades all saved predictions.</p>
       <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>setSport(s)}>{s}</button>)}<button className="button secondary" onClick={()=>setVersion(n=>n+1)}>Refresh</button></div>
-      <h2>Bulk final scores</h2><p>Paste one verified result per line: game ID, away score, home score. Review the matching teams before saving. All rows are validated together.</p>
+      <p><Link href="/score-admin">Open daily results review queue</Link> to approve collected scores with source links.</p><h2>Bulk final scores</h2><p>Paste one verified result per line: game ID, away score, home score. Review the matching teams before saving. All rows are validated together.</p>
       <textarea className={styles.bulk} rows={5} aria-label="Bulk final scores" value={bulk} onChange={e=>setBulk(e.target.value)} placeholder="123, 52, 60"/>
       <button className="button" disabled={!!busy||!bulk.trim()} onClick={importResults}>Review and save finals</button>
       <p role="status">{message}</p></>}

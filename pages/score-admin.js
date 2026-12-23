@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BasketballResultReview from "../components/BasketballResultReview";
 import Head from "next/head";
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
@@ -102,7 +103,7 @@ export default function ScoreAdmin(){
    </>}
    {message&&<p role="status">{message}</p>}{allowed&&error&&<p role="alert">{error}</p>}
   </section>
-  {allowed&&<><section className="player-stat-grid">
+  {allowed&&<><BasketballResultReview key={user?.id}/><section className="player-stat-grid">
    {[["Listed",contests.length],["Awaiting results",contests.filter(c=>c.status==="open"&&eventEnded(c,clock)).length],["Final",contests.filter(c=>c.status==="final").length],["Void",contests.filter(c=>c.status==="void").length]].map(([label,n])=><article className="electric-card player-stat" key={label}><span className="kicker">{label}</span><strong className="neon-number">{n}</strong></article>)}
   </section><section className="arena-grid">{shown.map(c=><ResultEditor key={c.id+":"+c.result_version} contest={c} clock={clock} busy={busy} onSave={save}/>)}</section>{!loading&&!shown.length&&<p>No contests match this filter.</p>}</>}
  </main>;
