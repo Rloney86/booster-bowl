@@ -5,7 +5,7 @@ const NAV_ITEMS = [
   { href: "/", label: "Command Center", icon: "⌘" },
   { href: "/basketball", label: "Basketball", icon: "◈" },
   { href: "/football", label: "Football Results", icon: "◈" },
-  { href: "/picks", label: "Make Picks", icon: "◈" },
+  { href: "/picks", label: "Football Picks", icon: "◈" },
   { href: "/leaderboard", label: "Leaderboard", icon: "⊕" },
   { href: "/booster", label: "Booster Club", icon: "⌁" },
 ];
@@ -55,13 +55,13 @@ export default function TacticalHudPanel({ selectedBooster }) {
         </div>
         <div className="hud-match-status">
           <span className="hud-status-dot hud-status-searching" />
-          <strong>WINTER SCHEDULE</strong>
+          <strong>WINTER PICK ARENA</strong>
         </div>
         <div className="hud-progress-track">
           <div className="hud-progress-fill" />
         </div>
         <div className="hud-telemetry-row">
-          <span>MODE: PREVIEW</span>
+          <span>MODE: OPEN</span>
           <span>SCORES: REVIEW</span>
         </div>
       </section>
@@ -73,3 +73,4 @@ export default function TacticalHudPanel({ selectedBooster }) {
     </aside>
   );
 }
+

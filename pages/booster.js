@@ -48,7 +48,7 @@ export default function Boosters() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
     } catch {}
-    router.push("/picks");
+    router.push(router.query.next === "basketball" ? "/basketball" : "/picks");
   }
 
   function clearSelection() {

@@ -293,7 +293,7 @@ export default function MyApp({ Component, pageProps }) {
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                       <button className="button" onClick={updateName} disabled={busy}>Save Name</button>
                       <Link href="/my-picks" className="button secondary" onClick={() => setAccountOpen(false)}>My Picks</Link>
-                      {user.email?.toLowerCase() === ADMIN_EMAIL ? <Link href="/admin" className="button secondary" onClick={() => setAccountOpen(false)}>Score Admin</Link> : null}
+                      {user.email?.toLowerCase() === ADMIN_EMAIL ? <><Link href="/admin" className="button secondary" onClick={() => setAccountOpen(false)}>Football Score Admin</Link><Link href="/basketball-admin" className="button secondary" onClick={() => setAccountOpen(false)}>Basketball Score Admin</Link></> : null}
                       <button className="button secondary" onClick={signOut} disabled={busy}>
                         {busy ? "Signing out..." : "Sign Out"}
                       </button>
@@ -309,9 +309,9 @@ export default function MyApp({ Component, pageProps }) {
 
           <nav style={{ display: "flex", gap: 18, flex: "1 1 auto", minWidth: 0, overflowX: "auto", whiteSpace: "nowrap", paddingBottom: 2 }}>
             <Link href="/" style={navLink}>Home</Link>
-            <Link href="/picks" style={navLink}>Make Picks</Link>
+            <Link href="/basketball" style={navLink}>Make Picks</Link>
             <Link href="/leaderboard" style={navLink}>Leaderboard</Link>
-            <Link href="/basketball" style={navLink}>Basketball</Link>
+            <Link href="/football" style={navLink}>Football</Link>
             <Link href="/community" style={navLink}>Community</Link>
             <Link href="/about" style={navLink}>About</Link>
           </nav>
@@ -329,3 +329,4 @@ const navLink = {
   fontWeight: 600,
   letterSpacing: "0.5px",
 };
+

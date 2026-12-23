@@ -1,25 +1,110 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import games from "../data/winter-2026-27.json";
+import { supabase } from "../lib/supabase";
+import styles from "../styles/Basketball.module.css";
+
+const SEASON = 2026;
+const label = date => new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(date));
+const stored = key => { try { return JSON.parse(localStorage.getItem(key)||"null"); } catch { return null; } };
+const login = () => window.dispatchEvent(new CustomEvent("booster-bowl-open-login"));
 
 export default function Basketball() {
-  const [sport,setSport]=useState("boys");
-  const [school,setSchool]=useState("");
-  const [showPast,setShowPast]=useState(false);
-  const [today,setToday]=useState("2026-12-23");
-  useEffect(()=>{setToday(new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()));},[]);
-  // The schedule is a dated snapshot; no live or final score is inferred.
-  // Use the Eastern date once the browser has mounted.
-  const teams=useMemo(()=>[...new Set(games.filter(g=>g.sport===sport).flatMap(g=>[g.home,g.away]))].sort(),[sport]);
-  const rows=games.filter(g=>g.sport===sport && (!school||g.home===school||g.away===school) && (showPast||g.date>=today));
+  const [sport,setSport]=useState("boys"), [school,setSchool]=useState(""), [past,setPast]=useState(false);
+  const [games,setGames]=useState([]), [user,setUser]=useState(null), [picks,setPicks]=useState({});
+  const [profile,setProfile]=useState(null), [standings,setStandings]=useState([]), [ready,setReady]=useState(false);
+  const [accountReady,setAccountReady]=useState(false), [busy,setBusy]=useState(null), [message,setMessage]=useState("");
+  const [error,setError]=useState(""), [clock,setClock]=useState(0), [refresh,setRefresh]=useState(0);
+  useEffect(()=>{
+    const tick=()=>setClock(Date.now()); tick();
+    const timer=setInterval(tick,15000);
+    let alive=true;
+    supabase.auth.getSession().then(({data})=>{if(alive)setUser(data?.session?.user||null);});
+    const {data:listener}=supabase.auth.onAuthStateChange((_event,session)=>setUser(session?.user||null));
+    return ()=>{alive=false;clearInterval(timer);listener.subscription.unsubscribe();};
+  },[]);
+  useEffect(()=>{
+    let alive=true;
+    async function load(){
+      const {data,error}=await supabase.from("basketball_games").select("*").eq("season",SEASON).order("tipoff");
+      if(!alive)return;
+      setReady(true);
+      if(error){setError("Schedule unavailable. Please refresh.");return;}
+      setGames(data||[]);setError("");
+    }
+    load(); const timer=setInterval(load,60000);
+    return ()=>{alive=false;clearInterval(timer);};
+  },[refresh]);
+  useEffect(()=>{
+    let alive=true;
+    setPicks({});setProfile(null);setAccountReady(false);setMessage("");
+    if(!user?.id)return;
+    Promise.all([
+      supabase.from("players").select("id,display_name,booster_name").eq("user_id",user.id).maybeSingle(),
+      supabase.from("basketball_picks").select("game_id,selected_side").eq("user_id",user.id)
+    ]).then(([p,s])=>{
+      if(!alive)return;
+      if(p.error||s.error){setMessage("Unable to load account or picks. Please refresh.");return;}
+      setProfile(p.data);setPicks(Object.fromEntries((s.data||[]).map(r=>[r.game_id,r.selected_side])));setAccountReady(true);
+    });
+    return ()=>{alive=false;};
+  },[user?.id]);
+  useEffect(()=>{
+    let alive=true;setStandings([]);
+    if(!user?.id)return;
+    async function load(){
+      const {data,error}=await supabase.rpc("get_basketball_standings",{p_sport:sport,p_season:SEASON});
+      if(alive&&!error)setStandings(data||[]);
+    }
+    load();const timer=setInterval(load,60000);
+    return ()=>{alive=false;clearInterval(timer);};
+  },[user?.id,sport,refresh]);
+  const teams=useMemo(()=>[...new Set(games.filter(g=>g.sport===sport).flatMap(g=>[g.home_team,g.away_team]))].sort(),[games,sport]);
+  const sportGames=games.filter(g=>g.sport===sport);
+  const isOpen=g=>!!clock&&Date.parse(g.tipoff)>clock&&g.away_score==null;
+  const rows=sportGames.filter(g=>(!school||g.home_team===school||g.away_team===school)&&(past||picks[g.id]||Date.parse(g.tipoff)>clock));
+  async function save(g,side){
+    if(!user){login();return;}
+    if(!accountReady||busy||!isOpen(g))return;
+    setBusy(g.id);setMessage("");
+    try{
+      if(!profile){
+        const saved=stored("bb_player_profile"),booster=stored("bb_selected_booster");
+        if(!saved?.playerName?.trim()||!booster?.name){setMessage("Choose a booster club and save your name before picking.");return;}
+        const {data,error}=await supabase.from("players").insert({user_id:user.id,display_name:saved.playerName.trim(),email:user.email,booster_name:booster.name,school_name:booster.school||""}).select("id,display_name,booster_name").single();
+        if(error)throw error;
+        setProfile(data);
+      }
+      const {error}=await supabase.rpc("save_basketball_pick",{p_game_id:g.id,p_side:side});
+      if(error)throw error;
+      setPicks(p=>({...p,[g.id]:side}));setMessage("Pick saved: "+(side==="away"?g.away_team:g.home_team));setRefresh(n=>n+1);
+    }catch(e){setMessage(e?.message?.includes("locked")?"Tipoff has passed. Picks are locked.":"Pick was not saved. Please refresh and try again.");}
+    finally{setBusy(null);}
+  }
   return <main className="container">
-    <section className="electric-card dashboard-panel scan-panel"><p className="kicker">2026–27 WINTER SEASON</p><h1>🏀 Booster Bowl Basketball</h1><p>Varsity schedule preview • Boys and girls</p><p>Coverage starts with John Marshall, Varina, Highland Springs, Glen Allen and Maury. Times are Eastern and subject to change. Source schedules checked December 23, 2026. Picks are not yet open.</p>
-      <div style={{display:"flex",gap:12,flexWrap:"wrap"}}><button className="button" aria-pressed={sport==="boys"} onClick={()=>{setSport("boys");setSchool("");}}>Boys</button><button className="button" aria-pressed={sport==="girls"} onClick={()=>{setSport("girls");setSchool("");}}>Girls</button><Link className="button secondary" href="/football">Football archive</Link></div>
-      <label style={{display:"block",marginTop:16}}>School <select style={{maxWidth:"100%",marginLeft:8}} value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
-      <label style={{display:"block",marginTop:8}}><input type="checkbox" checked={showPast} onChange={e=>setShowPast(e.target.checked)}/> Include earlier schedule dates</label>
-      <p className="kicker">{rows.length} listed matchups</p>
+    <section className="electric-card dashboard-panel scan-panel">
+      <p className="kicker">2026–27 WINTER SEASON // PICK ARENA</p><h1>🏀 Booster Bowl Basketball</h1>
+      <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
+      <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
+      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{setSport(s);setSchool("");}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
+      {user&&<p>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
+      <label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
+      <label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>
+      <p className="kicker">{sportGames.filter(isOpen).length} open matchups • {sportGames.filter(g=>picks[g.id]).length} saved picks</p>
+      <p className={styles.note}>Initial coverage: John Marshall, Varina, Highland Springs, Glen Allen and Maury. Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
+      <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}
     </section>
-    <section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:12,marginTop:16}}>{rows.map(g=><article key={g.date+g.away+g.home} className="electric-card"><p className="kicker">{g.date} • {g.time} ET</p><h3>{g.away} <span style={{opacity:.65}}>vs.</span> {g.home}</h3><a href={g.sources[0]} target="_blank" rel="noreferrer">Verify schedule</a></article>)}</section>
-    {!rows.length&&<p>No listed matchups for this selection.</p>}
-  </main>
+    <section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} standings</h2>
+      {!user?<p>Sign in to view player standings.</p>:standings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Player</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{standings.map((r,i)=><tr key={i}><td>{r.display_name}{r.is_me?" (You)":""}<small>{r.booster_name}</small></td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Standings appear when picks are saved.</p>}
+    </section>
+    <section className={styles.grid}>{rows.map(g=>{
+      const chosen=picks[g.id],winner=g.away_score==null?null:g.away_score>g.home_score?"away":"home",open=isOpen(g);
+      return <article key={g.id} className="electric-card"><p className="kicker">{label(g.tipoff)} • {winner?"FINAL":open?"OPEN":"LOCKED"}</p>
+        <h3>{g.away_team} <span className={styles.note}>vs.</span> {g.home_team}</h3>
+        {winner&&<p className={styles.score}>{g.away_score} – {g.home_score}</p>}
+        <div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}>{side==="away"?g.away_team:g.home_team}{chosen===side?" ✓":""}</button>)}</div>
+        <p className={styles.note}>{chosen?"Your pick: "+(chosen==="away"?g.away_team:g.home_team)+(winner?chosen===winner?" • Correct":" • Incorrect":" • Saved"):winner?"No pick saved":open?"Select your winner":"Awaiting verified result"}</p>
+        <a href={g.source_url} target="_blank" rel="noreferrer">Verify schedule</a></article>;
+    })}</section>
+    {!ready?<p>Loading basketball schedule…</p>:!rows.length&&!error?<p>No listed matchups for this selection.</p>:null}
+  </main>;
 }
