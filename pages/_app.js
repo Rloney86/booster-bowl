@@ -345,7 +345,7 @@ export default function MyApp({ Component, pageProps }) {
             <Link href="/community" style={navLink}>Community</Link>
             <Link href="/about" style={navLink}>About</Link>
           </nav>
-          {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS / SELECT YOUR ARENA</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>Coming soon</small>}</span></Link>)}</div></div>}
+          {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS / SELECT YOUR ARENA</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>{s.coverage==="schedule-results"?"Schedule & results":"Coming soon"}</small>}</span></Link>)}</div></div>}
           <label className="bb-theme-control"><span aria-hidden="true">{themeNow && selectTheme(themePreference,themeNow)==="light"?"☀":"☾"}</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
         </div>
       </header>

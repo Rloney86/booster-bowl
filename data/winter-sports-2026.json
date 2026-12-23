@@ -1,0 +1,427 @@
+{
+  "checked": "2026-12-23",
+  "schedule": [
+    {
+      "sport": "wrestling",
+      "id": "amelia",
+      "title": "Amelia Invitational",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "venue": "Thomas Dale High School · Chester",
+      "source": "https://www.flowrestling.org/events/16502872-amelia-invitational/information",
+      "category": "Boys",
+      "note": "10:30 AM Eastern"
+    },
+    {
+      "sport": "wrestling",
+      "id": "carroll",
+      "title": "Carroll Invitational",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "venue": "Carroll County High School · Hillsville",
+      "source": "https://www.flowrestling.org/events/16382313-the-carroll-invitational/information",
+      "category": "All divisions",
+      "note": "10:00 AM Eastern"
+    },
+    {
+      "sport": "swimming",
+      "id": "western-spotswood",
+      "title": "Western Albemarle vs. Spotswood / Wilson",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "venue": "Crozet Park and Pool · Crozet",
+      "source": "https://www.wahsswimanddive.com/meets.html",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "track-and-field",
+      "id": "boo-williams",
+      "title": "Boo Williams Indoor Invitational",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "venue": "Boo Williams Sportsplex · Hampton",
+      "source": "https://va.milesplit.com/meets/782372-boo-williams-indoor-invitational-2027",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "ben-hair",
+      "title": "Ben Hair Memorial Swim Invitational",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "venue": "UVA Aquatic & Fitness Center · Charlottesville",
+      "source": "https://www.wahsswimanddive.com/meets.html",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "woodberry",
+      "title": "Woodberry NCAA Swim Invitational",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "venue": "Woodberry Forest · Barbee Center",
+      "source": "https://www.wahsswimanddive.com/meets.html",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "track-and-field",
+      "id": "stc-invite",
+      "title": "St. Christopher’s Indoor Invitational",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "venue": "St. Christopher’s indoor track · Richmond",
+      "source": "https://va.milesplit.com/meets/781683-st-christophers-indoor-track-and-field-invitational-2027",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "arrow",
+      "title": "Arrow Invitational",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "venue": "Churchland High School · Portsmouth",
+      "source": "https://www.flowrestling.org/events/16391768-arrow-invitational/information",
+      "category": "Boys",
+      "note": "9:00 AM Eastern"
+    },
+    {
+      "sport": "swimming",
+      "id": "western-albemarle",
+      "title": "Western Albemarle vs. Albemarle",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "venue": "Crozet Park and Pool · Crozet",
+      "source": "https://www.wahsswimanddive.com/meets.html",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "track-and-field",
+      "id": "bay-rivers",
+      "title": "Bay Rivers District Indoor Championships",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "venue": "Boo Williams Sportsplex · Hampton",
+      "source": "https://va.milesplit.com/meets/791484-bay-rivers-district-indoor-tf-championships-2027",
+      "category": "All divisions",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "swim-state-3",
+      "title": "VHSL Class 3 Swimming Championships",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "venue": "SwimRVA · Richmond",
+      "source": "https://www.vhsl.org/swim-and-dive/",
+      "category": "Boys & girls",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "wrest-state-Boys-3–4",
+      "title": "VHSL Class 3–4 Boys Wrestling Championships",
+      "start": "2027-02-17",
+      "end": "2027-02-18",
+      "venue": "Salem Civic Center",
+      "source": "https://www.vhsl.org/wrestling/",
+      "category": "Boys",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "swim-state-4",
+      "title": "VHSL Class 4 Swimming Championships",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "venue": "SwimRVA · Richmond",
+      "source": "https://www.vhsl.org/swim-and-dive/",
+      "category": "Boys & girls",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "swim-state-5",
+      "title": "VHSL Class 5 Swimming Championships",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "venue": "SwimRVA · Richmond",
+      "source": "https://www.vhsl.org/swim-and-dive/",
+      "category": "Boys & girls",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "wrest-state-Boys-1–2",
+      "title": "VHSL Class 1–2 Boys Wrestling Championships",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "venue": "Salem Civic Center",
+      "source": "https://www.vhsl.org/wrestling/",
+      "category": "Boys",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "wrest-state-Boys-5–6",
+      "title": "VHSL Class 5–6 Boys Wrestling Championships",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "venue": "Virginia Beach Sports Center",
+      "source": "https://www.vhsl.org/wrestling/",
+      "category": "Boys",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "wrest-state-Girls-1–4",
+      "title": "VHSL Class 1–4 Girls Wrestling Championships",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "venue": "Salem Civic Center",
+      "source": "https://www.vhsl.org/wrestling/",
+      "category": "Girls",
+      "note": ""
+    },
+    {
+      "sport": "wrestling",
+      "id": "wrest-state-Girls-5–6",
+      "title": "VHSL Class 5–6 Girls Wrestling Championships",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "venue": "Virginia Beach Sports Center",
+      "source": "https://www.vhsl.org/wrestling/",
+      "category": "Girls",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "swim-state-1–2",
+      "title": "VHSL Class 1–2 Swimming Championships",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "venue": "Christiansburg Aquatic Center",
+      "source": "https://www.vhsl.org/swim-and-dive/",
+      "category": "Boys & girls",
+      "note": ""
+    },
+    {
+      "sport": "swimming",
+      "id": "swim-state-6",
+      "title": "VHSL Class 6 Swimming Championships",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "venue": "SwimRVA · Richmond",
+      "source": "https://www.vhsl.org/swim-and-dive/",
+      "category": "Boys & girls",
+      "note": ""
+    },
+    {
+      "sport": "track-and-field",
+      "id": "track-state-1–2",
+      "title": "VHSL Class 1–2 Indoor Championships",
+      "start": "2027-03-01",
+      "end": "2027-03-04",
+      "venue": "Liberty University · Lynchburg",
+      "source": "https://www.vhsl.org/indoor-track/",
+      "category": "Boys & girls",
+      "note": "Championship window; class-specific dates TBA."
+    },
+    {
+      "sport": "track-and-field",
+      "id": "track-state-3–4",
+      "title": "VHSL Class 3–4 Indoor Championships",
+      "start": "2027-03-01",
+      "end": "2027-03-04",
+      "venue": "Liberty University · Lynchburg",
+      "source": "https://www.vhsl.org/indoor-track/",
+      "category": "Boys & girls",
+      "note": "Championship window; class-specific dates TBA."
+    },
+    {
+      "sport": "track-and-field",
+      "id": "track-state-5–6",
+      "title": "VHSL Class 5–6 Indoor Championships",
+      "start": "2027-03-01",
+      "end": "2027-03-04",
+      "venue": "Virginia Beach Sports Center",
+      "source": "https://www.vhsl.org/indoor-track/",
+      "category": "Boys & girls",
+      "note": "Championship window; class-specific dates TBA."
+    }
+  ],
+  "results": [
+    {
+      "sport": "track-and-field",
+      "id": "grant-boys-4x2",
+      "title": "Grant Holloway Holiday Invitational",
+      "date": "2026-12-19",
+      "division": "Boys",
+      "event": "4 × 200 m relay",
+      "unit": "Time",
+      "source": "https://va.milesplit.com/meets/781457-grant-holloway-holiday-invitational-2027/results/1342498/raw",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Colonial Forge",
+          "mark": "1:30.23"
+        },
+        {
+          "rank": 2,
+          "team": "Baltimore City College",
+          "mark": "1:30.63"
+        },
+        {
+          "rank": 3,
+          "team": "Western Branch",
+          "mark": "1:32.23"
+        }
+      ]
+    },
+    {
+      "sport": "track-and-field",
+      "id": "grant-girls-4x8",
+      "title": "Grant Holloway Holiday Invitational",
+      "date": "2026-12-19",
+      "division": "Girls",
+      "event": "4 × 800 m relay",
+      "unit": "Time",
+      "source": "https://va.milesplit.com/meets/781457-grant-holloway-holiday-invitational-2027/results/1342498/raw",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Norview",
+          "mark": "10:05.40"
+        },
+        {
+          "rank": 2,
+          "team": "Granby",
+          "mark": "10:31.96"
+        },
+        {
+          "rank": 3,
+          "team": "Walter Johnson",
+          "mark": "10:35.56"
+        }
+      ]
+    },
+    {
+      "sport": "wrestling",
+      "id": "richmond-boys",
+      "title": "Richmond Invitational",
+      "date": "2026-12-12",
+      "division": "Boys",
+      "event": "Team tournament standings",
+      "unit": "Points",
+      "source": "https://www.flowrestling.org/events/16483516-2026-richmond-invitational/team-scores",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Frank W. Cox",
+          "mark": "223"
+        },
+        {
+          "rank": 2,
+          "team": "St. Christopher’s",
+          "mark": "222"
+        },
+        {
+          "rank": 3,
+          "team": "Gilman",
+          "mark": "188"
+        }
+      ]
+    },
+    {
+      "sport": "wrestling",
+      "id": "richmond-girls",
+      "title": "Richmond Invitational",
+      "date": "2026-12-12",
+      "division": "Girls",
+      "event": "Team tournament standings",
+      "unit": "Points",
+      "source": "https://www.flowrestling.org/events/16548840-2026-richmond-invitational-girls/team-scores",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Glen Allen",
+          "mark": "55"
+        },
+        {
+          "rank": 2,
+          "team": "Deep Run",
+          "mark": "51"
+        },
+        {
+          "rank": 3,
+          "team": "Fauquier",
+          "mark": "45"
+        },
+        {
+          "rank": 3,
+          "team": "Gloucester",
+          "mark": "45"
+        }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "id": "collegiate-girls",
+      "title": "Collegiate Invitational #1",
+      "date": "2026-12-03",
+      "division": "Girls",
+      "event": "200 yd medley relay",
+      "unit": "Time",
+      "source": "https://www.wahsswimanddive.com/uploads/2/2/2/3/22235664/2026_collegiate_meeet_1_-_meet_results.pdf",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Western Albemarle A",
+          "mark": "1:54.60"
+        },
+        {
+          "rank": 2,
+          "team": "Collegiate A",
+          "mark": "1:58.43"
+        },
+        {
+          "rank": 3,
+          "team": "Western Albemarle B",
+          "mark": "1:59.15"
+        }
+      ]
+    },
+    {
+      "sport": "swimming",
+      "id": "collegiate-boys",
+      "title": "Collegiate Invitational #1",
+      "date": "2026-12-03",
+      "division": "Boys",
+      "event": "200 yd medley relay",
+      "unit": "Time",
+      "source": "https://www.wahsswimanddive.com/uploads/2/2/2/3/22235664/2026_collegiate_meeet_1_-_meet_results.pdf",
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Western Albemarle A",
+          "mark": "1:41.49"
+        },
+        {
+          "rank": 2,
+          "team": "Ygr Homeschool A",
+          "mark": "1:43.20"
+        },
+        {
+          "rank": 3,
+          "team": "Western Albemarle B",
+          "mark": "1:48.55"
+        }
+      ]
+    }
+  ]
+}

@@ -398,3 +398,14 @@ html[data-bb-theme="dark"] {color-scheme:dark;}
 .arena-view-heading { margin:22px 0 12px; }
 @media(max-width:480px) { .arena-nav-link {flex-basis:28%;} }
 @media(prefers-reduced-motion:reduce) { .arena-nav-link {transition:none;} }
+
+/* Winter sports: source-linked schedule and result cards */
+.winter-section{display:grid;gap:12px;}
+.winter-section h2,.winter-section h3{margin:0;}
+.winter-section>.button{justify-self:start;}
+.winter-result{min-width:0;}
+.winter-table{width:100%;border-collapse:collapse;table-layout:auto;font-size:.9rem;margin:8px 0;}
+.winter-table th,.winter-table td{padding:8px 5px;border-bottom:1px solid var(--border);text-align:left;overflow-wrap:anywhere;}
+.winter-table th{color:var(--muted);font-size:.75rem;}
+.winter-table td:last-child{color:var(--cyan);font-family:monospace;font-weight:800;white-space:nowrap;}
+.winter-table td:first-child{font-weight:800;}
