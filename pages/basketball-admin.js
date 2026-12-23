@@ -6,6 +6,7 @@ import styles from "../styles/Basketball.module.css";
 export default function BasketballAdmin(){
   const [allowed,setAllowed]=useState(null),[games,setGames]=useState([]),[sport,setSport]=useState("boys");
   const [scores,setScores]=useState({}),[busy,setBusy]=useState(null),[message,setMessage]=useState("");
+  const [bulk,setBulk]=useState("");
   const [user,setUser]=useState(null),[version,setVersion]=useState(0);
   useEffect(()=>{
     let alive=true;
@@ -37,13 +38,35 @@ export default function BasketballAdmin(){
     if(error||!data?.length){setMessage("Result not saved. Check authorization and game status.");return;}
     setMessage("Final saved. Standings will reflect the result.");setVersion(n=>n+1);
   }
+  async function importResults(){
+    const lines=bulk.trim().split(/\r?\n/).filter(x=>x.trim());
+    if(!lines.length||lines.length>100){setMessage("Enter 1 to 100 results.");return;}
+    const results=[];const ids=new Set();
+    for(const line of lines){
+      const m=line.trim().match(/^(\d+)\s*,\s*(\d+)\s*,\s*(\d+)$/);
+      if(!m){setMessage("Use game ID, away score, home score on each line.");return;}
+      const [id,away_score,home_score]=m.slice(1).map(Number);
+      if(!Number.isSafeInteger(id)||away_score===home_score||away_score>2147483647||home_score>2147483647||ids.has(id)||!games.some(g=>g.id===id)){setMessage("Invalid, duplicate or unavailable game ID: "+id);return;}
+      ids.add(id);results.push({id,away_score,home_score});
+    }
+    const preview=results.map(r=>{const g=games.find(g=>g.id===r.id);return g.away_team+" "+r.away_score+" – "+r.home_score+" "+g.home_team;}).join("\n");
+    if(!window.confirm("Confirm "+results.length+" verified finals:\n"+preview))return;
+    setBusy("bulk");setMessage("");
+    const {data,error}=await supabase.rpc("admin_finalize_basketball_bulk",{p_results:results});
+    setBusy(null);
+    if(error){setMessage("No results saved: "+error.message);return;}
+    setBulk("");setMessage(data+" verified finals saved.");setVersion(n=>n+1);
+  }
   return <main className="container"><section className="electric-card"><p className="kicker">ADMIN // BASKETBALL</p><h1>Score Admin</h1><Link href="/basketball">Basketball pick arena</Link>
     {allowed===null?<p>Checking access…</p>:!allowed?<p>Authorized admin login required. <button className="button" onClick={()=>window.dispatchEvent(new CustomEvent("booster-bowl-open-login"))}>Login</button></p>:<>
       <p>Enter verified final scores only. Saving a final locks that result and grades all saved predictions.</p>
       <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>setSport(s)}>{s}</button>)}<button className="button secondary" onClick={()=>setVersion(n=>n+1)}>Refresh</button></div>
+      <h2>Bulk final scores</h2><p>Paste one verified result per line: game ID, away score, home score. Review the matching teams before saving. All rows are validated together.</p>
+      <textarea className={styles.bulk} rows={5} aria-label="Bulk final scores" value={bulk} onChange={e=>setBulk(e.target.value)} placeholder="123, 52, 60"/>
+      <button className="button" disabled={!!busy||!bulk.trim()} onClick={importResults}>Review and save finals</button>
       <p role="status">{message}</p></>}
     </section>
-    {allowed&&<section className={styles.grid}>{games.filter(g=>g.sport===sport).map(g=><article className="electric-card" key={g.id}><p className="kicker">{g.game_date}</p><h3>{g.away_team} vs. {g.home_team}</h3><a href={g.source_url} target="_blank" rel="noreferrer">Verify result</a>
+    {allowed&&<section className={styles.grid}>{games.filter(g=>g.sport===sport).map(g=><article className="electric-card" key={g.id}><p className="kicker">{g.game_date} • ID {g.id}</p><h3>{g.away_team} vs. {g.home_team}</h3><a href={g.source_url} target="_blank" rel="noreferrer">Verify result</a>
       {["away","home"].map(side=><label className={styles.field} key={side}>{g[side+"_team"]} <input type="number" min="0" step="1" value={scores[g.id]?.[side]||""} onChange={e=>change(g.id,side,e.target.value)}/></label>)}
       <button className="button" disabled={!!busy} onClick={()=>finalize(g)}>Save verified final</button></article>)}
       {!games.some(g=>g.sport===sport)&&<p>No started games awaiting results.</p>}</section>}

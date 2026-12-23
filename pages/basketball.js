@@ -60,6 +60,12 @@ export default function Basketball() {
   },[user?.id,sport,refresh]);
   const teams=useMemo(()=>[...new Set(games.filter(g=>g.sport===sport).flatMap(g=>[g.home_team,g.away_team]))].sort(),[games,sport]);
   const sportGames=games.filter(g=>g.sport===sport);
+  const boosterStandings=Object.values(standings.reduce((groups,r)=>{
+    const name=r.booster_name||"Unaffiliated";
+    const row=groups[name]||(groups[name]={name,correct:0,graded:0,total:0});
+    row.correct+=Number(r.correct);row.graded+=Number(r.graded);row.total+=Number(r.total);
+    return groups;
+  },Object.create(null))).sort((a,b)=>b.correct-a.correct||a.graded-b.graded||a.name.localeCompare(b.name));
   const isOpen=g=>!!clock&&Date.parse(g.tipoff)>clock&&g.away_score==null;
   const rows=sportGames.filter(g=>(!school||g.home_team===school||g.away_team===school)&&(past||picks[g.id]||Date.parse(g.tipoff)>clock));
   async function save(g,side){
@@ -90,12 +96,13 @@ export default function Basketball() {
       <label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
       <label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>
       <p className="kicker">{sportGames.filter(isOpen).length} open matchups • {sportGames.filter(g=>picks[g.id]).length} saved picks</p>
-      <p className={styles.note}>Initial coverage: John Marshall, Varina, Highland Springs, Glen Allen and Maury. Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
+      <p className={styles.note}>Expanded coverage: John Marshall, Varina, Highland Springs, Glen Allen, Maury, Thomas Jefferson, Huguenot, Henrico, Manchester and Armstrong (boys). Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
       <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}
     </section>
     <section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} standings</h2>
       {!user?<p>Sign in to view player standings.</p>:standings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Player</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{standings.map((r,i)=><tr key={i}><td>{r.display_name}{r.is_me?" (You)":""}<small>{r.booster_name}</small></td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Standings appear when picks are saved.</p>}
     </section>
+    {user&&<section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} booster club standings</h2>{boosterStandings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Booster club</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{boosterStandings.map(r=><tr key={r.name}><td>{r.name}</td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Club standings appear as players save predictions.</p>}</section>}
     <section className={styles.grid}>{rows.map(g=>{
       const chosen=picks[g.id],winner=g.away_score==null?null:g.away_score>g.home_score?"away":"home",open=isOpen(g);
       return <article key={g.id} className="electric-card"><p className="kicker">{label(g.tipoff)} • {winner?"FINAL":open?"OPEN":"LOCKED"}</p>
@@ -103,7 +110,7 @@ export default function Basketball() {
         {winner&&<p className={styles.score}>{g.away_score} – {g.home_score}</p>}
         <div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}>{side==="away"?g.away_team:g.home_team}{chosen===side?" ✓":""}</button>)}</div>
         <p className={styles.note}>{chosen?"Your pick: "+(chosen==="away"?g.away_team:g.home_team)+(winner?chosen===winner?" • Correct":" • Incorrect":" • Saved"):winner?"No pick saved":open?"Select your winner":"Awaiting verified result"}</p>
-        <a href={g.source_url} target="_blank" rel="noreferrer">Verify schedule</a></article>;
+        <a href={g.source_url} target="_blank" rel="noreferrer">{winner?"Verify result":"Verify schedule"}</a></article>;
     })}</section>
     {!ready?<p>Loading basketball schedule…</p>:!rows.length&&!error?<p>No listed matchups for this selection.</p>:null}
   </main>;
