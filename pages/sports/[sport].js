@@ -1,5 +1,44 @@
 import Link from "next/link";
+import { useRouter } from "next/router";
+import ArenaNav, { ARENA_VIEWS, arenaView } from "../../components/ArenaNav";
 import { SPORTS } from "../../lib/sports";
-export function getStaticPaths(){return {paths:SPORTS.filter(s=>!s.available).map(s=>({params:{sport:s.slug}})),fallback:false};}
-export function getStaticProps({params}){const sport=SPORTS.find(s=>s.slug===params.sport&&!s.available);return sport?{props:{sport}}:{notFound:true};}
-export default function SportPage({sport}){return <main className="container"><section className="electric-card scan-panel player-hero"><p className="kicker">BOOSTER BOWL / SPORTS ARENA</p><h1 className="h1"><span aria-hidden="true">{sport.icon} </span>{sport.label}</h1><p className="lede">Coverage coming soon.</p><p>Schedules, verified results and fan predictions will be available as coverage is added. No games are listed until verified.</p><div className="player-actions"><Link href="/basketball?sport=boys" className="button">Explore Basketball</Link><Link href="/football" className="button secondary">Football Results</Link><Link href="/" className="button ghost">Home</Link></div></section></main>}
+
+export function getStaticPaths() {
+  return { paths: SPORTS.filter(s => !s.available).map(s => ({ params: { sport: s.slug } })), fallback: false };
+}
+export function getStaticProps({ params }) {
+  const sport = SPORTS.find(s => s.slug === params.sport && !s.available);
+  return sport ? { props: { sport } } : { notFound: true };
+}
+
+const sections = {
+  schedule: { title: "Upcoming events", icon: "◷", description: "Verified dates, participating schools and venues will appear here." },
+  scores: { title: "Scoreboard & results", icon: "▥", description: "Verified game scores or meet and competition results will appear here." },
+  picks: { title: "Predictions", icon: "◎", description: "Free predictions will open when eligible, verified contests are configured." },
+  standings: { title: "Leaderboard", icon: "🏆", description: "Sport-specific player and booster standings will appear once predictions can be graded." },
+};
+
+export default function SportPage({ sport }) {
+  const router = useRouter();
+  const view = arenaView(router.query.view);
+  const hrefFor = id => ({ pathname: "/sports/[sport]", query: { sport: sport.slug, ...(id === "overview" ? {} : { view: id }) } });
+  const shown = view === "overview" ? ARENA_VIEWS.filter(item => item.id !== "overview").map(item => item.id) : [view];
+  return <main className="container arena-shell">
+    <section className="electric-card scan-panel player-hero">
+      <p className="kicker">BOOSTER BOWL / SPORTS ARENA</p>
+      <h1 className="h1"><span aria-hidden="true">{sport.icon} </span>{sport.label}</h1>
+      <p className="lede">Coverage coming soon.</p>
+      <p>No events or results have been published for this sport on Booster Bowl yet. Coverage will be added after verification.</p>
+      <ArenaNav current={view} hrefFor={hrefFor} />
+    </section>
+    <section className="arena-grid" aria-label={sport.label + " coverage"}>
+      {shown.map(id => <article className="electric-card arena-card" key={id}>
+        <p className="kicker"><span aria-hidden="true">{sections[id].icon}</span> AWAITING COVERAGE</p>
+        <h2>{sections[id].title}</h2>
+        <p>{sections[id].description}</p>
+        {view === "overview" && <Link className="button secondary" href={hrefFor(id)} shallow>Explore {ARENA_VIEWS.find(item => item.id === id).label}</Link>}
+      </article>)}
+    </section>
+    <div className="player-actions"><Link href="/basketball?sport=boys" className="button">Explore Basketball</Link><Link href="/football" className="button secondary">Football Results</Link><Link href="/" className="button ghost">Home</Link></div>
+  </main>;
+}

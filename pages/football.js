@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import results from "../data/football-playoffs-2026.json";
+import ArenaNav from "../components/ArenaNav";
+const archiveViews=[{id:"scores",label:"Playoff scores"},{id:"picks",label:"Archived picks"},{id:"standings",label:"Leaderboard"}];
 export default function FootballArchive(){
   const [classification,setClassification]=useState("all");
   const [round,setRound]=useState("Championship");
   const rows=results.filter(g=>(classification==="all"||g.cls===Number(classification))&&(round==="all"||g.round===round));
   return <main className="container"><section className="electric-card scan-panel dashboard-panel">
     <p className="kicker">2026 FOOTBALL ARCHIVE</p><h1>🏆 Road to the Championship</h1><p>Virginia football season complete. Published playoff results and archived standings.</p>
-    <div style={{display:"flex",gap:10,flexWrap:"wrap"}}><Link href="/leaderboard" className="button">Season standings</Link><Link href="/my-picks" className="button">My picks</Link><Link href="/basketball" className="button secondary">Basketball</Link></div>
+    <ArenaNav current="scores" items={archiveViews} hrefFor={id=>id==="scores"?"/football":id==="picks"?"/my-picks":"/leaderboard"} /><Link href="/basketball" className="button secondary">Basketball</Link>
     <p>Some regular-season records remain under review. Playoff scores below are published results, not additional pick contests.</p>
     <label>Class <select value={classification} onChange={e=>setClassification(e.target.value)}><option value="all">All classes</option>{[1,2,3,4,5,6].map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>{" "}
     <label>Round <select value={round} onChange={e=>setRound(e.target.value)}>{["Championship","State semifinals","Region finals","Region semifinals","First round","all"].map(r=><option key={r} value={r}>{r==="all"?"All rounds":r}</option>)}</select></label>
