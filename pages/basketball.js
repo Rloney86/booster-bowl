@@ -108,7 +108,7 @@ export default function Basketball() {
   }
   return <main className="container">
     <section className="electric-card dashboard-panel scan-panel">
-      <p className="kicker">2026–27 WINTER SEASON // PICK ARENA</p><h1>🏀 Booster Bowl Basketball</h1>
+      <p className="kicker">2026–27 VARSITY SEASON</p><h1>Basketball</h1>
       <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
       <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
       <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{router.push({pathname:"/basketball",query:{sport:s,...(view==="overview"?{}:{view})}},undefined,{shallow:true});}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&showPickControls&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
@@ -124,7 +124,7 @@ export default function Basketball() {
       {showPickControls&&<label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>}
       {showPickControls&&user&&<label className={styles.field}><input type="checkbox" checked={mine} onChange={e=>setMine(e.target.checked)}/> My saved picks only</label>}
       <p className="kicker">{sportGames.filter(isOpen).length} open matchups • {sportGames.filter(g=>picks[g.id]).length} saved picks</p>
-      <p className={styles.note}>Expanded Virginia coverage, including Richmond, Hampton Roads, Southwest Virginia and the Charlottesville area. Schedules checked December 23, 2026. Times are Eastern and subject to change. No payment required.</p>
+      <p className={styles.note}>Expanded Virginia coverage, including Richmond, Hampton Roads, Southwest Virginia and the Charlottesville area. Schedules are updated as verified fixtures become available. Times are Eastern and subject to change. No payment required.</p>
       <p className={styles.note}>{rows.length} matching games. Filters match an individual participating school; unclassified or ambiguous schools remain visible in All. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p>
       </>}
       <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}

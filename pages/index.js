@@ -1,98 +1,38 @@
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import TacticalHudPanel from "../components/TacticalHudPanel";
-
-const STORAGE_KEY = "bb_selected_booster";
-
-export default function Home() {
-  const [selected, setSelected] = useState(null);
-
-  useEffect(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) setSelected(JSON.parse(raw));
-    } catch {}
-  }, []);
-
-  return (
-    <main className="container">
-      <section className="hero">
-        <p className="kicker"><span className="kicker-dot" /> LIVE BOOSTER BOWL DASHBOARD</p>
-        <h1 className="h1"><span className="grad-text">Booster Bowl</span></h1>
-        <p className="lede">
-          A high-voltage community fundraiser built around weekly picks, school pride, and season-long bragging rights.
-        </p>
-      </section>
-
-      <div className="home-hud-layout">
-        <TacticalHudPanel selectedBooster={selected} />
-
-        <div className="home-main-stack">
-          <section className="electric-card scan-panel dashboard-panel hud-grid-card">
-            <div className="home-dashboard-header">
-              <div>
-                <p className="kicker">PERFORMANCE CORE</p>
-                <h2>Dashboard Statistics</h2>
-                <p className="dashboard-subtext">Football season wrap-up • Winter basketball picks are open.</p>
-              </div>
-              <Link href="/basketball" className="electric-action">Make Basketball Picks <span aria-hidden="true">↗</span></Link>
-            </div>
-
-            <div className="dashboard-stat-grid">
-              <StatCard label="FOOTBALL" value="FINAL" />
-              <StatCard label="BASKETBALL" value="OPEN" accent="electric-card-violet" />
-              <StatCard label="BOOSTER STATUS" value={selected ? "READY" : "START"} accent="electric-card-lime" ready={Boolean(selected)} />
-            </div>
-          </section>
-
-          <section className="home-feature-grid">
-            <article className="electric-card home-feature-card">
-              <p className="kicker">01 / REPRESENT</p>
-              <h2>Choose Your Booster</h2>
-              <p>Select the school program you want to support.</p>
-              <Link href="/booster?next=basketball" className="button">Choose a Booster Club</Link>
-            </article>
-
-            <article className="electric-card electric-card-violet home-feature-card">
-              <p className="kicker kicker-violet">02 / COMPETE</p>
-              <h2>Winter Basketball</h2>
-              <p>Make free predictions for boys’ and girls’ varsity matchups.</p>
-              <Link href="/basketball" className="button secondary">Basketball Pick Arena</Link>
-              <Link href="/football" className="button secondary" style={{marginTop:8}}>Football Results</Link>
-            </article>
-
-            <article className="electric-card electric-card-lime home-feature-card">
-              <p className="kicker kicker-lime">03 / CLIMB</p>
-              <h2>Track Your Rank</h2>
-              <p>See accuracy, momentum, and leaderboard movement.</p>
-              <Link href="/leaderboard" className="button secondary">View Leaderboard</Link>
-              <Link href="/dashboard" className="button secondary" style={{marginTop:8}}>My Player Dashboard</Link>
-            </article>
-          </section>
-
-          {selected ? (
-            <section className="electric-card scan-panel active-support-card">
-              <p className="kicker">ACTIVE SUPPORT</p>
-              <p>Supporting <strong>{selected.name}</strong> ({selected.school}).</p>
-            </section>
-          ) : null}
-
-          <footer className="home-footer">
-            Built for schools, families, and community pride.
-          </footer>
-        </div>
-      </div>
-    </main>
-  );
+import {useEffect,useState} from "react";
+const STORAGE_KEY="bb_selected_booster";
+const actions=[
+ {title:"Boys' basketball",desc:"Choose winners before tipoff.",label:"Make picks",icon:"🏀",href:"/basketball?sport=boys&view=picks",featured:true},
+ {title:"Girls' basketball",desc:"Follow varsity matchups and make picks.",label:"Make picks",icon:"🏀",href:"/basketball?sport=girls&view=picks",featured:true},
+ {title:"Boys' scores",desc:"See verified final results.",label:"View scores",icon:"📋",href:"/basketball?sport=boys&view=scores"},
+ {title:"Girls' scores",desc:"See verified final results.",label:"View scores",icon:"📋",href:"/basketball?sport=girls&view=scores"},
+ {title:"My dashboard",desc:"Your saved picks, accuracy and rank.",label:"View my record",icon:"📊",href:"/dashboard"},
+ {title:"Leaderboard",desc:"Compare your picks with other fans.",label:"View standings",icon:"🏆",href:"/leaderboard"},
+ {title:"Football archive",desc:"Revisit the 2026 championship results.",label:"View results",icon:"🏈",href:"/football"},
+ {title:"Community",desc:"Connect with your school community.",label:"Explore community",icon:"👥",href:"/community"},
+];
+export default function Home(){
+ const [selected,setSelected]=useState(null);
+ useEffect(()=>{try{const raw=localStorage.getItem(STORAGE_KEY);if(raw)setSelected(JSON.parse(raw));}catch{}},[]);
+ return <main className="container">
+  <section className="home-sports-hero">
+   <div className="sports-season"><span className="kicker-dot" aria-hidden="true"/> Virginia high school sports · Winter 2026–27</div>
+   <h1 className="h1">Booster Bowl</h1>
+   <p className="lede">Your school. Your picks. Your bragging rights.</p>
+  </section>
+  <section aria-labelledby="play-heading">
+   <h2 className="sports-section-heading" id="play-heading">Basketball season</h2>
+   <div className="sports-action-grid">{actions.slice(0,4).map(a=><ActionCard key={a.href} action={a}/>)}</div>
+  </section>
+  <section aria-labelledby="fan-heading">
+   <h2 className="sports-section-heading" id="fan-heading">Your fan hub</h2>
+   <div className="sports-action-grid">{actions.slice(4).map(a=><ActionCard key={a.href} action={a}/>)}</div>
+  </section>
+  <section className="card sports-booster-card">
+   <div><h2>{selected?"Your booster club":"Represent your school"}</h2><p>{selected?selected.name+(selected.school?" · "+selected.school:""):"Choose the school program you support."}</p></div>
+   <Link className="button" href="/booster?next=basketball">{selected?"Change booster":"Choose a booster"}</Link>
+  </section>
+  <footer className="home-footer" style={{marginTop:20}}>Built for schools, families and community pride.</footer>
+ </main>;
 }
-
-function StatCard({ label, value, accent = "", ready = false }) {
-  return (
-    <article className={`electric-card stat-card ${accent}`}>
-      <p className="stat-label">{label}</p>
-      <div className="neon-number stat-value">{value}</div>
-      <div className="stat-track"><span className={ready ? "stat-ready" : ""} /></div>
-    </article>
-  );
-}
-
+function ActionCard({action:a}){return <Link href={a.href} className={"sports-action-card"+(a.featured?" featured":"")}><span className="sports-card-icon" aria-hidden="true">{a.icon}</span><h3>{a.title}</h3><p>{a.desc}</p><span className="sports-card-link">{a.label} →</span></Link>}

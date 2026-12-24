@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 const POSTS = [
-  { id: 1, initials: "JF", name: "Jordan Fields", handle: "@jfields", time: "4m", content: "Locked in my weekly Booster Bowl picks. That featured matchup is going to be electric.", likes: 28, replies: 6, reposts: 4 },
+  { id: 1, initials: "JF", name: "Jordan Fields", handle: "@jfields", time: "4m", content: "Locked in my weekly Booster Bowl picks. That featured matchup is going to be exciting.", likes: 28, replies: 6, reposts: 4 },
   { id: 2, initials: "MT", name: "Maya Thompson", handle: "@mayat", time: "18m", content: "Our booster club just reached another fundraising milestone. Community support really matters.", likes: 54, replies: 12, reposts: 9 },
   { id: 3, initials: "DC", name: "Darius Cole", handle: "@dc11", time: "31m", content: "Friday night lights, rivalry energy, and a packed stadium. This is what high school football is about.", likes: 81, replies: 17, reposts: 15 },
 ];
@@ -18,11 +18,11 @@ export default function CommunityFeed() {
     <section className="community-feed">
       <header className="community-header">
         <div>
-          <span className="community-eyebrow">COMMUNITY SIGNAL</span>
-          <h1>Booster Lounge</h1>
-          <p>Fans, families, players, and booster clubs—all in one electric community feed.</p>
+          <span className="community-eyebrow">SCHOOL COMMUNITY</span>
+          <h1>Booster Community</h1>
+          <p>Fans, families, players, and booster clubs—all in one place.</p>
         </div>
-        <span className="community-live">● LIVE FEED</span>
+        <span className="community-live">SAMPLE FEED</span>
       </header>
 
       <div className="community-grid">

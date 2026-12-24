@@ -42,7 +42,7 @@ export default function PlayerDashboard(){
   const rank=mine&&Number(mine.graded)>0?1+state.standings.filter(r=>Number(r.graded)>0&&(Number(r.correct)>Number(mine.correct)||(Number(r.correct)===Number(mine.correct)&&Number(r.graded)<Number(mine.graded)))).length:null;
   return <main className="container player-command">
     <section className="electric-card scan-panel player-hero">
-      <p className="kicker">PLAYER HUD / WINTER 26–27</p><h1 className="h1">Player Command Center</h1>
+      <p className="kicker">WINTER 2026–27</p><h1 className="h1">My Dashboard</h1>
       <p>{state.profile?.display_name?`Welcome back, ${state.profile.display_name}.`:'Your picks. Your progress. Your school pride.'}</p>
       {state.profile?.booster_name&&<p>Supporting <strong>{state.profile.booster_name}</strong>{state.profile.school_name?` · ${state.profile.school_name}`:''}</p>}
       <div className="player-actions"><Link href="/basketball" className="button">Make Picks</Link><Link href="/my-picks" className="button secondary">Football History</Link><Link href="/booster?next=basketball" className="button secondary">Choose Booster</Link>{state.phase==='guest'&&<button className="button" onClick={login}>Login</button>}</div>
@@ -53,7 +53,7 @@ export default function PlayerDashboard(){
         {[["Saved picks",stats.total],["Correct",stats.correct],["Accuracy",stats.graded?`${Math.round(100*stats.correct/stats.graded)}%`:'—'],["Rank",rank?`#${rank}`:'—'],["Correct streak",stats.streak],["Awaiting result",stats.pending]].map(([label,value])=><article className="electric-card player-stat" key={label}><p className="kicker">{label}</p><strong className="neon-number">{value}</strong></article>)}
       </section>
       <p className="player-note">Accuracy and streak use graded picks only. Rank follows correct picks, then fewer graded picks; ungraded players are not ranked.{state.rankError?' Standings temporarily unavailable.':''}</p>
-      <section className="card"><h2>Upcoming saved picks</h2>{stats.upcoming.length?stats.upcoming.slice(0,8).map(p=><Pick key={p.game_id} pick={p}/>):<p>No upcoming saved picks in this division. <Link href="/basketball">Visit the pick arena.</Link></p>}</section>
+      <section className="card"><h2>Upcoming saved picks</h2>{stats.upcoming.length?stats.upcoming.slice(0,8).map(p=><Pick key={p.game_id} pick={p}/>):<p>No upcoming saved picks in this division. <Link href="/basketball">Make basketball picks.</Link></p>}</section>
       <section className="card"><h2>Recent graded picks</h2>{stats.completed.length?stats.completed.slice(0,8).map(p=><Pick key={p.game_id} pick={p}/>):<p>No graded picks yet. Your results appear after final scores are verified.</p>}</section>
     </>}
   </main>;

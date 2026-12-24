@@ -182,9 +182,9 @@ export default function MyApp({ Component, pageProps }) {
     <>
       <header className="bb-site-header"
         style={{
-          background: "var(--bb-header, rgba(5, 5, 8, .88))",
+          background: "var(--bb-header)",
           padding: "14px 20px",
-          borderBottom: "1px solid rgba(0, 240, 255, .6)",
+          borderBottom: "1px solid var(--border)",
           position: "relative",
           zIndex: 50,
         }}
@@ -203,7 +203,7 @@ export default function MyApp({ Component, pageProps }) {
             <img
               src="/booster-bowl-logo.png"
               alt="Booster Bowl"
-              style={{ height: 52 }}
+              style={{ height: 48, maxWidth: 155, objectFit: "contain" }}
             />
           </Link>
 
@@ -217,9 +217,9 @@ export default function MyApp({ Component, pageProps }) {
                 minWidth: 82,
                 height: 42,
                 padding: "0 12px",
-                borderRadius: 999,
-                border: user ? "2px solid #39ff14" : "1px solid rgba(0, 240, 255, .5)",
-                background: user ? "rgba(57, 255, 20, .16)" : "var(--surface-solid)",
+                borderRadius: 8,
+                border: "1px solid var(--border)",
+                background: user ? "var(--selection)" : "var(--surface-solid)",
                 color: "var(--text)",
                 cursor: "pointer",
                 fontSize: 15,
@@ -345,7 +345,7 @@ export default function MyApp({ Component, pageProps }) {
             <Link href="/community" style={navLink}>Community</Link>
             <Link href="/about" style={navLink}>About</Link>
           </nav>
-          {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS / SELECT YOUR ARENA</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>{s.coverage==="schedule-results"?"Schedule & results":"Coming soon"}</small>}</span></Link>)}</div></div>}
+          {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS · SELECT A SPORT</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>{s.coverage==="schedule-results"?"Schedule & results":"Coming soon"}</small>}</span></Link>)}</div></div>}
           <label className="bb-theme-control"><span aria-hidden="true">{themeNow && selectTheme(themePreference,themeNow)==="light"?"☀":"☾"}</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
         </div>
       </header>
