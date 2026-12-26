@@ -1,0 +1,1622 @@
+[
+  {
+    "sport": "girls",
+    "game_date": "2026-11-30",
+    "game_time": "6:30pm",
+    "away_team": "Centreville",
+    "home_team": "Hayfield",
+    "away_score": 34,
+    "home_score": 36,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-02",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Franklin County",
+    "away_score": 59,
+    "home_score": 48,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-02",
+    "game_time": "7:15pm",
+    "away_team": "Briar Woods",
+    "home_team": "Centreville",
+    "away_score": 23,
+    "home_score": 37,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-02",
+    "game_time": "7:00pm",
+    "away_team": "Franklin County",
+    "home_team": "Christiansburg",
+    "away_score": 31,
+    "home_score": 65,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-02",
+    "game_time": "7:00pm",
+    "away_team": "George C. Marshall",
+    "home_team": "Broad Run",
+    "away_score": 36,
+    "home_score": 28,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-03",
+    "game_time": "7:00pm",
+    "away_team": "Centreville",
+    "home_team": "South County",
+    "away_score": 40,
+    "home_score": 75,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-04",
+    "game_time": "7:00pm",
+    "away_team": "Blacksburg",
+    "home_team": "Auburn",
+    "away_score": 61,
+    "home_score": 49,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-04",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Stone Bridge",
+    "away_score": 68,
+    "home_score": 63,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-04",
+    "game_time": "8:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Abingdon",
+    "away_score": 45,
+    "home_score": 33,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-04",
+    "game_time": "5:30pm",
+    "away_team": "Blacksburg",
+    "home_team": "Auburn",
+    "away_score": 56,
+    "home_score": 50,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-04",
+    "game_time": "6:30pm",
+    "away_team": "Christiansburg",
+    "home_team": "Abingdon",
+    "away_score": 41,
+    "home_score": 36,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-04",
+    "game_time": "6:45pm",
+    "away_team": "Stone Bridge",
+    "home_team": "Broad Run",
+    "away_score": 66,
+    "home_score": 41,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-05",
+    "game_time": "1:40pm",
+    "away_team": "E.C. Glass",
+    "home_team": "Christiansburg",
+    "away_score": 57,
+    "home_score": 51,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-07",
+    "game_time": "7:00pm",
+    "away_team": "Carroll County",
+    "home_team": "Christiansburg",
+    "away_score": 51,
+    "home_score": 94,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-07",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Langley",
+    "away_score": 50,
+    "home_score": 64,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-07",
+    "game_time": "6:45pm",
+    "away_team": "Riverside",
+    "home_team": "Broad Run",
+    "away_score": 83,
+    "home_score": 87,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-07",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Riverside",
+    "away_score": 42,
+    "home_score": 35,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-07",
+    "game_time": "7:30pm",
+    "away_team": "Langley",
+    "home_team": "Centreville",
+    "away_score": 43,
+    "home_score": 30,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-08",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Parry McCluer",
+    "away_score": 50,
+    "home_score": 25,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-08",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Floyd County",
+    "away_score": 50,
+    "home_score": 49,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-09",
+    "game_time": "6:00pm",
+    "away_team": "Auburn",
+    "home_team": "Glenvar",
+    "away_score": 52,
+    "home_score": 60,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-09",
+    "game_time": "7:30pm",
+    "away_team": "Fairfax",
+    "home_team": "Centreville",
+    "away_score": 50,
+    "home_score": 47,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-10",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Jefferson Forest",
+    "away_score": 56,
+    "home_score": 54,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-10",
+    "game_time": "7:30pm",
+    "away_team": "James W. Robinson",
+    "home_team": "Centreville",
+    "away_score": 35,
+    "home_score": 45,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-10",
+    "game_time": "7:00pm",
+    "away_team": "Lightridge",
+    "home_team": "Broad Run",
+    "away_score": 53,
+    "home_score": 51,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-10",
+    "game_time": "7:30pm",
+    "away_team": "Auburn",
+    "home_team": "Northwood",
+    "away_score": 58,
+    "home_score": 37,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-10",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Lightridge",
+    "away_score": 28,
+    "home_score": 56,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-10",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "James W. Robinson",
+    "away_score": 57,
+    "home_score": 32,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-10",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Staunton River",
+    "away_score": 30,
+    "home_score": 60,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-11",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Floyd County",
+    "away_score": 30,
+    "home_score": 64,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-12",
+    "game_time": "11:30am",
+    "away_team": "Broad Run",
+    "home_team": "Forest Park",
+    "away_score": 45,
+    "home_score": 46,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-14",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Wakefield",
+    "away_score": 62,
+    "home_score": 65,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-14",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Patrick Henry (Roanoke)",
+    "away_score": 57,
+    "home_score": 50,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-14",
+    "game_time": "7:30pm",
+    "away_team": "Wakefield",
+    "home_team": "Centreville",
+    "away_score": 31,
+    "home_score": 70,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-15",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Hidden Valley",
+    "away_score": 64,
+    "home_score": 43,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-16",
+    "game_time": "7:00pm",
+    "away_team": "Hidden Valley",
+    "home_team": "Christiansburg",
+    "away_score": 37,
+    "home_score": 76,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-16",
+    "game_time": "6:45pm",
+    "away_team": "South Lakes",
+    "home_team": "Broad Run",
+    "away_score": 37,
+    "home_score": 54,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-16",
+    "game_time": "7:00pm",
+    "away_team": "Northwood",
+    "home_team": "Auburn",
+    "away_score": 28,
+    "home_score": 59,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-17",
+    "game_time": "7:00pm",
+    "away_team": "Abingdon",
+    "home_team": "Christiansburg",
+    "away_score": 50,
+    "home_score": 51,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-18",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Giles",
+    "away_score": 71,
+    "home_score": 74,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-18",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "William Byrd",
+    "away_score": 50,
+    "home_score": 34,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-18",
+    "game_time": "5:30pm",
+    "away_team": "Auburn",
+    "home_team": "Giles",
+    "away_score": 50,
+    "home_score": 31,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-18",
+    "game_time": "5:30pm",
+    "away_team": "Broad Run",
+    "home_team": "Briar Woods",
+    "away_score": 27,
+    "home_score": 61,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-18",
+    "game_time": "7:00pm",
+    "away_team": "Patrick Henry (Roanoke)",
+    "home_team": "Christiansburg",
+    "away_score": 36,
+    "home_score": 63,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-19",
+    "game_time": "1:00pm",
+    "away_team": "Broad Run",
+    "home_team": "Westfield",
+    "away_score": 65,
+    "home_score": 66,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-19",
+    "game_time": "12:30pm",
+    "away_team": "Centreville",
+    "home_team": "Potomac Senior",
+    "away_score": 51,
+    "home_score": 65,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-21",
+    "game_time": "7:30pm",
+    "away_team": "Yorktown",
+    "home_team": "Centreville",
+    "away_score": 57,
+    "home_score": 37,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-21",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Yorktown",
+    "away_score": 38,
+    "home_score": 37,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-21",
+    "game_time": "7:00pm",
+    "away_team": "Jefferson Forest",
+    "home_team": "Christiansburg",
+    "away_score": 74,
+    "home_score": 66,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-22",
+    "game_time": "7:00pm",
+    "away_team": "William Fleming",
+    "home_team": "Christiansburg",
+    "away_score": 52,
+    "home_score": 62,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-23",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Parry McCluer",
+    "away_score": 31,
+    "home_score": 53,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-28",
+    "game_time": "7:45pm",
+    "away_team": "Auburn",
+    "home_team": "Northside",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-28",
+    "game_time": "10:00am",
+    "away_team": "Broad Run",
+    "home_team": "Oakton",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-29",
+    "game_time": "1:30pm",
+    "away_team": "Thomas Edison",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2026-12-30",
+    "game_time": "1:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Turner Ashby",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2026-12-30",
+    "game_time": "11:45am",
+    "away_team": "Thomas Jefferson S&T",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-02",
+    "game_time": "5:00pm",
+    "away_team": "Spotswood",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-05",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Potomac Falls",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-05",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Oakton",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-05",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Cave Spring",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-05",
+    "game_time": "7:00pm",
+    "away_team": "Galax",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-05",
+    "game_time": "7:00pm",
+    "away_team": "Cave Spring",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-05",
+    "game_time": "5:30pm",
+    "away_team": "Galax",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-05",
+    "game_time": "7:30pm",
+    "away_team": "Oakton",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-05",
+    "game_time": "6:45pm",
+    "away_team": "Potomac Falls",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-06",
+    "game_time": "7:00pm",
+    "away_team": "William Byrd",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-07",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Blacksburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-08",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Freedom (South Riding)",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-08",
+    "game_time": "7:00pm",
+    "away_team": "Salem (Salem)",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-08",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Salem (Salem)",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-08",
+    "game_time": "6:45pm",
+    "away_team": "Freedom (South Riding)",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-09",
+    "game_time": "3:30pm",
+    "away_team": "Auburn",
+    "home_team": "Eastern Montgomery",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-09",
+    "game_time": "1:30pm",
+    "away_team": "Chantilly",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-09",
+    "game_time": "12:30pm",
+    "away_team": "Auburn",
+    "home_team": "Eastern Montgomery",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-11",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "William Fleming",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-11",
+    "game_time": "7:30pm",
+    "away_team": "Lake Braddock",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-11",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Lake Braddock",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-12",
+    "game_time": "8:30pm",
+    "away_team": "Auburn",
+    "home_team": "Bland County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-12",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Pulaski County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-12",
+    "game_time": "7:30pm",
+    "away_team": "South Lakes",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-12",
+    "game_time": "5:30pm",
+    "away_team": "Auburn",
+    "home_team": "Bland County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-12",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "South Lakes",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-12",
+    "game_time": "7:00pm",
+    "away_team": "Pulaski County",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-13",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Stone Bridge",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-14",
+    "game_time": "6:45pm",
+    "away_team": "Tuscarora",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-14",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Tuscarora",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-15",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Blacksburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-15",
+    "game_time": "7:00pm",
+    "away_team": "Fort Chiswell",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-15",
+    "game_time": "7:30pm",
+    "away_team": "Westfield",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-15",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Westfield",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-15",
+    "game_time": "5:30pm",
+    "away_team": "Christiansburg",
+    "home_team": "Blacksburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-15",
+    "game_time": "5:30pm",
+    "away_team": "Fort Chiswell",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-16",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Fairfax",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-19",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Grayson County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-19",
+    "game_time": "7:15pm",
+    "away_team": "Broad Run",
+    "home_team": "Dominion",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-19",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Hidden Valley",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-19",
+    "game_time": "5:30pm",
+    "away_team": "Auburn",
+    "home_team": "Grayson County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-19",
+    "game_time": "6:45pm",
+    "away_team": "Dominion",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-19",
+    "game_time": "7:00pm",
+    "away_team": "Hidden Valley",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-20",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "James Madison",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-20",
+    "game_time": "7:00pm",
+    "away_team": "Herndon",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-20",
+    "game_time": "7:30pm",
+    "away_team": "James Madison",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-21",
+    "game_time": "7:00pm",
+    "away_team": "Franklin County",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-21",
+    "game_time": "7:00pm",
+    "away_team": "Giles",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-21",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Franklin County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-21",
+    "game_time": "5:30pm",
+    "away_team": "Giles",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-22",
+    "game_time": "7:15pm",
+    "away_team": "Broad Run",
+    "home_team": "Heritage (Leesburg)",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-22",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Chantilly",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-22",
+    "game_time": "7:00pm",
+    "away_team": "Patrick Henry (Roanoke)",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-22",
+    "game_time": "1:00pm",
+    "away_team": "Auburn",
+    "home_team": "Rockbridge County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-22",
+    "game_time": "7:30pm",
+    "away_team": "Chantilly",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-22",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Patrick Henry (Roanoke)",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-22",
+    "game_time": "7:15pm",
+    "away_team": "Heritage (Leesburg)",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-25",
+    "game_time": "7:15pm",
+    "away_team": "Loudoun Valley",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-25",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Loudoun Valley",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-26",
+    "game_time": "7:00pm",
+    "away_team": "George Wythe",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-26",
+    "game_time": "7:30pm",
+    "away_team": "Oakton",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-26",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Oakton",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-26",
+    "game_time": "5:30pm",
+    "away_team": "George Wythe",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-27",
+    "game_time": "7:00pm",
+    "away_team": "William Byrd",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-27",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "William Byrd",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-28",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Rock Ridge",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-28",
+    "game_time": "6:45pm",
+    "away_team": "Rock Ridge",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-29",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Galax",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-29",
+    "game_time": "7:00pm",
+    "away_team": "Cave Spring",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-29",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "South Lakes",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-29",
+    "game_time": "5:30pm",
+    "away_team": "Auburn",
+    "home_team": "Galax",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-29",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Cave Spring",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-01-29",
+    "game_time": "7:30pm",
+    "away_team": "South Lakes",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-01-30",
+    "game_time": "7:00pm",
+    "away_team": "Northside",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-01",
+    "game_time": "5:30pm",
+    "away_team": "Broad Run",
+    "home_team": "Park View",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-01",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Westfield",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-01",
+    "game_time": "6:45pm",
+    "away_team": "Park View",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-01",
+    "game_time": "5:30pm",
+    "away_team": "Parry McCluer",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-01",
+    "game_time": "7:30pm",
+    "away_team": "Westfield",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-02",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Salem (Salem)",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-02",
+    "game_time": "7:00pm",
+    "away_team": "Salem (Salem)",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-03",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Blacksburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-03",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Loudoun County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-03",
+    "game_time": "6:45pm",
+    "away_team": "Loudoun County",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-05",
+    "game_time": "7:00pm",
+    "away_team": "Bland County",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-05",
+    "game_time": "7:30pm",
+    "away_team": "James Madison",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-05",
+    "game_time": "7:00pm",
+    "away_team": "Pulaski County",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-05",
+    "game_time": "7:30pm",
+    "away_team": "Woodgrove",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-05",
+    "game_time": "5:30pm",
+    "away_team": "Bland County",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-05",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "James Madison",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-05",
+    "game_time": "7:00pm",
+    "away_team": "Christiansburg",
+    "home_team": "Pulaski County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-08",
+    "game_time": "7:00pm",
+    "away_team": "Eastern Montgomery",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-08",
+    "game_time": "5:30pm",
+    "away_team": "Eastern Montgomery",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-09",
+    "game_time": "8:30pm",
+    "away_team": "Auburn",
+    "home_team": "Fort Chiswell",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-09",
+    "game_time": "7:00pm",
+    "away_team": "Blacksburg",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-09",
+    "game_time": "6:45pm",
+    "away_team": "Park View",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-09",
+    "game_time": "7:00pm",
+    "away_team": "Auburn",
+    "home_team": "Fort Chiswell",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-09",
+    "game_time": "5:30pm",
+    "away_team": "Blacksburg",
+    "home_team": "Christiansburg",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/christiansburg/christiansburg-blue-demons/basketball/girls/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-09",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Park View",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-10",
+    "game_time": "7:30pm",
+    "away_team": "Chantilly",
+    "home_team": "Centreville",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-10",
+    "game_time": "7:30pm",
+    "away_team": "Centreville",
+    "home_team": "Chantilly",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/clifton/centreville-wildcats/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-11",
+    "game_time": "7:00pm",
+    "away_team": "Grayson County",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-11",
+    "game_time": "5:30pm",
+    "away_team": "Grayson County",
+    "home_team": "Auburn",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/riner/auburn-eagles/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-12",
+    "game_time": "6:45pm",
+    "away_team": "Loudoun County",
+    "home_team": "Broad Run",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  },
+  {
+    "sport": "girls",
+    "game_date": "2027-02-12",
+    "game_time": "6:45pm",
+    "away_team": "Broad Run",
+    "home_team": "Loudoun County",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/girls/schedule/"
+  },
+  {
+    "sport": "boys",
+    "game_date": "2027-02-16",
+    "game_time": "7:30pm",
+    "away_team": "Broad Run",
+    "home_team": "Woodgrove",
+    "away_score": null,
+    "home_score": null,
+    "source_url": "https://www.maxpreps.com/va/ashburn/broad-run-spartans/basketball/schedule/"
+  }
+]
