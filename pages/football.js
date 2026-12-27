@@ -1,3 +1,4 @@
+import { SchoolMatchup } from "../components/SchoolIdentity";
 import Link from "next/link";
 import { useState } from "react";
 import results from "../data/football-playoffs-2026.json";
@@ -14,5 +15,5 @@ export default function FootballArchive(){
     <label>Class <select value={classification} onChange={e=>setClassification(e.target.value)}><option value="all">All classes</option>{[1,2,3,4,5,6].map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>{" "}
     <label>Round <select value={round} onChange={e=>setRound(e.target.value)}>{["Championship","State semifinals","Region finals","Region semifinals","First round","all"].map(r=><option key={r} value={r}>{r==="all"?"All rounds":r}</option>)}</select></label>
     <p><a href="https://highschoolfootballamerica.com/2026-virginia-high-school-football-playoff-scores-from-every-round/" target="_blank" rel="noreferrer">Published playoff scores</a> • <a href="https://www.vhsl.org/football/" target="_blank" rel="noreferrer">VHSL football</a></p>
-  </section><section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:12,marginTop:16}}>{rows.map((g,i)=><article className="electric-card" key={g.cls+g.round+g.winner+g.opponent+i}><p className="kicker">CLASS {g.cls} • {g.round}</p><h3>{g.winner}</h3><p className="neon-number">{g.winnerScore} – {g.opponentScore}</p><p>{g.opponent}</p>{g.round==="Championship"&&<p className="kicker kicker-lime">🏆 {g.winner} • State champion</p>}</article>)}</section></main>;
+  </section><section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:12,marginTop:16}}>{rows.map((g,i)=><article className="electric-card" key={g.cls+g.round+g.winner+g.opponent+i}><p className="kicker">CLASS {g.cls} • {g.round}</p><SchoolMatchup first={g.winner} second={g.opponent} firstScore={g.winnerScore} secondScore={g.opponentScore}/>{g.round==="Championship"&&<p className="kicker kicker-lime">🏆 {g.winner} • State champion</p>}</article>)}</section></main>;
 }

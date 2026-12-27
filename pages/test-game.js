@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase";
 
@@ -162,7 +163,7 @@ export default function TestGame() {
             </h2>
             <p style={{ marginTop: 0, opacity: .82 }}>One half. One pick. Who closes it out?</p>
             <h2 style={{ margin: "22px 0" }}>
-              {game.away} <span style={{ color: "#fbbf24" }}>VS.</span> {game.home}
+              <span className="school-inline-matchup"><SchoolName name={game.away}/><span style={{ color: "#fbbf24" }}>VS.</span><SchoolName name={game.home}/></span>
             </h2>
 
             <label htmlFor="test-display-name" style={{ display: "block", textAlign: "left", marginBottom: 7 }}>
@@ -189,7 +190,7 @@ export default function TestGame() {
                     transform: pick === team ? "scale(1.02)" : "none",
                   }}
                 >
-                  {pick === team ? "✅ " : "🏈 "}Pick {team}
+                  {pick === team ? "✅ " : "🏈 "}Pick <SchoolName name={team} compact/>
                 </button>
               ))}
             </div>
@@ -217,7 +218,7 @@ export default function TestGame() {
                   { team: game.home, rows: homePicks },
                 ].map(({ team, rows }) => (
                   <div key={team} style={{ padding: 14, border: "1px solid #334155", borderRadius: 12 }}>
-                    <b style={{ color: "#fbbf24" }}>{team} — {rows.length}</b>
+                    <b style={{ color: "#fbbf24" }}><SchoolName name={team} compact/> — {rows.length}</b>
                     <div style={{ marginTop: 8, opacity: rows.length ? 1 : .65 }}>
                       {rows.length ? rows.map((row, index) => (
                         <span key={`${row.display_name}-${row.updated_at}-${index}`}>

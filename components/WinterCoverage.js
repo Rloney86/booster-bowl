@@ -1,3 +1,4 @@
+import { SchoolName } from "./SchoolIdentity";
 import Link from "next/link";
 
 const dateText = value => new Intl.DateTimeFormat("en-US", {
@@ -22,7 +23,7 @@ function ResultCard({ result }) {
     <p>{result.event} · Leading finishers</p>
     <table className="winter-table">
       <thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">{result.unit}</th></tr></thead>
-      <tbody>{result.rows.map((row, i) => <tr key={i}><td>{row.rank}</td><td>{row.team}</td><td>{row.mark}</td></tr>)}</tbody>
+      <tbody>{result.rows.map((row, i) => <tr key={i}><td>{row.rank}</td><td><SchoolName name={row.team} compact/></td><td>{row.mark}</td></tr>)}</tbody>
     </table>
     <a href={result.source} target="_blank" rel="noreferrer">Full published results ↗</a>
   </article>;

@@ -473,3 +473,28 @@ hr {border-color:var(--border);}
 html[data-bb-theme="light"] .button[aria-pressed="true"],html[data-bb-theme="light"] .winter-pick-options button[aria-pressed="true"] {background:var(--selection);color:var(--text);border:2px solid var(--cyan);}
 .button[aria-pressed="true"]:focus-visible,.button.secondary[aria-pressed="true"]:focus-visible {outline:3px solid var(--cyan);outline-offset:3px;}
 .sports-action-card:focus-visible {outline:3px solid var(--cyan);outline-offset:3px;}
+
+/* Shared school identity: same dimensions on light/dark and all sports. */
+.school-name {
+  --school-mark-size:36px;
+  display:inline-flex; align-items:center; gap:8px; min-width:0; max-width:100%;
+  vertical-align:middle; line-height:1.25; text-align:left;
+}
+.school-name-compact { --school-mark-size:24px; gap:6px; }
+.school-mark {
+  flex:0 0 var(--school-mark-size); width:var(--school-mark-size); height:var(--school-mark-size);
+  display:grid; place-items:center; overflow:hidden; border-radius:7px;
+  border:1px solid #cbd5e1; background:#fff; box-sizing:border-box;
+}
+.school-mark img { display:block; width:100%; height:100%; padding:2px; object-fit:contain; }
+.school-mark-fallback { background:#e8edf4; color:#26364b; font-size:11px; font-weight:850; letter-spacing:.025em; }
+.school-name-compact .school-mark-fallback {font-size:9px;border-radius:5px;}
+.school-name-label { min-width:0; overflow-wrap:anywhere; white-space:normal; }
+.school-inline-matchup { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.school-matchup { display:grid; gap:0; margin:8px 0 12px; }
+.school-matchup-row { display:flex; align-items:center; justify-content:space-between; min-width:0; gap:12px; padding:8px 0; font-weight:750; font-size:1.05rem; }
+.school-matchup-row + .school-matchup-row { border-top:1px solid var(--border); }
+.school-matchup-score { flex:none; font-variant-numeric:tabular-nums; font-size:1.5rem; line-height:1; color:var(--text); }
+.school-matchup-winner { font-weight:900; color:var(--lime); }
+.button .school-name {max-width:100%;font-weight:inherit;}
+@media(max-width:640px){.school-name{--school-mark-size:32px;}.school-name-compact{--school-mark-size:24px;}.school-matchup-row{font-size:1rem;gap:8px;}.school-matchup-score{font-size:1.35rem;}}

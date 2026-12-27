@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import Link from "next/link";
 import {useEffect,useState} from "react";
 import {supabase} from "../lib/supabase";
@@ -58,4 +59,4 @@ export default function PlayerDashboard(){
     </>}
   </main>;
 }
-function Pick({pick}){const g=pick.basketball_games;return <article className="player-pick-row"><div><strong>{g.away_team} vs. {g.home_team}</strong><p>{new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(g.tipoff))} ET · Your pick: {g[pick.selected_side+'_team']}</p></div><strong>{g.away_score==null?'Pending':`${g.away_score}–${g.home_score} · ${pick.correct?'Correct':'Incorrect'}`}</strong></article>}
+function Pick({pick}){const g=pick.basketball_games;return <article className="player-pick-row"><div><div className="school-inline-matchup"><SchoolName name={g.away_team} compact/><span aria-hidden="true">vs.</span><SchoolName name={g.home_team} compact/></div><p>{new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(g.tipoff))} ET · Your pick: <SchoolName name={g[pick.selected_side+'_team']} compact/></p></div><strong>{g.away_score==null?'Pending':`${g.away_score}–${g.home_score} · ${pick.correct?'Correct':'Incorrect'}`}</strong></article>}

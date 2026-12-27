@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase";
@@ -227,10 +228,10 @@ export default function AdminScores() {
     <div style={{ height: 18 }} />
     {loading ? <section className="card"><p>Loading games...</p></section> : games.map((g, index) => <section className="card admin-game-row" key={g.id} style={{ marginBottom: 14 }}>
       <div style={{ fontSize: 13, opacity: .7 }}>GAME {index + 1} OF {games.length} • ID {g.id}</div>
-      <h2 style={{ marginBottom: 8 }}>{g.away_team} at {g.home_team}</h2>
+      <h2 style={{ marginBottom: 8 }} className="school-inline-matchup"><SchoolName name={g.away_team}/><span>at</span><SchoolName name={g.home_team}/></h2>
       {g.is_final ? <p>✅ <b>FINAL:</b> {g.away_team} {g.away_score} — {g.home_team} {g.home_score}<br/>Winner: <b>{g.winner}</b></p> : <div style={{ display: "grid", gridTemplateColumns: "1fr 90px", gap: 10, alignItems: "center" }}>
-        <label><b>{g.away_team}</b></label><input inputMode="numeric" value={drafts[g.id]?.away ?? ""} onChange={(e) => setScore(g.id, "away", e.target.value)} placeholder="Score" style={{ padding: 12, width: "100%", boxSizing: "border-box" }}/>
-        <label><b>{g.home_team}</b></label><input inputMode="numeric" value={drafts[g.id]?.home ?? ""} onChange={(e) => setScore(g.id, "home", e.target.value)} placeholder="Score" style={{ padding: 12, width: "100%", boxSizing: "border-box" }}/>
+        <label><b><SchoolName name={g.away_team} compact/></b></label><input inputMode="numeric" value={drafts[g.id]?.away ?? ""} onChange={(e) => setScore(g.id, "away", e.target.value)} placeholder="Score" style={{ padding: 12, width: "100%", boxSizing: "border-box" }}/>
+        <label><b><SchoolName name={g.home_team} compact/></b></label><input inputMode="numeric" value={drafts[g.id]?.home ?? ""} onChange={(e) => setScore(g.id, "home", e.target.value)} placeholder="Score" style={{ padding: 12, width: "100%", boxSizing: "border-box" }}/>
       </div>}
       <div style={{ marginTop: 14, display: "flex", gap: 10, flexWrap: "wrap" }}>{g.is_final ? <button className="button" disabled={savingId === g.id} onClick={() => reopen(g)}>{savingId === g.id && savingAction === "reopen" ? "Reopening..." : "Correct / Reopen"}</button> : <><button className="button" disabled={savingId === g.id} onClick={() => saveFinal(g)}>{savingId === g.id && savingAction === "finalize" ? "Saving..." : "Finalize Result"}</button><button className="button secondary" disabled={savingId === g.id} onClick={() => hideInvalid(g)}>{savingId === g.id && savingAction === "quarantine" ? "Hiding..." : "Hide Invalid Game"}</button></>}</div>
     </section>)}

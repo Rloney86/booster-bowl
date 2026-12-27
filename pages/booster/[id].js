@@ -1,3 +1,4 @@
+import { SchoolName } from "../../components/SchoolIdentity";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
@@ -61,7 +62,7 @@ export default function BoosterProfile() {
     <main style={{ maxWidth: 900, margin: "0 auto", padding: 24 }}>
       <section className="card" style={{ marginTop: 24 }}>
         <h1 style={{ marginTop: 0 }}>{booster.name}</h1>
-        <p style={{ opacity: 0.9, fontSize: 18 }}>{booster.school}</p>
+        <p style={{ opacity: 0.9, fontSize: 18 }}><SchoolName name={booster.school}/></p>
 
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 16 }}>
           <Link

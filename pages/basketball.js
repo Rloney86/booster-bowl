@@ -1,3 +1,4 @@
+import { SchoolName, SchoolMatchup } from "../components/SchoolIdentity";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useMemo, useState } from "react";
@@ -136,10 +137,9 @@ export default function Basketball() {
     {showGames&&<><h2 className="arena-view-heading">{view==="scores"?"Final scores":view==="schedule"?"Game schedule":view==="picks"?"Make predictions":"Matchups"}</h2><section className={styles.grid}>{(view==="scores"?[...rows].reverse():rows).slice(0,limit).map(g=>{
       const chosen=picks[g.id],final=g.away_score!=null&&g.home_score!=null,winner=!final?null:g.away_score===g.home_score?"tie":g.away_score>g.home_score?"away":"home",open=isOpen(g);
       return <article key={g.id} className="electric-card"><p className="kicker">{label(g.tipoff)} • {winner?"FINAL":open?"OPEN":"LOCKED"}</p>
-        <h3>{g.away_team} <span className={styles.note}>vs.</span> {g.home_team}</h3>
+        <SchoolMatchup first={g.away_team} second={g.home_team} firstScore={g.away_score} secondScore={g.home_score}/>
         <p className={styles.note}>{[g.away_team,g.home_team].map(team=>{const info=meta(team);return info?team+": "+info.region+" · "+info.district:null;}).filter(Boolean).join(" / ")}</p>
-        {winner&&<p className={styles.score}>{g.away_score} – {g.home_score}</p>}
-        {showPickControls&&<><div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}>{side==="away"?g.away_team:g.home_team}{chosen===side?" ✓":""}</button>)}</div>
+        {showPickControls&&<><div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}><SchoolName name={side==="away"?g.away_team:g.home_team} compact/>{chosen===side?" ✓":""}</button>)}</div>
         <p className={styles.note}>{chosen?"Your pick: "+(chosen==="away"?g.away_team:g.home_team)+(winner?winner==="tie"?" • Tied result":chosen===winner?" • Correct":" • Incorrect":" • Saved"):winner?"No pick saved":open?"Select your winner":"Awaiting verified result"}</p></>}
         <a href={g.source_url} target="_blank" rel="noreferrer">{winner?"Verify result":"Verify schedule"}</a></article>;
     })}</section>

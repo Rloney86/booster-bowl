@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 
@@ -86,7 +87,7 @@ export default function Boosters() {
       >
         {BOOSTERS.map((b) => (
           <div key={b.id} className="card">
-            <h3 style={{ marginTop: 0 }}>{b.school}</h3>
+            <h3 style={{ marginTop: 0 }}><SchoolName name={b.school}/></h3>
             <p style={{ opacity: 0.85, marginTop: 6 }}>{b.name}</p>
 
             <button className="button" onClick={() => chooseBooster(b)} style={{ marginTop: 10 }}>

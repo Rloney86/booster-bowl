@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
@@ -80,8 +81,8 @@ export default function MyPicks() {
         return (
           <section className="card" key={row.id} style={{ marginBottom: 16 }}>
             <div style={{ fontSize: 13, fontWeight: 700, opacity: 0.7 }}>WEEK {row.game.week} • GAME {index + 1}</div>
-            <h2 style={{ marginBottom: 8 }}>{row.game.away_team} <span style={{ opacity: 0.6 }}>at</span> {row.game.home_team}</h2>
-            {row.game.winner && <p>Final: {row.game.away_score}–{row.game.home_score}</p>}<p>Your pick: <b>{row.selected_team}</b></p>
+            <h2 style={{ marginBottom: 8 }}><span className="school-inline-matchup"><SchoolName name={row.game.away_team}/> <span style={{ opacity: 0.6 }}>at</span> <SchoolName name={row.game.home_team}/></span></h2>
+            {row.game.winner && <p>Final: {row.game.away_score}–{row.game.home_score}</p>}<p>Your pick: <b><SchoolName name={row.selected_team} compact/></b></p>
             {!winner ? <p style={{ fontWeight: 700 }}>⏳ Awaiting result</p> : isCorrect ? <p style={{ fontWeight: 700 }}>✅ Correct • Winner: {winner}</p> : <p style={{ fontWeight: 700 }}>❌ Incorrect • Winner: {winner}</p>}
           </section>
         );

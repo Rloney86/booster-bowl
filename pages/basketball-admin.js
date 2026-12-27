@@ -1,3 +1,4 @@
+import { SchoolName } from "../components/SchoolIdentity";
 import Link from "next/link";
 import {useEffect,useState} from "react";
 import {supabase} from "../lib/supabase";
@@ -66,8 +67,8 @@ export default function BasketballAdmin(){
       <button className="button" disabled={!!busy||!bulk.trim()} onClick={importResults}>Review and save finals</button>
       <p role="status">{message}</p></>}
     </section>
-    {allowed&&<section className={styles.grid}>{games.filter(g=>g.sport===sport).map(g=><article className="electric-card" key={g.id}><p className="kicker">{g.game_date} • ID {g.id}</p><h3>{g.away_team} vs. {g.home_team}</h3><a href={g.source_url} target="_blank" rel="noreferrer">Verify result</a>
-      {["away","home"].map(side=><label className={styles.field} key={side}>{g[side+"_team"]} <input type="number" min="0" step="1" value={scores[g.id]?.[side]||""} onChange={e=>change(g.id,side,e.target.value)}/></label>)}
+    {allowed&&<section className={styles.grid}>{games.filter(g=>g.sport===sport).map(g=><article className="electric-card" key={g.id}><p className="kicker">{g.game_date} • ID {g.id}</p><h3 className="school-inline-matchup"><SchoolName name={g.away_team}/><span>vs.</span><SchoolName name={g.home_team}/></h3><a href={g.source_url} target="_blank" rel="noreferrer">Verify result</a>
+      {["away","home"].map(side=><label className={styles.field} key={side}><SchoolName name={g[side+"_team"]} compact/> <input type="number" min="0" step="1" value={scores[g.id]?.[side]||""} onChange={e=>change(g.id,side,e.target.value)}/></label>)}
       <button className="button" disabled={!!busy} onClick={()=>finalize(g)}>Save verified final</button></article>)}
       {!games.some(g=>g.sport===sport)&&<p>No started games awaiting results.</p>}</section>}
   </main>;

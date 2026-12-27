@@ -1,3 +1,4 @@
+import { SchoolName } from "./SchoolIdentity";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
@@ -102,9 +103,9 @@ export default function WinterPredictions({ sport, view, hrefFor }) {
     <div className="arena-grid">{contests.map(c=>{const chosen=picks[c.id],isOpen=open(c);return <article key={c.id} className="electric-card arena-card">
       <p className="kicker">{c.division} · {c.status==="final"?"FINAL":c.status==="void"?"VOID":isOpen?"OPEN":"LOCKED"}</p>
       <h3>{c.title}</h3><p>Closes {date(c.closes_at)}</p>
-      {isOpen&&<div className="winter-pick-options">{c.choices.map(choice=><button key={choice} className="button secondary" aria-pressed={chosen===choice} disabled={!!busy||!!user&&!accountReady} onClick={()=>save(c,choice)}>{choice}{chosen===choice?" ✓":""}</button>)}</div>}
-      {chosen&&<p>Your pick: <strong>{chosen}</strong>{c.status==="final"?(chosen===c.winner_choice?" · Correct":" · Incorrect"):""}</p>}
-      {c.status==="final"&&<p>Verified winning choice: <strong>{c.actual_winner||c.winner_choice}</strong>{c.winner_choice==="Another team"?" (Another team)":""}</p>}
+      {isOpen&&<div className="winter-pick-options">{c.choices.map(choice=><button key={choice} className="button secondary" aria-pressed={chosen===choice} disabled={!!busy||!!user&&!accountReady} onClick={()=>save(c,choice)}>{choice==="Another team"?choice:<SchoolName name={choice} compact/>}{chosen===choice?" ✓":""}</button>)}</div>}
+      {chosen&&<p>Your pick: <strong>{chosen==="Another team"?chosen:<SchoolName name={chosen} compact/>}</strong>{c.status==="final"?(chosen===c.winner_choice?" · Correct":" · Incorrect"):""}</p>}
+      {c.status==="final"&&<p>Verified winning choice: <strong>{(c.actual_winner||c.winner_choice)==="Another team"?"Another team":<SchoolName name={c.actual_winner||c.winner_choice} compact/>}</strong>{c.winner_choice==="Another team"?" (Another team)":""}</p>}
       {c.status==="void"&&<p>Contest voided; no points awarded.{c.result_note?" "+c.result_note:""}</p>}
       <a href={c.source_url} target="_blank" rel="noreferrer">Verify listed event / entries ↗</a>
       {c.result_url&&<a href={c.result_url} target="_blank" rel="noreferrer">Published result ↗</a>}
