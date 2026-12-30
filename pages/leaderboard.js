@@ -182,6 +182,11 @@ export default function Leaderboard() {
     <main style={{ maxWidth: 900, margin: "0 auto", padding: 24 }}>
       <section className="card">
         <h1 style={{ marginTop: 0 }}>Booster Bowl Leaderboard</h1>
+        <nav className="arena-nav" aria-label="Leaderboard sport">
+          <Link className="arena-nav-link" href="/leaderboard" aria-current="page">Football</Link>
+          <Link className="arena-nav-link" href="/basketball?sport=boys&amp;view=standings">Boys&#39; Basketball</Link>
+          <Link className="arena-nav-link" href="/basketball?sport=girls&amp;view=standings">Girls&#39; Basketball</Link>
+        </nav>
         <p style={{ opacity: 0.9 }}>Football {SEASON} — {view === "week" ? `Week ${activeWeek} Standings` : "Season Standings"}</p>
         {teamStatsMessage ? <p style={{ marginTop: 8, opacity: 0.75 }}>{teamStatsMessage}</p> : null}
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 12 }}><Link href="/" className="button">← Back Home</Link><Link href="/booster" className="button">Choose Booster</Link><Link href="/football" className="button">Football Results</Link></div>
