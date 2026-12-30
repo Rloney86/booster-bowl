@@ -110,6 +110,11 @@ export default function Basketball() {
   return <main className="container">
     <section className="electric-card dashboard-panel scan-panel">
       <p className="kicker">2026–27 VARSITY SEASON</p><h1>Basketball</h1>
+      {view==="standings"&&<nav className="arena-nav" aria-label="Leaderboard sport">
+        <Link className="arena-nav-link" href="/leaderboard">Football</Link>
+        <Link className="arena-nav-link" href="/basketball?sport=boys&amp;view=standings" aria-current={sport==="boys"?"page":undefined}>Boys&#39; Basketball</Link>
+        <Link className="arena-nav-link" href="/basketball?sport=girls&amp;view=standings" aria-current={sport==="girls"?"page":undefined}>Girls&#39; Basketball</Link>
+      </nav>}
       <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
       <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
       <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{router.push({pathname:"/basketball",query:{sport:s,...(view==="overview"?{}:{view})}},undefined,{shallow:true});}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&showPickControls&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
