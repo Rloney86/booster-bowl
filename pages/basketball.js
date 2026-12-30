@@ -6,6 +6,7 @@ import { supabase } from "../lib/supabase";
 import styles from "../styles/Basketball.module.css";
 import alignment from "../data/vhsl-alignment-2026.json";
 import ArenaNav, { arenaView } from "../components/ArenaNav";
+import { COVERAGE_AREAS, gameMatchesArea } from "../lib/coverage-areas.mjs";
 
 const SEASON = 2026;
 const meta=team=>Object.prototype.hasOwnProperty.call(alignment,team)?alignment[team]:null;
@@ -21,7 +22,7 @@ export default function Basketball() {
   const showStandings=view==="overview"||view==="standings";
   const showGames=view!=="standings";
   const showPickControls=view==="overview"||view==="picks";
-  const [school,setSchool]=useState(""), [past,setPast]=useState(false);
+  const [school,setSchool]=useState(""), [past,setPast]=useState(false), [area,setArea]=useState("");
   const [classification,setClassification]=useState(""), [region,setRegion]=useState(""), [district,setDistrict]=useState(""), [mine,setMine]=useState(false), [limit,setLimit]=useState(36);
   const [games,setGames]=useState([]), [user,setUser]=useState(null), [picks,setPicks]=useState({});
   const [profile,setProfile]=useState(null), [standings,setStandings]=useState([]), [ready,setReady]=useState(false);
@@ -75,8 +76,8 @@ export default function Basketball() {
     load();const timer=setInterval(load,60000);
     return ()=>{alive=false;clearInterval(timer);};
   },[user?.id,sport,refresh]);
-  const teams=useMemo(()=>[...new Set(games.filter(g=>g.sport===sport).flatMap(g=>[g.home_team,g.away_team]))].sort(),[games,sport]);
-  const sportGames=games.filter(g=>g.sport===sport);
+  const areaGames=useMemo(()=>games.filter(g=>g.sport===sport&&gameMatchesArea(g,area,alignment)),[games,sport,area]);
+  const teams=useMemo(()=>[...new Set(areaGames.flatMap(g=>[g.home_team,g.away_team]))].sort(),[areaGames]);
   const boosterStandings=Object.values(standings.reduce((groups,r)=>{
     const name=r.booster_name||"Unaffiliated";
     const row=groups[name]||(groups[name]={name,correct:0,graded:0,total:0});
@@ -85,10 +86,10 @@ export default function Basketball() {
   },Object.create(null))).sort((a,b)=>b.correct-a.correct||a.graded-b.graded||a.name.localeCompare(b.name));
   const isOpen=g=>!!clock&&Date.parse(g.tipoff)>clock&&g.away_score==null;
   const teamMatches=t=>(!school||t===school)&&(!classification||meta(t)?.class===classification)&&(!region||meta(t)?.region===region)&&(!district||meta(t)?.district===district);
-  const rows=sportGames.filter(g=>[g.home_team,g.away_team].some(teamMatches)&&(view==="scores"?g.away_score!=null&&g.home_score!=null:view==="schedule"?true:mine?!!picks[g.id]:(past||picks[g.id]||Date.parse(g.tipoff)>clock)));
-  const resetFilters=()=>{setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setLimit(36);};
+  const rows=areaGames.filter(g=>[g.home_team,g.away_team].some(teamMatches)&&(view==="scores"?g.away_score!=null&&g.home_score!=null:view==="schedule"?true:mine?!!picks[g.id]:(past||picks[g.id]||Date.parse(g.tipoff)>clock)));
+  const resetFilters=()=>{setArea("");setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setLimit(36);};
   useEffect(()=>{resetFilters();},[sport]);
-  useEffect(()=>setLimit(36),[sport,view,school,classification,region,district,past,mine]);
+  useEffect(()=>setLimit(36),[sport,view,school,classification,region,district,past,mine,area]);
   async function save(g,side){
     if(!user){login();return;}
     if(!accountReady||busy||!isOpen(g))return;
@@ -121,17 +122,18 @@ export default function Basketball() {
       <ArenaNav current={view} hrefFor={v=>({pathname:"/basketball",query:{sport,...(v==="overview"?{}:{view:v})}})} />
       {showPickControls&&user&&<p>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
       {showGames&&<><div className={styles.controls}>
+        <label className={styles.field}>Geographic area <select value={area} onChange={e=>{setArea(e.target.value);setSchool("");setClassification("");setRegion("");setDistrict("");}}><option value="">All areas</option>{COVERAGE_AREAS.map(a=><option key={a.id} value={a.id}>{a.label}</option>)}</select></label>
         <label className={styles.field}>Class <select value={classification} onChange={e=>{setClassification(e.target.value);setRegion("");}}><option value="">All classes</option>{sortedValues(teams,"class").map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>
-        <label className={styles.field}>Region <select value={region} onChange={e=>setRegion(e.target.value)}><option value="">All regions</option>{sortedValues(teams.filter(t=>!classification||meta(t)?.class===classification),"region").map(r=><option key={r}>{r}</option>)}</select></label>
+        <label className={styles.field}>VHSL region <select value={region} onChange={e=>setRegion(e.target.value)}><option value="">All regions</option>{sortedValues(teams.filter(t=>!classification||meta(t)?.class===classification),"region").map(r=><option key={r}>{r}</option>)}</select></label>
         <label className={styles.field}>District <select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">All districts</option>{sortedValues(teams,"district").map(d=><option key={d}>{d}</option>)}</select></label>
         <button className="button secondary" onClick={resetFilters}>Clear filters</button>
       </div>
       <label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
       {showPickControls&&<label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>}
       {showPickControls&&user&&<label className={styles.field}><input type="checkbox" checked={mine} onChange={e=>setMine(e.target.checked)}/> My saved picks only</label>}
-      <p className="kicker">{sportGames.filter(isOpen).length} open matchups • {sportGames.filter(g=>picks[g.id]).length} saved picks</p>
-      <p className={styles.note}>Expanded Virginia coverage, including Richmond, Hampton Roads, Southwest Virginia and the Charlottesville area. Schedules are updated as verified fixtures become available. Times are Eastern and subject to change. No payment required.</p>
-      <p className={styles.note}>{rows.length} matching games. Filters match an individual participating school; unclassified or ambiguous schools remain visible in All. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p>
+      <p className="kicker">{areaGames.filter(isOpen).length} open matchups • {areaGames.filter(g=>picks[g.id]).length} saved picks</p>
+      <p className={styles.note}>Coverage includes Virginia geographic markets and DMV matchups. DMV includes NOVA games and Virginia teams playing DC or Maryland opponents; games can appear in multiple area filters. Times are Eastern and subject to change.</p>
+      <p className={styles.note}>{rows.length} matching games. Area filters match either participating school. VHSL filters match an individual participating school; unclassified or ambiguous schools remain visible in All areas. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p>
       </>}
       <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}
     </section>
