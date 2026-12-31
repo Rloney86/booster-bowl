@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/router";
 import { SPORTS } from "../lib/sports";
-import { daylight, selectTheme } from "../lib/daylight.mjs";
+import { selectTheme } from "../lib/daylight.mjs";
 import { supabase } from "../lib/supabase";
 
 const PLAYER_KEY = "bb_player_profile";
@@ -196,23 +196,23 @@ export default function MyApp({ Component, pageProps }) {
             margin: "0 auto",
             display: "flex",
             alignItems: "center",
-            gap: 16,
+            gap: 12,
           }}
         >
-          <Link href="/" style={{ display: "flex", alignItems: "center" }}>
+          <Link href="/" className="bb-brand" aria-label="Booster Bowl home">
             <img
               src="/booster-bowl-logo.png"
               alt="Booster Bowl"
-              style={{ height: 48, maxWidth: 155, objectFit: "contain" }}
+              style={{ height: 42, maxWidth: 155, objectFit: "contain" }}
             />
           </Link>
 
-          <div style={{ marginLeft: "auto", position: "relative", flexShrink: 0 }}>
+          <div className="bb-account-control">
             <button
               type="button"
-              aria-label={user ? "Open account menu" : "Open player login"}
+              aria-label={user ? "Open my account" : "Open player login"}
               title={user ? `Signed in as ${user.email}` : "Player login"}
-              onClick={() => { setAccountOpen((open) => !open); setMessage(""); }}
+              onClick={() => { setSportsOpen(false); setMessage(""); if(user && router.pathname!=="/dashboard"){setAccountOpen(false);router.push("/dashboard");}else{setAccountOpen(open=>!open);} }}
               style={{
                 minWidth: 82,
                 height: 42,
@@ -231,7 +231,7 @@ export default function MyApp({ Component, pageProps }) {
                 whiteSpace: "nowrap",
               }}
             >
-              {user ? "✅ Account" : "👤 Login"}
+              {user ? "Account" : "Login"}
             </button>
 
             {accountOpen ? (
@@ -319,8 +319,8 @@ export default function MyApp({ Component, pageProps }) {
                   {user ? (
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                       <button className="button" onClick={updateName} disabled={busy}>Save Name</button>
-                      <Link href="/dashboard" className="button secondary" onClick={() => setAccountOpen(false)}>Player Dashboard</Link>
-                      <Link href="/my-picks" className="button secondary" onClick={() => setAccountOpen(false)}>My Picks</Link>
+                      <Link href="/dashboard" className="button secondary" onClick={() => setAccountOpen(false)}>My Account &amp; Stats</Link>
+                      <Link href="/my-picks" className="button secondary" onClick={() => setAccountOpen(false)}>Football Pick History</Link>
                       {user.email?.toLowerCase() === ADMIN_EMAIL ? <><Link href="/score-admin" className="button secondary" onClick={() => setAccountOpen(false)}>Score Admin · All Sports</Link></> : null}
                       <button className="button secondary" onClick={signOut} disabled={busy}>
                         {busy ? "Signing out..." : "Sign Out"}
@@ -328,37 +328,29 @@ export default function MyApp({ Component, pageProps }) {
                     </div>
                   ) : null}
 
-                  {message ? <div style={{ padding: 10, border: "1px solid #dbe3ef", borderRadius: 12 }}>{message}</div> : null}
+                  <label className="bb-theme-control"><span>Appearance</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+                  <button type="button" className="button secondary" onClick={()=>setAccountOpen(false)}>Close</button>
+                  {message ? <div role="status" style={{ padding: 10, border: "1px solid var(--border)", borderRadius: 12 }}>{message}</div> : null}
                 </div>
               </div>
               </>
             ) : null}
           </div>
 
-          <nav className="bb-header-nav" style={{ display: "flex", gap: 18, flex: "1 1 auto", minWidth: 0, overflowX: "auto", whiteSpace: "nowrap", paddingBottom: 2 }}>
-            <Link href="/" style={navLink}>Home</Link>
-            <button ref={sportsButton} type="button" className="bb-sports-toggle" aria-expanded={sportsOpen} aria-controls="bb-sports-menu" onClick={()=>setSportsOpen(v=>!v)}>Sports <span aria-hidden="true">{sportsOpen?"▴":"▾"}</span></button>
-            <Link href="/basketball" style={navLink}>Make Picks</Link>
-            <Link href="/dashboard" style={navLink}>My Dashboard</Link>
-            <Link href="/leaderboard" style={navLink}>Leaderboard</Link>
-            <Link href="/football" style={navLink}>Football</Link>
-            <Link href="/community" style={navLink}>Community</Link>
-            <Link href="/about" style={navLink}>About</Link>
+          <nav className="bb-header-nav" aria-label="Main navigation">
+            <Link href="/" aria-current={router.pathname==="/"?"page":undefined}>Home</Link>
+            <button ref={sportsButton} type="button" className="bb-sports-toggle" aria-expanded={sportsOpen} aria-controls="bb-sports-menu" onClick={()=>{setAccountOpen(false);setSportsOpen(v=>!v);}}>Sports <span aria-hidden="true">{sportsOpen?"▴":"▾"}</span></button>
+            <Link href={{pathname:"/basketball",query:{sport:router.pathname==="/basketball"&&router.query.sport==="girls"?"girls":"boys",view:"picks"}}} aria-current={router.pathname==="/basketball"&&(!router.query.view||router.query.view==="overview"||router.query.view==="picks")?"page":undefined}>Make Picks</Link>
+            <Link href="/community" aria-current={router.pathname==="/community"||router.pathname==="/leaderboard"||(router.pathname==="/basketball"&&router.query.view==="standings")?"page":undefined}>Community</Link>
           </nav>
           {sportsOpen&&<div ref={sportsPanel} id="bb-sports-menu" className="bb-sports-menu" aria-label="Select a sport"><p className="kicker">SPORTS · SELECT A SPORT</p><div className="bb-sports-grid">{SPORTS.map(s=><Link key={s.slug} href={s.href} onClick={()=>setSportsOpen(false)} className="bb-sport-link"><span aria-hidden="true">{s.icon}</span><span>{s.label}{!s.available&&<small>{s.coverage==="schedule-results"?"Schedule & results":"Coming soon"}</small>}</span></Link>)}</div></div>}
-          <label className="bb-theme-control"><span aria-hidden="true">{themeNow && selectTheme(themePreference,themeNow)==="light"?"☀":"☾"}</span><select aria-label="Appearance" value={themePreference} onChange={e=>chooseTheme(e.target.value)} title="Auto follows Richmond sunrise and sunset"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+
         </div>
       </header>
 
       <Component {...pageProps} key={['Leaderboard', 'MyPicks'].includes(Component.name) ? (user?.id || "guest") : undefined} />
+      <footer className="bb-site-footer"><Link href="/about">About Booster Bowl</Link><button type="button" onClick={()=>{setAccountOpen(true);setMessage("");}}>Appearance &amp; settings</button></footer>
     </>
   );
 }
-
-const navLink = {
-  color: "var(--text)",
-  textDecoration: "none",
-  fontWeight: 600,
-  letterSpacing: "0.5px",
-};
 
