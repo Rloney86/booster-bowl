@@ -498,3 +498,34 @@ html[data-bb-theme="light"] .button[aria-pressed="true"],html[data-bb-theme="lig
 .school-matchup-winner { font-weight:900; color:var(--lime); }
 .button .school-name {max-width:100%;font-weight:inherit;}
 @media(max-width:640px){.school-name{--school-mark-size:32px;}.school-name-compact{--school-mark-size:24px;}.school-matchup-row{font-size:1rem;gap:8px;}.school-matchup-score{font-size:1.35rem;}}
+
+/* Compact global navigation: one primary destination per task. */
+.bb-site-header{padding:8px 16px!important}
+.bb-header-inner{display:flex;flex-wrap:nowrap;align-items:center;gap:12px!important}
+.bb-brand{order:0;display:flex;align-items:center;flex-shrink:0}
+.bb-header-nav{order:1;display:flex;flex:1 1 auto;flex-basis:auto!important;min-width:0!important;align-items:center;justify-content:center;gap:clamp(10px,2vw,24px)!important;white-space:nowrap}
+.bb-header-nav a{color:var(--text);text-decoration:none;font-size:.93rem;font-weight:650;min-height:44px;padding:6px 2px}
+.bb-header-nav a[aria-current="page"]{color:var(--cyan);box-shadow:inset 0 -2px var(--cyan)}
+.bb-sports-toggle{min-height:44px;font-size:.93rem}
+.bb-account-control{order:2;position:relative;flex-shrink:0;margin-left:auto}
+.bb-site-footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;padding:18px;color:var(--muted);font-size:.85rem}
+.bb-site-footer button{background:none;border:0;color:var(--cyan);font:inherit;cursor:pointer;min-height:36px}
+.bb-theme-control{justify-content:space-between;gap:12px}
+.community-hub>section{margin-bottom:16px}
+.community-standings h1{margin:0 0 8px}
+.community-standings h2{margin:8px 0;font-size:1.1rem}
+.community-leaderboard-links{display:flex;gap:8px;flex-wrap:wrap}
+.community-leaderboard-links a{flex:1 1 135px;min-height:44px;display:flex;justify-content:center;align-items:center;text-align:center}
+.basketball-arena .basketball-controls{padding:16px}
+.basketball-arena .arena-nav{padding:8px 0;margin:8px 0;gap:6px}
+.basketball-arena .arena-nav-link{flex:1 1 88px;padding:6px 8px;font-size:.83rem}
+.basketball-arena .arena-view-heading{margin:14px 0 6px}
+@media(max-width:560px){
+ .bb-header-inner{flex-wrap:wrap;gap:4px 10px!important}
+ .bb-brand{order:0}.bb-account-control{order:1}
+ .bb-header-nav{order:2;flex:1 0 100%!important;flex-basis:100%!important;justify-content:space-between;gap:5px!important;padding:0}
+ .bb-header-nav a,.bb-sports-toggle{font-size:.86rem}
+ .bb-sports-toggle{padding:0 8px}
+ .basketball-arena .basketball-controls{padding:12px}
+ .basketball-arena .arena-nav-link{flex:1 1 42%;min-height:44px}
+}

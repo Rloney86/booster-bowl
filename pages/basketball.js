@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase";
 import styles from "../styles/Basketball.module.css";
 import alignment from "../data/vhsl-alignment-2026.json";
-import ArenaNav, { arenaView } from "../components/ArenaNav";
+import ArenaNav, { arenaView, ARENA_VIEWS } from "../components/ArenaNav";
 import { COVERAGE_AREAS, gameMatchesArea } from "../lib/coverage-areas.mjs";
 
 const SEASON = 2026;
@@ -18,10 +18,11 @@ const login = () => window.dispatchEvent(new CustomEvent("booster-bowl-open-logi
 export default function Basketball() {
   const router=useRouter();
   const sport=router.query.sport==="girls"?"girls":"boys";
-  const view=arenaView(router.query.view);
-  const showStandings=view==="overview"||view==="standings";
+  const requestedView=arenaView(router.query.view);
+  const view=requestedView==="overview"?"picks":requestedView;
+  const showStandings=view==="standings";
   const showGames=view!=="standings";
-  const showPickControls=view==="overview"||view==="picks";
+  const showPickControls=view==="picks";
   const [school,setSchool]=useState(""), [past,setPast]=useState(false), [area,setArea]=useState("");
   const [classification,setClassification]=useState(""), [region,setRegion]=useState(""), [district,setDistrict]=useState(""), [mine,setMine]=useState(false), [limit,setLimit]=useState(36);
   const [games,setGames]=useState([]), [user,setUser]=useState(null), [picks,setPicks]=useState({});
@@ -87,7 +88,7 @@ export default function Basketball() {
   const isOpen=g=>!!clock&&Date.parse(g.tipoff)>clock&&g.away_score==null;
   const teamMatches=t=>(!school||t===school)&&(!classification||meta(t)?.class===classification)&&(!region||meta(t)?.region===region)&&(!district||meta(t)?.district===district);
   const rows=areaGames.filter(g=>[g.home_team,g.away_team].some(teamMatches)&&(view==="scores"?g.away_score!=null&&g.home_score!=null:view==="schedule"?true:mine?!!picks[g.id]:(past||picks[g.id]||Date.parse(g.tipoff)>clock)));
-  const resetFilters=()=>{setArea("");setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setLimit(36);};
+  const resetFilters=()=>{setArea("");setSchool("");setClassification("");setRegion("");setDistrict("");setMine(false);setPast(false);setLimit(36);};
   useEffect(()=>{resetFilters();},[sport]);
   useEffect(()=>setLimit(36),[sport,view,school,classification,region,district,past,mine,area]);
   async function save(g,side){
@@ -108,34 +109,33 @@ export default function Basketball() {
     }catch(e){setMessage(e?.message?.includes("locked")?"Tipoff has passed. Picks are locked.":"Pick was not saved. Please refresh and try again.");}
     finally{setBusy(null);}
   }
-  return <main className="container">
-    <section className="electric-card dashboard-panel scan-panel">
-      <p className="kicker">2026–27 VARSITY SEASON</p><h1>Basketball</h1>
+  return <main className="container basketball-arena">
+    <section className="electric-card dashboard-panel scan-panel basketball-controls">
+      <div className={styles.heading}><h1>Basketball</h1><span className={styles.note}>2026–27 varsity</span></div>
+      {view==="standings"&&<Link className={styles.communityLink} href="/community">← Community</Link>}
       {view==="standings"&&<nav className="arena-nav" aria-label="Leaderboard sport">
         <Link className="arena-nav-link" href="/leaderboard">Football</Link>
         <Link className="arena-nav-link" href="/basketball?sport=boys&amp;view=standings" aria-current={sport==="boys"?"page":undefined}>Boys&#39; Basketball</Link>
         <Link className="arena-nav-link" href="/basketball?sport=girls&amp;view=standings" aria-current={sport==="girls"?"page":undefined}>Girls&#39; Basketball</Link>
       </nav>}
-      <p>Free varsity predictions • Boys and girls • One point per correct pick</p>
-      <p>Choose your winner before tipoff. Change picks until the deadline. Standings update when verified final scores are entered.</p>
-      <div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{router.push({pathname:"/basketball",query:{sport:s,...(view==="overview"?{}:{view})}},undefined,{shallow:true});}}>{s==="boys"?"Boys":"Girls"}</button>)}<Link className="button secondary" href="/football">Football archive</Link>{!user&&showPickControls&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>
-      <ArenaNav current={view} hrefFor={v=>({pathname:"/basketball",query:{sport,...(v==="overview"?{}:{view:v})}})} />
-      {showPickControls&&user&&<p>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
-      {showGames&&<><div className={styles.controls}>
-        <label className={styles.field}>Geographic area <select value={area} onChange={e=>{setArea(e.target.value);setSchool("");setClassification("");setRegion("");setDistrict("");}}><option value="">All areas</option>{COVERAGE_AREAS.map(a=><option key={a.id} value={a.id}>{a.label}</option>)}</select></label>
-        <label className={styles.field}>Class <select value={classification} onChange={e=>{setClassification(e.target.value);setRegion("");}}><option value="">All classes</option>{sortedValues(teams,"class").map(c=><option key={c} value={c}>Class {c}</option>)}</select></label>
-        <label className={styles.field}>VHSL region <select value={region} onChange={e=>setRegion(e.target.value)}><option value="">All regions</option>{sortedValues(teams.filter(t=>!classification||meta(t)?.class===classification),"region").map(r=><option key={r}>{r}</option>)}</select></label>
-        <label className={styles.field}>District <select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">All districts</option>{sortedValues(teams,"district").map(d=><option key={d}>{d}</option>)}</select></label>
-        <button className="button secondary" onClick={resetFilters}>Clear filters</button>
-      </div>
-      <label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label>
-      {showPickControls&&<label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>}
-      {showPickControls&&user&&<label className={styles.field}><input type="checkbox" checked={mine} onChange={e=>setMine(e.target.checked)}/> My saved picks only</label>}
-      <p className="kicker">{areaGames.filter(isOpen).length} open matchups • {areaGames.filter(g=>picks[g.id]).length} saved picks</p>
-      <p className={styles.note}>Coverage includes Virginia geographic markets and DMV matchups. DMV includes NOVA games and Virginia teams playing DC or Maryland opponents; games can appear in multiple area filters. Times are Eastern and subject to change.</p>
-      <p className={styles.note}>{rows.length} matching games. Area filters match either participating school. VHSL filters match an individual participating school; unclassified or ambiguous schools remain visible in All areas. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p>
+      {showPickControls&&<p className={styles.note}>Pick before tipoff · 1 point per correct pick</p>}
+      {view!=="standings"&&<div className={styles.controls}>{["boys","girls"].map(s=><button key={s} className="button" aria-pressed={sport===s} onClick={()=>{router.push({pathname:"/basketball",query:{sport:s,...(view==="overview"?{}:{view})}},undefined,{shallow:true});}}>{s==="boys"?"Boys":"Girls"}</button>)}{!user&&showPickControls&&<button className="button secondary" onClick={login}>Login to pick</button>}</div>}
+      <ArenaNav current={view} items={ARENA_VIEWS.filter(item=>item.id!=="overview").map(item=>item.id==="picks"?{...item,label:"Picks"}:item)} hrefFor={v=>({pathname:"/basketball",query:{sport,...(v==="overview"?{}:{view:v})}})} />
+      {showPickControls&&user&&<p className={styles.boosterLine}>{profile?<>Supporting <b>{profile.booster_name||"your school"}</b></>:<Link href="/booster?next=basketball">Choose a booster club</Link>}</p>}
+      {showGames&&<>
+        <div className={styles.primaryFilters}><label className={styles.field}>Geographic area <select value={area} onChange={e=>{setArea(e.target.value);setSchool("");setClassification("");setRegion("");setDistrict("");}}><option value="">All areas</option>{COVERAGE_AREAS.map(a=><option key={a.id} value={a.id}>{a.label}</option>)}</select></label><label className={styles.field}>School <select value={school} onChange={e=>setSchool(e.target.value)}><option value="">All covered schools</option>{teams.map(t=><option key={t}>{t}</option>)}</select></label></div>
+        <details className={styles.filterDetails}>
+          <summary>More filters{classification||region||district||past||mine?" · Active":""}</summary>
+          <div className={styles.advancedFilters}><label className={styles.field}>Class <select value={classification} onChange={e=>{setClassification(e.target.value);setRegion("");}}><option value="">All classes</option>{sortedValues(teams,"class").map(c=><option key={c} value={c}>Class {c}</option>)}</select></label><label className={styles.field}>VHSL region <select value={region} onChange={e=>setRegion(e.target.value)}><option value="">All regions</option>{sortedValues(teams.filter(t=>!classification||meta(t)?.class===classification),"region").map(r=><option key={r}>{r}</option>)}</select></label><label className={styles.field}>District <select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">All districts</option>{sortedValues(teams,"district").map(d=><option key={d}>{d}</option>)}</select></label></div>
+          {showPickControls&&<label className={styles.field}><input type="checkbox" checked={past} onChange={e=>setPast(e.target.checked)}/> Include past games</label>}
+          {showPickControls&&user&&<label className={styles.field}><input type="checkbox" checked={mine} onChange={e=>setMine(e.target.checked)}/> My saved picks only</label>}
+          <button className="button secondary" onClick={resetFilters}>Clear filters</button>
+          <details className={styles.coverageDetails}><summary>Coverage &amp; alignment</summary><p className={styles.note}>Coverage includes Virginia geographic markets and DMV matchups. DMV includes NOVA games and Virginia teams playing DC or Maryland opponents; games can appear in multiple area filters. Times are Eastern and subject to change.</p>
+      <p className={styles.note}>{rows.length} matching games. Area filters match either participating school. VHSL filters match an individual participating school; unclassified or ambiguous schools remain visible in All areas. <a href="https://www.vhsl.org/alignment/" target="_blank" rel="noreferrer">VHSL alignment source</a>.</p></details>
+        </details>
+        <div className={styles.gameSummary}><span>{rows.length} matching · {areaGames.filter(isOpen).length} open · {areaGames.filter(g=>picks[g.id]).length} saved</span>{(area||school||classification||region||district||past||mine)&&<button type="button" className={styles.clearLink} onClick={resetFilters}>Reset</button>}</div>
       </>}
-      <p role="status">{message}</p>{error&&<p role="alert">{error}</p>}
+      {message&&<p role="status">{message}</p>}{error&&<p role="alert">{error}</p>}
     </section>
     {showStandings&&<section className="electric-card"><h2>{sport==="boys"?"Boys":"Girls"} standings</h2>
       {!user?<p>Sign in to view player standings.</p>:standings.length?<div className={styles.tableWrap}><table className={styles.table}><thead><tr><th>Player</th><th>Correct</th><th>Graded</th><th>Picks</th></tr></thead><tbody>{standings.map((r,i)=><tr key={i}><td>{r.display_name}{r.is_me?" (You)":""}<small>{r.booster_name}</small></td><td>{r.correct}</td><td>{r.graded}</td><td>{r.total}</td></tr>)}</tbody></table></div>:<p>Standings appear when picks are saved.</p>}
@@ -145,10 +145,10 @@ export default function Basketball() {
       const chosen=picks[g.id],final=g.away_score!=null&&g.home_score!=null,winner=!final?null:g.away_score===g.home_score?"tie":g.away_score>g.home_score?"away":"home",open=isOpen(g);
       return <article key={g.id} className="electric-card"><p className="kicker">{label(g.tipoff)} • {winner?"FINAL":open?"OPEN":"LOCKED"}</p>
         <SchoolMatchup first={g.away_team} second={g.home_team} firstScore={g.away_score} secondScore={g.home_score}/>
-        <p className={styles.note}>{[g.away_team,g.home_team].map(team=>{const info=meta(team);return info?team+": "+info.region+" · "+info.district:null;}).filter(Boolean).join(" / ")}</p>
+        <details className={styles.matchupDetails}><summary>Game details</summary><p className={styles.note}>{[g.away_team,g.home_team].map(team=>{const info=meta(team);return info?team+": "+info.region+" · "+info.district:null;}).filter(Boolean).join(" / ")}</p><a href={g.source_url} target="_blank" rel="noreferrer">{winner?"Verify result":"Verify schedule"}</a></details>
         {showPickControls&&<><div className={styles.choices}>{["away","home"].map(side=><button key={side} className="button" aria-pressed={chosen===side} disabled={!open||!!busy||!!user&&!accountReady} onClick={()=>save(g,side)}><SchoolName name={side==="away"?g.away_team:g.home_team} compact/>{chosen===side?" ✓":""}</button>)}</div>
         <p className={styles.note}>{chosen?"Your pick: "+(chosen==="away"?g.away_team:g.home_team)+(winner?winner==="tie"?" • Tied result":chosen===winner?" • Correct":" • Incorrect":" • Saved"):winner?"No pick saved":open?"Select your winner":"Awaiting verified result"}</p></>}
-        <a href={g.source_url} target="_blank" rel="noreferrer">{winner?"Verify result":"Verify schedule"}</a></article>;
+        </article>;
     })}</section>
     {rows.length>limit&&<button className="button" onClick={()=>setLimit(n=>n+36)}>Show more games ({Math.min(limit,rows.length)} of {rows.length})</button>}
     {!ready?<p>Loading basketball schedule…</p>:!rows.length&&!error?<p>{view==="scores"?"No verified final scores for this selection.":"No listed matchups for this selection."}</p>:null}</>}

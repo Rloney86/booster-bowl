@@ -181,7 +181,7 @@ export default function Leaderboard() {
   return (
     <main style={{ maxWidth: 900, margin: "0 auto", padding: 24 }}>
       <section className="card">
-        <h1 style={{ marginTop: 0 }}>Booster Bowl Leaderboard</h1>
+        <h1 style={{ marginTop: 0 }}>Leaderboard</h1><Link href="/community">← Community</Link>
         <nav className="arena-nav" aria-label="Leaderboard sport">
           <Link className="arena-nav-link" href="/leaderboard" aria-current="page">Football</Link>
           <Link className="arena-nav-link" href="/basketball?sport=boys&amp;view=standings">Boys&#39; Basketball</Link>
@@ -189,7 +189,7 @@ export default function Leaderboard() {
         </nav>
         <p style={{ opacity: 0.9 }}>Football {SEASON} — {view === "week" ? `Week ${activeWeek} Standings` : "Season Standings"}</p>
         {teamStatsMessage ? <p style={{ marginTop: 8, opacity: 0.75 }}>{teamStatsMessage}</p> : null}
-        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 12 }}><Link href="/" className="button">← Back Home</Link><Link href="/booster" className="button">Choose Booster</Link><Link href="/football" className="button">Football Results</Link></div>
+        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 12 }}><Link href="/booster" className="button">Choose Booster</Link><Link href="/football" className="button">Football Results</Link></div>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 14 }}><button className="button" onClick={() => setView("week")} style={{ opacity: view === "week" ? 1 : 0.65 }}>🏈 Week {activeWeek}</button><button className="button" onClick={() => setView("season")} style={{ opacity: view === "season" ? 1 : 0.65 }}>🏆 Season</button></div>
         <div style={{ marginTop: 12, display: "flex", gap: 10, alignItems: "center", flexWrap: "wrap" }}><div style={{ opacity: 0.9 }}>Sort by:</div><button className="button" onClick={() => setSortBy("rating")} style={{ opacity: sortBy === "rating" ? 1 : 0.65 }}>🎯 Rating</button><button className="button" onClick={() => setSortBy("activity")} style={{ opacity: sortBy === "activity" ? 1 : 0.65 }}>👥 Activity</button></div>
       </section>

@@ -6,10 +6,8 @@ const actions=[
  {title:"Girls' basketball",desc:"Follow varsity matchups and make picks.",label:"Make picks",icon:"🏀",href:"/basketball?sport=girls&view=picks",featured:true},
  {title:"Boys' scores",desc:"See verified final results.",label:"View scores",icon:"📋",href:"/basketball?sport=boys&view=scores"},
  {title:"Girls' scores",desc:"See verified final results.",label:"View scores",icon:"📋",href:"/basketball?sport=girls&view=scores"},
- {title:"My dashboard",desc:"Your saved picks, accuracy and rank.",label:"View my record",icon:"📊",href:"/dashboard"},
- {title:"Leaderboard",desc:"Compare your picks with other fans.",label:"View standings",icon:"🏆",href:"/leaderboard"},
- {title:"Football archive",desc:"Revisit the 2026 championship results.",label:"View results",icon:"🏈",href:"/football"},
- {title:"Community",desc:"Connect with your school community.",label:"Explore community",icon:"👥",href:"/community"},
+ {title:"My account",desc:"Saved picks, accuracy, rank and settings.",label:"View my account",icon:"📊",href:"/dashboard"},
+ {title:"Community",desc:"School community and leaderboards.",label:"Explore community",icon:"🏆",href:"/community"},
 ];
 export default function Home(){
  const [selected,setSelected]=useState(null);

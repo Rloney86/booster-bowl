@@ -43,10 +43,10 @@ export default function PlayerDashboard(){
   const rank=mine&&Number(mine.graded)>0?1+state.standings.filter(r=>Number(r.graded)>0&&(Number(r.correct)>Number(mine.correct)||(Number(r.correct)===Number(mine.correct)&&Number(r.graded)<Number(mine.graded)))).length:null;
   return <main className="container player-command">
     <section className="electric-card scan-panel player-hero">
-      <p className="kicker">WINTER 2026–27</p><h1 className="h1">My Dashboard</h1>
-      <p>{state.profile?.display_name?`Welcome back, ${state.profile.display_name}.`:'Your picks. Your progress. Your school pride.'}</p>
+      <h1 className="h1">My Account</h1>
+      <p>{state.profile?.display_name?`Welcome back, ${state.profile.display_name}.`:'Manage your picks and track your performance.'}</p>
       {state.profile?.booster_name&&<p>Supporting <strong>{state.profile.booster_name}</strong>{state.profile.school_name?` · ${state.profile.school_name}`:''}</p>}
-      <div className="player-actions"><Link href="/basketball" className="button">Make Picks</Link><Link href="/my-picks" className="button secondary">Football History</Link><Link href="/booster?next=basketball" className="button secondary">Choose Booster</Link>{state.phase==='guest'&&<button className="button" onClick={login}>Login</button>}</div>
+      <div className="player-actions"><Link href={`/basketball?sport=${sport}&view=picks`} className="button">Make Picks</Link><Link href="/my-picks" className="button secondary">Football History</Link><Link href="/booster?next=basketball" className="button secondary">Choose Booster</Link><button className="button secondary" onClick={login}>{state.phase==='guest'?'Login':'Account settings'}</button></div>
     </section>
     <div className="player-actions" aria-label="Basketball division"><button className="button secondary" aria-pressed={sport==='boys'} onClick={()=>setSport('boys')}>Boys</button><button className="button secondary" aria-pressed={sport==='girls'} onClick={()=>setSport('girls')}>Girls</button><button className="button ghost" onClick={()=>setRevision(v=>v+1)}>Refresh</button></div>
     {state.phase==='loading'?<p role="status">Loading your stats…</p>:state.phase==='guest'?<section className="card"><h2>Ready to compete?</h2><p>Sign in to see your personalized record, rank and upcoming picks.</p><button className="button" onClick={login}>Sign in</button></section>:state.phase==='error'?<section className="card" role="alert">Unable to load your stats. Please refresh and try again.</section>:<>

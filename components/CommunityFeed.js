@@ -18,9 +18,7 @@ export default function CommunityFeed() {
     <section className="community-feed">
       <header className="community-header">
         <div>
-          <span className="community-eyebrow">SCHOOL COMMUNITY</span>
-          <h1>Booster Community</h1>
-          <p>Fans, families, players, and booster clubs—all in one place.</p>
+          <h2>Community feed</h2>
         </div>
         <span className="community-live">SAMPLE FEED</span>
       </header>
